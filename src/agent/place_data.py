@@ -16,7 +16,7 @@ from typing import Callable
 
 PRESETS = Path(__file__).resolve().parents[2] / "presets"
 CACHE = Path.home() / ".cache" / "pac" / "water"
-USER_AGENT = "pac-scene-generator/1.0 (+https://github.com/danieldorado/paris-after-collapse; coastline lookup)"
+USER_AGENT = "pac-scene-generator/1.0 (+https://github.com/danieldoradotalaveron-rb/ciudades-procedurales; coastline lookup)"
 # Same mirrors, in the same order, as OVERPASS_URLS in src/geography/fetch_osm.py (copied: that module is engine code).
 OVERPASS_MIRRORS = [
     "https://overpass-api.de/api/interpreter",
