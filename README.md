@@ -80,7 +80,7 @@ Hacen falta dos cosas: un texto que diga qué pasa y con qué tono, y **tres sil
 por cada momento clave del vídeo (negro = la forma que tiene que reconocerse). Cómo dibujarlas:
 [`docs/GUIA_SILUETAS.md`](docs/GUIA_SILUETAS.md).
 
-No hace falta saber dibujar: en [`docs/PROMPT_SILUETAS.md`](docs/PROMPT_SILUETAS.md) hay un prompt para pedírselas a ChatGPT
+Puedes dibujarlas tú o generarlas: en [`docs/PROMPT_SILUETAS.md`](docs/PROMPT_SILUETAS.md) hay un prompt para pedírselas a ChatGPT
 o a cualquier otro generador de imágenes. Las siluetas solo le dicen al programa qué formas tienen que verse; el
 vídeo lo sigue calculando el motor.
 

@@ -1,7 +1,7 @@
-# Las tres siluetas, sin dibujar: un prompt para un generador de imágenes
+# Las tres siluetas con un generador de imágenes
 
 El sistema necesita tres imágenes en blanco y negro puro, una por cada momento clave del vídeo (qué son y por qué,
-en [`GUIA_SILUETAS.md`](GUIA_SILUETAS.md)). Puedes dibujarlas tú con un rotulador, o pedírselas a ChatGPT o a
+en [`GUIA_SILUETAS.md`](GUIA_SILUETAS.md)). Son la parte de autor: tú decides qué se ve y cuándo. Puedes dibujarlas a mano, o pedírselas a ChatGPT o a
 cualquier otro generador de imágenes con este texto. Cambia lo que va entre corchetes.
 
 ```
