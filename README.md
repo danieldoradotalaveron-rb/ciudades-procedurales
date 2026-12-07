@@ -136,6 +136,11 @@ tests/      pruebas, incluida la que comprueba que París sigue saliendo idénti
 web/        la interfaz del estudio
 ```
 
+## Licencia
+
+El código es de Daniel Dorado y se publica bajo licencia MIT (fichero `LICENSE`): puedes usarlo, cambiarlo y
+redistribuirlo, también con fines comerciales, manteniendo el aviso de autoría.
+
 ## Créditos y licencias de terceros
 
 - Datos de mapa: © colaboradores de [OpenStreetMap](https://www.openstreetmap.org/copyright), licencia ODbL. Si
