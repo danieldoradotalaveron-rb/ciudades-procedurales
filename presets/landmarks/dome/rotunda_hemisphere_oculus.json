@@ -1,0 +1,21 @@
+{
+ "_sources": [
+  "https://en.wikipedia.org/wiki/Pantheon,_Rome (consulted 2026-10-25)"
+ ],
+ "_notes": "Data: dome diameter 43.3 m, height 43.3 m, drum wall 6.4 m. Convention: cylindrical drum of outer radius 28 m carrying a hemisphere of radius 21.65 m (the stepped rings are one flat ledge); oculus and portico are not expressible (gap).",
+ "_expected": {
+  "width_m": 56.0,
+  "height_m": 43.0
+ },
+ "base_shape": "circular",
+ "base_size_m": 28.0,
+ "base_height_m": 21.65,
+ "drum_radius_m": 21.65,
+ "drum_height_m": 0.0,
+ "dome_profile": "hemisphere",
+ "dome_height_m": 21.65,
+ "lantern_radius_m": 0.0,
+ "lantern_height_m": 0.0,
+ "finial_height_m": 0.0,
+ "material": "dome_brick"
+}

@@ -1,0 +1,104 @@
+{
+  "_description": "A grey horizon where a flock takes off and a siren sounds somewhere beyond the city.",
+  "_plane": "far",
+  "_notes": "Quiet recipe: a sound and a living motion, no fires. Salt mist or cold fog keep the colour flat and melancholic. The bird_flock t_s is a default draw; set it to the birds_takeoff event time when composing the scene.",
+  "details": [
+    {
+      "generator": "dead_tree",
+      "preset": "bare_broken_tree",
+      "count": [
+        8,
+        20
+      ],
+      "on": "lawn",
+      "scale": [
+        14.0,
+        30.0
+      ],
+      "spacing_m": {
+        "range": [
+          120,
+          250
+        ]
+      },
+      "chance": 0.6
+    }
+  ],
+  "events": [
+    {
+      "recipe": "birds_takeoff",
+      "t_frac": [
+        0.15,
+        0.6
+      ]
+    },
+    {
+      "recipe": "distant_siren",
+      "t_frac": [
+        0.3,
+        0.9
+      ]
+    },
+    {
+      "recipe": "drone_sweep",
+      "t_frac": [
+        0.5,
+        0.95
+      ],
+      "chance": 0.3
+    }
+  ],
+  "pair_atmosphere": {
+    "choice": [
+      "salt_mist",
+      "cold_fog"
+    ]
+  },
+  "pair_look": {
+    "choice": [
+      "grey-dawn",
+      "mist"
+    ]
+  },
+  "layers": {
+    "bird_flock": {
+      "mode": "takeoff",
+      "count": {
+        "range": [
+          40,
+          90
+        ],
+        "int": true
+      },
+      "anchor": {
+        "fwd_m": {
+          "range": [
+            250,
+            700
+          ]
+        },
+        "lat_m": {
+          "range": [
+            -60,
+            60
+          ]
+        },
+        "h_m": 6
+      },
+      "t_s": {
+        "range": [
+          2.0,
+          8.0
+        ]
+      },
+      "dur_s": 8.0,
+      "heading_deg": {
+        "range": [
+          40,
+          140
+        ]
+      },
+      "spread_m": 10
+    }
+  }
+}

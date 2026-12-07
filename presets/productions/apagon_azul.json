@@ -1,0 +1,153 @@
+{
+  "_description": "A blue night of empty shells: the district loses its lights in waves, cables spark, an airship and a bomber cross the sky.",
+  "_notes": "Uses the per-look palette override: the sky, neutral, warmstone and smokewarm ramps are replaced by cold blue-grey stops, so the night is blue even where the grade alone stays amber (the fire and ember ramps keep their warmth). A stutter tremor on the hero reads as a flickering structure.",
+  "_suits": [
+    "a lit hero (spires, lattice tower) against dark blocks",
+    "silhouettes with a big dark mass and a thin bright hero"
+  ],
+  "_keys": "bright hero on black mass; k2 may show the blackout wave",
+  "mood": "blue_blackout",
+  "layers": [
+    "fires",
+    "horizon",
+    "dieselpunk",
+    "hero_pass",
+    "weather",
+    {
+      "use": "details"
+    },
+    {
+      "use": "people"
+    },
+    {
+      "use": "cable_sparks"
+    }
+  ],
+  "effects": [
+    {
+      "id": "prod_flicker",
+      "use": "tremor",
+      "target": {
+        "landmark": "$hero"
+      },
+      "window": {
+        "t_s": "$k2",
+        "dur_s": 1.2
+      },
+      "envelope": "stutter",
+      "params": {
+        "amp_m": 0.15,
+        "hz": 12
+      },
+      "seed": 21
+    }
+  ],
+  "pixel_art": {
+    "style": {
+      "kind": "pixel"
+    },
+    "palette": {
+      "ramps": {
+        "sky": [
+          [
+            0.008,
+            0.012,
+            0.03
+          ],
+          [
+            0.02,
+            0.032,
+            0.07
+          ],
+          [
+            0.045,
+            0.065,
+            0.125
+          ],
+          [
+            0.085,
+            0.12,
+            0.2
+          ]
+        ],
+        "neutral": [
+          [
+            0.022,
+            0.026,
+            0.04
+          ],
+          [
+            0.085,
+            0.095,
+            0.125
+          ],
+          [
+            0.19,
+            0.21,
+            0.25
+          ],
+          [
+            0.3,
+            0.33,
+            0.38
+          ]
+        ],
+        "warmstone": [
+          [
+            0.07,
+            0.085,
+            0.14
+          ],
+          [
+            0.15,
+            0.18,
+            0.26
+          ],
+          [
+            0.26,
+            0.3,
+            0.4
+          ],
+          [
+            0.4,
+            0.45,
+            0.56
+          ],
+          [
+            0.56,
+            0.62,
+            0.72
+          ]
+        ],
+        "smokewarm": [
+          [
+            0.05,
+            0.06,
+            0.095
+          ],
+          [
+            0.12,
+            0.14,
+            0.195
+          ],
+          [
+            0.22,
+            0.25,
+            0.32
+          ],
+          [
+            0.35,
+            0.39,
+            0.46
+          ]
+        ]
+      },
+      "tint": [
+        0.85,
+        0.92,
+        1.0
+      ]
+    }
+  },
+  "sound": "blackout wave hum, cable sparks, airship drone, bomber fly-by"
+}

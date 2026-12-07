@@ -1,0 +1,14 @@
+[vigilia_gris] ensayo-florencia: applied=False exit=None Nones
+[vigilia_gris] ensayo-porto: applied=True exit=1 41.9s
+[derrumbe_ambar] ensayo-barcelona: applied=True exit=0 42.7s
+[derrumbe_ambar] ensayo-florencia: applied=False exit=None Nones
+[apagon_azul] ensayo-barcelona: applied=True exit=0 67.7s
+[apagon_azul] ensayo-porto: applied=True exit=0 121.0s
+[lluvia_gris] ensayo-porto: applied=True exit=0 45.8s
+[lluvia_gris] ensayo-florencia: applied=False exit=None Nones
+[ceniza] ensayo-barcelona: applied=True exit=0 36.8s
+[ceniza] ensayo-florencia: applied=False exit=None Nones
+[niebla_salada] ensayo-porto: applied=True exit=1 44.9s
+[niebla_salada] ensayo-barcelona: applied=True exit=1 70.9s
+[techo_de_aceite] ensayo-barcelona: applied=True exit=0 40.6s
+[techo_de_aceite] ensayo-porto: applied=True exit=0 146.9s

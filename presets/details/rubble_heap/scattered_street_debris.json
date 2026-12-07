@@ -1,0 +1,54 @@
+{
+  "_sources": [
+    "Convention: demolition debris piles typically 1-3 m high with a 25-35 deg angle of repose (rule of thumb)",
+    "Rebar 10-16 mm diameter, typical reinforced concrete slab"
+  ],
+  "_notes": "Flat spill of mixed small debris across a roadway. Convention values.",
+  "_expected": {
+    "size_m": [
+      10.63,
+      9.88,
+      1.36
+    ]
+  },
+  "seed": 1,
+  "params": {
+    "kind": "street",
+    "radius_m": {
+      "range": [
+        2.0,
+        2.8
+      ]
+    },
+    "height_m": {
+      "range": [
+        0.3,
+        0.6
+      ]
+    },
+    "chunks": {
+      "range": [
+        35,
+        55
+      ],
+      "int": true
+    },
+    "chunk_m": [
+      0.08,
+      0.5
+    ],
+    "rebar": {
+      "range": [
+        1,
+        4
+      ],
+      "int": true
+    },
+    "rebar_len_m": [
+      0.4,
+      1.0
+    ],
+    "dust": 0.3,
+    "spread": 0.6
+  }
+}

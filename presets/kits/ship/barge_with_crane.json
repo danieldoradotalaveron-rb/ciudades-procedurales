@@ -1,0 +1,17 @@
+{
+ "_description": "A low barge with a deck crane.",
+ "_tags": [
+  "barge",
+  "crane"
+ ],
+ "params": {
+  "hull": "barge",
+  "length_m": 70,
+  "beam_m": 14,
+  "depth_m": 5,
+  "decks": 1,
+  "funnels": 0,
+  "masts": 1,
+  "cranes": 1
+ }
+}

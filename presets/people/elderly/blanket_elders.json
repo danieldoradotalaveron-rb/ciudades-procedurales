@@ -1,0 +1,26 @@
+{
+ "_sources": [
+  "Authored convention for a muted, melancholic tone; counts, spacings and amplitudes are plausible ranges, not measurements of any place."
+ ],
+ "_notes": "Elders wrapped in blankets, waiting. Ranges are resolved with the seed; every place-specific value comes from the region passed to build().",
+ "seed": 102,
+ "params": {
+  "groups": {
+   "range": [
+    2,
+    3
+   ],
+   "int": true
+  },
+  "behaviour_mix": {
+   "wait": 6,
+   "shuffle": 1
+  },
+  "palette": "olive_worn",
+  "accessories": {
+   "blanket": 0.9,
+   "cane": 0.3,
+   "scarf": 0.5
+  }
+ }
+}

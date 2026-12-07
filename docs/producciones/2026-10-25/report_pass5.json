@@ -1,0 +1,50 @@
+[
+ {
+  "recipe": "vigilia_gris",
+  "scene": "ensayo-florencia",
+  "frames": [
+   258
+  ],
+  "applied": true,
+  "errors": [],
+  "exit": 0,
+  "seconds": 45.6,
+  "traceback": false
+ },
+ {
+  "recipe": "derrumbe_ambar",
+  "scene": "ensayo-florencia",
+  "frames": [
+   258
+  ],
+  "applied": true,
+  "errors": [],
+  "exit": 0,
+  "seconds": 35.4,
+  "traceback": false
+ },
+ {
+  "recipe": "lluvia_gris",
+  "scene": "ensayo-florencia",
+  "frames": [
+   258
+  ],
+  "applied": true,
+  "errors": [],
+  "exit": 0,
+  "seconds": 32.6,
+  "traceback": false
+ },
+ {
+  "recipe": "ceniza",
+  "scene": "ensayo-florencia",
+  "frames": [
+   258
+  ],
+  "applied": true,
+  "errors": [],
+  "exit": 0,
+  "seconds": 31.1,
+  "traceback": false
+ }
+]

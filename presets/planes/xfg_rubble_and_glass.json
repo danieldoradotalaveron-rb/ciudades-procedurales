@@ -1,0 +1,93 @@
+{
+  "_description": "Close-up broken concrete, shards of facade and glass lying on the street, with dust hanging in the lens.",
+  "_plane": "xfg",
+  "_notes": "Detail is large and few: at this range every piece reads on a phone. Pair with a dry, dusty atmosphere. Dust motes need the library layer block.",
+  "details": [
+    {
+      "generator": "rubble_heap",
+      "preset": {
+        "choice": [
+          "scattered_street_debris",
+          "small_concrete_heap"
+        ]
+      },
+      "count": [
+        4,
+        9
+      ],
+      "on": "open",
+      "scale": [
+        0.8,
+        1.6
+      ],
+      "spacing_m": {
+        "range": [
+          3,
+          5
+        ]
+      }
+    },
+    {
+      "generator": "facade_fragment",
+      "preset": "scattered_pieces",
+      "count": [
+        2,
+        4
+      ],
+      "on": "any",
+      "scale": [
+        0.5,
+        0.9
+      ],
+      "spacing_m": {
+        "range": [
+          6,
+          9
+        ]
+      },
+      "chance": 0.8
+    },
+    {
+      "generator": "stain_puddle",
+      "preset": "ash_drift",
+      "count": [
+        3,
+        7
+      ],
+      "on": "open",
+      "scale": [
+        1.0,
+        2.2
+      ],
+      "chance": 0.7
+    }
+  ],
+  "pair_atmosphere": {
+    "choice": [
+      "dust_dawn",
+      "light_shafts_smoke"
+    ]
+  },
+  "pair_look": {
+    "choice": [
+      "ashen-noon",
+      "grey-dawn"
+    ]
+  },
+  "layers": {
+    "dust_motes": {
+      "count": {
+        "range": [
+          500,
+          900
+        ]
+      },
+      "intensity": {
+        "range": [
+          0.3,
+          0.55
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+ "_description": "Long sawtooth sheds, two cranes and two stacks; few tanks.",
+ "_tags": [
+  "sheds",
+  "cranes"
+ ],
+ "params": {
+  "chimneys": 2,
+  "tanks": 2,
+  "sheds": 4,
+  "cranes": 2,
+  "racks": 2,
+  "area_m": [
+   110,
+   70
+  ]
+ }
+}

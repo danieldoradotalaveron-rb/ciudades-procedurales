@@ -1,0 +1,76 @@
+{
+  "_description": "A black oil ceiling over skeletal towers: the camera rises to show how far the fires reach; aircraft, sparks and a block coming down under the pall.",
+  "_notes": "The loudest recipe: dieselpunk aircraft, the bomber pass, a collapse by the hero at k3 and sparks. Keep the dark share at 0.8 by not raising fires.global_intensity.",
+  "_suits": [
+    "a lattice tower, chimneys or skeletal high-rises",
+    "silhouettes with a heavy sky mass (the pall) over a thin skyline"
+  ],
+  "_keys": "heavy sky mass, thin hero, fires low",
+  "mood": "oil_pall_sky",
+  "layers": [
+    "fires",
+    "horizon",
+    "weather",
+    "dieselpunk",
+    "hero_pass",
+    {
+      "use": "details"
+    },
+    {
+      "use": "cable_sparks"
+    },
+    {
+      "use": "dust_motes"
+    }
+  ],
+  "effects": [
+    {
+      "id": "prod_fall",
+      "use": "collapse",
+      "target": {
+        "buildings": {
+          "near": {
+            "landmark": "$hero"
+          },
+          "radius_m": 200,
+          "max": 3
+        }
+      },
+      "window": {
+        "t_s": "$k3",
+        "dur_s": 3.5
+      },
+      "envelope": "ramp_hold",
+      "params": {},
+      "seed": 31
+    },
+    {
+      "id": "prod_shake",
+      "use": "tremor",
+      "target": {
+        "region": {
+          "center": {
+            "landmark": "$hero"
+          },
+          "radius_m": 250
+        }
+      },
+      "window": {
+        "t_s": "$k3",
+        "dur_s": 2.0
+      },
+      "envelope": "decay",
+      "params": {
+        "amp_m": 0.4,
+        "hz": 5
+      },
+      "seed": 32
+    }
+  ],
+  "pixel_art": {
+    "style": {
+      "kind": "pixel"
+    }
+  },
+  "sound": "aircraft, bomber pass, collapse rumble at k3, sparks, fire bed"
+}

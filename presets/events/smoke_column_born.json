@@ -1,0 +1,95 @@
+{
+  "_description": "A fire catches and a dark column of smoke starts to climb; the glow at its base grows.",
+  "_notes": "Today: an explosion without flash, used for its slow base light. Waits for A14: the emitter that grows the column and the fire-crackle bed.",
+  "type": "explosion",
+  "params": {
+    "dur_s": [
+      5.0,
+      9.0
+    ]
+  },
+  "envelope": {
+    "attack_s": [
+      1.2,
+      2.5
+    ],
+    "decay_s": [
+      2.5,
+      4.5
+    ],
+    "peak": [
+      0.35,
+      0.6
+    ],
+    "shape": "smooth",
+    "flicker": [
+      0.1,
+      0.3
+    ]
+  },
+  "camera_kick": null,
+  "sound": {
+    "description": "Whoomp of ignition, then a rising crackle bed and wind.",
+    "layers": [
+      "whoomp",
+      "crackle_bed"
+    ],
+    "gain_db": [
+      -12.0,
+      -6.0
+    ],
+    "delay_s": [
+      0.0,
+      0.5
+    ]
+  },
+  "footprint": {
+    "radius_m": [
+      10.0,
+      35.0
+    ],
+    "height_m": [
+      60.0,
+      250.0
+    ],
+    "screen": "mid",
+    "light": "warm"
+  },
+  "place": {
+    "band": "mid",
+    "on": "any",
+    "distance_m": [
+      300,
+      1200
+    ],
+    "see_height_m": 40.0,
+    "visible": true,
+    "text": false
+  },
+  "events": [
+    {
+      "name": "base",
+      "type": "explosion",
+      "offset_s": 0.0,
+      "fields": {
+        "at": {
+          "near_xy": [
+            0.0,
+            30.0
+          ]
+        },
+        "light": {
+          "decay_s": [
+            0.6,
+            1.2
+          ],
+          "end_after_s": "$dur_s"
+        }
+      }
+    }
+  ],
+  "pending": [
+    "fx: growing smoke column emitter (needs a registered type)",
+    "sound: ignition and fire bed"
+  ]
+}

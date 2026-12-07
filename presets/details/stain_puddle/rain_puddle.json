@@ -1,0 +1,25 @@
+{
+  "_sources": [
+    "convention: puddle depth 1-3 cm on a street, rim of dirt from the standing-water line (common street-photography sense, no dataset)"
+  ],
+  "_notes": "Convention, not measured data: radius, lobes and rim width are plausible values. Ranges are resolved per seed.",
+  "_expected": {
+    "size_m": [
+      3.3,
+      3.3,
+      0.0
+    ]
+  },
+  "seed": 3,
+  "params": {
+    "kind": "water",
+    "radius_m": 1.3,
+    "blobs": 3,
+    "spread_m": 1.6,
+    "irregularity": 0.4,
+    "lobes": 5,
+    "height_m": 0.012,
+    "rim": true,
+    "rim_frac": 0.1
+  }
+}

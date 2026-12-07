@@ -1,0 +1,110 @@
+{
+ "_sources": [
+  "https://en.wikipedia.org/wiki/Fountain_of_the_Four_Rivers (consulted 2026-10-25)"
+ ],
+ "_notes": "Data: obelisk about 16 m; sources disagree on the total height (12 m to 35 m). Convention: basin 30 m (the real basin is elliptical, no diameter found), travertine rock as an ellipsoid, four river figures as two mirrored ellipsoid pairs, plinth and dove; all sizes are production choices. Front is +Y.",
+ "_expected": {
+  "width_m": 29.9,
+  "height_m": 23.6
+ },
+ "material": "fountain_travertine",
+ "reference_size_m": [
+  1,
+  1,
+  1
+ ],
+ "sculpture_size_m": [
+  1,
+  1,
+  1
+ ],
+ "basin": {
+  "diameter_m": 30.0,
+  "height_m": 0.9,
+  "rim_m": 0.5,
+  "floor_thickness_m": 0.25,
+  "pedestal_diameter_m": 12.0
+ },
+ "bodies": [
+  {
+   "shape": "ellipsoid",
+   "size": [
+    5.0,
+    5.0,
+    3.2
+   ],
+   "position": [
+    0,
+    0,
+    3.0
+   ]
+  },
+  {
+   "shape": "rounded_box",
+   "size": [
+    1.8,
+    1.8,
+    1.0
+   ],
+   "position": [
+    0,
+    0,
+    7.0
+   ],
+   "round_m": 0.15
+  },
+  {
+   "shape": "rounded_box",
+   "size": [
+    0.9,
+    0.9,
+    8.0
+   ],
+   "position": [
+    0,
+    0,
+    15.0
+   ],
+   "round_m": 0.1
+  },
+  {
+   "shape": "sphere",
+   "size": [
+    0.6
+   ],
+   "position": [
+    0,
+    0,
+    23.0
+   ]
+  },
+  {
+   "shape": "ellipsoid",
+   "size": [
+    1.4,
+    1.0,
+    1.6
+   ],
+   "position": [
+    3.4,
+    3.4,
+    5.2
+   ],
+   "mirror_x": true
+  },
+  {
+   "shape": "ellipsoid",
+   "size": [
+    1.4,
+    1.0,
+    1.6
+   ],
+   "position": [
+    3.4,
+    -3.4,
+    5.2
+   ],
+   "mirror_x": true
+  }
+ ]
+}

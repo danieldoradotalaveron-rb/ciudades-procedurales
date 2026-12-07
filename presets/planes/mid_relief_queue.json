@@ -1,0 +1,133 @@
+{
+  "_description": "Queues for supplies and teams digging through rubble beside overturned buses.",
+  "_plane": "mid",
+  "_notes": "Work and waiting side by side: queue presets wait/shuffle, rubble_clearing alternates dig/carry. Hot daylight colours suit it.",
+  "details": [
+    {
+      "generator": "rubble_heap",
+      "preset": {
+        "choice": [
+          "collapsed_masonry_mound",
+          "scattered_street_debris"
+        ]
+      },
+      "count": [
+        10,
+        20
+      ],
+      "on": "open",
+      "scale": [
+        1.8,
+        3.4
+      ],
+      "spacing_m": {
+        "range": [
+          10,
+          16
+        ]
+      }
+    },
+    {
+      "generator": "wrecked_vehicle",
+      "preset": {
+        "choice": [
+          "bus_overturned",
+          "van_overturned"
+        ]
+      },
+      "count": [
+        2,
+        5
+      ],
+      "on": "road",
+      "scale": [
+        1.5,
+        2.0
+      ],
+      "spacing_m": {
+        "range": [
+          30,
+          50
+        ]
+      }
+    },
+    {
+      "generator": "barricade",
+      "preset": "pallets_and_furniture",
+      "count": [
+        1,
+        3
+      ],
+      "on": "road",
+      "scale": [
+        1.5,
+        2.2
+      ],
+      "spacing_m": {
+        "range": [
+          40,
+          60
+        ]
+      },
+      "chance": 0.6
+    }
+  ],
+  "people": [
+    {
+      "kind": "queue",
+      "preset": {
+        "choice": [
+          "supply_line",
+          "rain_queue",
+          "night_line"
+        ]
+      },
+      "patches": [
+        2,
+        4
+      ],
+      "on": "road",
+      "count": [
+        8,
+        20
+      ]
+    },
+    {
+      "kind": "rubble_clearing",
+      "preset": {
+        "choice": [
+          "bucket_chain",
+          "hand_digging",
+          "search_team"
+        ]
+      },
+      "patches": [
+        1,
+        3
+      ],
+      "on": "open"
+    }
+  ],
+  "events": [
+    {
+      "recipe": "drone_sweep",
+      "t_frac": [
+        0.3,
+        0.8
+      ],
+      "chance": 0.4
+    }
+  ],
+  "pair_atmosphere": {
+    "choice": [
+      "dust_dawn",
+      "rain_over_smoke"
+    ]
+  },
+  "pair_look": {
+    "choice": [
+      "overcast",
+      "grey-dawn"
+    ]
+  }
+}

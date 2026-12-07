@@ -1,0 +1,31 @@
+{
+ "prompt": "Grúas y depósitos sobre agua negra, niebla fría, sin color, casi sin gente; una sirena lejana y una grúa que gira.",
+ "seed": 14,
+ "adjectives": [
+  "frío",
+  "brumoso",
+  "monocromo",
+  "vacío"
+ ],
+ "world": {
+  "landmark": {
+   "family": "industrial_plant",
+   "preset": "dockside_cranes"
+  },
+  "water": "shore"
+ },
+ "style": {
+  "render": "mono"
+ },
+ "events": [
+  {
+   "recipe": "distant_siren"
+  }
+ ],
+ "axes": {
+  "structural": "waterfront"
+ },
+ "must_have": [
+  "grúa que gira"
+ ]
+}

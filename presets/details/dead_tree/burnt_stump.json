@@ -1,0 +1,35 @@
+{
+  "_sources": [
+    "convention: stump 0.4-1.2 m with a splintered top"
+  ],
+  "_notes": "Convention. Fully charred stump with splinters and surface roots.",
+  "_expected": {
+    "size_m": [
+      1.3,
+      1.0,
+      1.1
+    ]
+  },
+  "seed": 1,
+  "params": {
+    "form": "stump",
+    "height_m": {
+      "range": [
+        0.6,
+        1.1
+      ]
+    },
+    "trunk_radius_m": {
+      "range": [
+        0.3,
+        0.4
+      ]
+    },
+    "branch_levels": 0,
+    "branches": 0,
+    "charred": 1.0,
+    "broken_top": true,
+    "lean_deg": 0,
+    "roots": true
+  }
+}

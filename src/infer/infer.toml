@@ -1,0 +1,16 @@
+[backends.ollama]
+base_url = "http://127.0.0.1:11434/v1"
+# Short grace so the 6-14 GB are back minutes earlier than Ollama's default 5 min; a render unloads explicitly anyway.
+keep_alive = "60s"
+
+# Clocks of one call (seconds). Generation is the capability's own budget.max_seconds; the load clock is separate so
+# a cold 13 GB load does not eat it. Design budgets from the research report, to be replaced by I8 measurements.
+[timeouts]
+connect_s = 2
+queue_s = 30
+default_load_s = 60
+
+[timeouts.load_s]
+"qwen3.5:4b" = 30
+"qwen3.5:9b" = 60
+"gpt-oss:20b" = 120

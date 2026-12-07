@@ -1,0 +1,30 @@
+{
+  "_description": "A blue night in a city of empty shells: a queue under a barricade, a district losing its lights.",
+  "_notes": "Dolly in ends close to the queue; keep the key text away from the lower third. A mood binds one choice of look, atmosphere, damage, camera, plane recipes and events; `cli mood <slug> blue_blackout` writes it into a scene as one merge patch.",
+  "_palette": "Cold blue-black with sparks and a few sodium lamps; high contrast, very low warmth.",
+  "look": "blue-night",
+  "atmosphere": "clean_night_embers",
+  "damage": "gutted_shells",
+  "camera": "dolly_in",
+  "planes": {
+    "extreme_foreground": "xfg_cables_and_ash",
+    "foreground": "fg_barricade_line",
+    "midground": "mid_relief_queue",
+    "background": "bg_broken_skyline",
+    "far": "far_blackout_horizon"
+  },
+  "events": [
+    {
+      "recipe": "partial_blackout",
+      "t_frac": 0.35
+    },
+    {
+      "recipe": "cable_spark",
+      "t_frac": 0.58
+    },
+    {
+      "recipe": "drone_sweep",
+      "t_frac": 0.8
+    }
+  ]
+}

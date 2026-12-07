@@ -1,0 +1,11 @@
+{
+  "_description": "A city that has been left alone too long: a few roofs fallen in, scorched sills, the ordinary streets still standing and strangely quiet.",
+  "_notes": "Barely wounded. Reads as neglect rather than war; use when the sadness must come from people and light, not from rubble. Fits dense skylines and silhouettes with a clear horizon. DATA for scene.json::city_style.damage (src/architecture/city_style.py building_damage): collapsed_share (0..1, low broken stump), lost_floors_share (0..1, top floors missing; collapsed_share + lost_floors_share must stay <= 1), max_lost_floors (>=1), gutted_share (0..1, blown facades). Decided per building from the scene seed.",
+  "_severity": 1,
+  "damage": {
+    "collapsed_share": 0.01,
+    "lost_floors_share": 0.04,
+    "max_lost_floors": 1,
+    "gutted_share": 0.06
+  }
+}

@@ -1,0 +1,15 @@
+{
+ "_description": "Toppled monuments, arches and columns among small mounds.",
+ "_tags": [
+  "monuments",
+  "arches"
+ ],
+ "params": {
+  "mounds": 3,
+  "columns": 10,
+  "arches": 4,
+  "monuments": 5,
+  "volume_m3": 2500,
+  "remnant_height_m": 7
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "_description": "A tall narrow slab with two oversized cores.",
+ "_tags": [
+  "tall",
+  "cores",
+  "interior"
+ ],
+ "params": {
+  "floors": 16,
+  "bays": 5,
+  "depth_m": 20,
+  "core_extra_floors": 5,
+  "cantilever_floors": 3,
+  "cantilever_m": 5
+ }
+}

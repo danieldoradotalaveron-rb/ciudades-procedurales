@@ -1,0 +1,16 @@
+{
+ "_sources": [
+  "Authored convention for a muted, melancholic tone; counts, spacings and amplitudes are plausible ranges, not measurements of any place."
+ ],
+ "_notes": "Slow pairs and singles near their spot. Ranges are resolved with the seed; every place-specific value comes from the region passed to build().",
+ "seed": 100,
+ "params": {
+  "groups": {
+   "range": [
+    2,
+    4
+   ],
+   "int": true
+  }
+ }
+}

@@ -1,0 +1,26 @@
+[
+ {
+  "recipe": "niebla_salada",
+  "scene": "ensayo-porto",
+  "frames": [
+   258
+  ],
+  "applied": true,
+  "errors": [],
+  "exit": 0,
+  "seconds": 8.5,
+  "traceback": false
+ },
+ {
+  "recipe": "niebla_salada",
+  "scene": "ensayo-barcelona",
+  "frames": [
+   258
+  ],
+  "applied": true,
+  "errors": [],
+  "exit": 0,
+  "seconds": 21.1,
+  "traceback": false
+ }
+]

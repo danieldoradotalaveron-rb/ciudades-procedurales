@@ -1,0 +1,15 @@
+{
+ "_description": "A stepped block with terraces and no pilotis; fins every bay.",
+ "_tags": [
+  "stepped",
+  "terraces"
+ ],
+ "params": {
+  "pilotis": false,
+  "cantilever_m": 0,
+  "stepped_floors": 3,
+  "floors": 10,
+  "bays": 8,
+  "fin_every": 1
+ }
+}

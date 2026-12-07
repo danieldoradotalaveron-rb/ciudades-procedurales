@@ -1,0 +1,23 @@
+{
+  "_description": "A pull-back: the frame starts close and lets the whole extent of the ruin appear.",
+  "_notes": "Negative dolly (away from the target) 260 m and back. The starting pose is the base camera, so choose a base distance that is already close (300-600 m). DATA: patch for scene.json::camera.rig (src/core/camera_rigs.py). `_loop` says how the 15 s loop closes: 'loop' = ease loop (there and back), 'closed' = closed spline.",
+  "_suits": [
+    "close subject that becomes small",
+    "landmark lost in a wide field",
+    "silhouette whose second key is a wide skyline"
+  ],
+  "_warnings": [
+    "Going away leaves the OSM wedge sooner: check geo.far_m and detail_m cover base distance + 260 m.",
+    "Pairs badly with a base distance over 1200 m."
+  ],
+  "_loop": "loop",
+  "rig": {
+    "use": "dolly",
+    "dolly_m": -260,
+    "ease": "loop",
+    "shake": {
+      "pos_m": 0.1,
+      "ang_deg": 0.05
+    }
+  }
+}

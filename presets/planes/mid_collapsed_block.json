@@ -1,0 +1,141 @@
+{
+  "_description": "A whole block fallen into the street: long runs of facade, mounds of rubble and a dust wave rolling out.",
+  "_plane": "mid",
+  "_notes": "Facade runs are ~43 m long at scale 1; scale 1.5-2.5 makes them read at 250-900 m. The aftershock gives a camera kick without changing the geometry.",
+  "details": [
+    {
+      "generator": "facade_fragment",
+      "preset": {
+        "choice": [
+          "long_collapsed_run",
+          "scattered_pieces"
+        ]
+      },
+      "count": [
+        3,
+        8
+      ],
+      "on": "any",
+      "scale": [
+        1.4,
+        2.6
+      ],
+      "spacing_m": {
+        "range": [
+          30,
+          50
+        ]
+      }
+    },
+    {
+      "generator": "rubble_heap",
+      "preset": "collapsed_masonry_mound",
+      "count": [
+        14,
+        30
+      ],
+      "on": "any",
+      "scale": [
+        2.0,
+        4.0
+      ],
+      "spacing_m": {
+        "range": [
+          12,
+          20
+        ]
+      }
+    },
+    {
+      "generator": "stain_puddle",
+      "preset": "ash_drift",
+      "count": [
+        4,
+        9
+      ],
+      "on": "open",
+      "scale": [
+        4.0,
+        8.0
+      ],
+      "chance": 0.6
+    }
+  ],
+  "events": [
+    {
+      "recipe": "facade_collapse",
+      "t_frac": [
+        0.2,
+        0.5
+      ]
+    },
+    {
+      "recipe": "dust_wave",
+      "t_frac": [
+        0.3,
+        0.6
+      ]
+    },
+    {
+      "recipe": "aftershock",
+      "t_frac": [
+        0.6,
+        0.9
+      ],
+      "chance": 0.5
+    }
+  ],
+  "pair_atmosphere": {
+    "choice": [
+      "dust_dawn",
+      "falling_ash"
+    ]
+  },
+  "pair_look": {
+    "choice": [
+      "ashen-noon",
+      "noir-day"
+    ]
+  },
+  "layers": {
+    "bird_flock": {
+      "mode": "wheel",
+      "count": {
+        "range": [
+          18,
+          40
+        ],
+        "int": true
+      },
+      "flocks": 2,
+      "anchor": {
+        "fwd_m": {
+          "range": [
+            200,
+            500
+          ]
+        },
+        "lat_m": {
+          "range": [
+            -80,
+            80
+          ]
+        },
+        "h_m": {
+          "range": [
+            50,
+            110
+          ]
+        }
+      },
+      "radius_m": {
+        "range": [
+          40,
+          90
+        ]
+      },
+      "spread_m": 12,
+      "cycles": 1
+    }
+  }
+}

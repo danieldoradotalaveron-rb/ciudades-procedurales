@@ -1,0 +1,27 @@
+{
+ "_sources": [
+  "Authored convention for a muted, melancholic tone; counts, spacings and amplitudes are plausible ranges, not measurements of any place."
+ ],
+ "_notes": "A packed crowd, nearly motionless, heads turned to a focus. Ranges are resolved with the seed; every place-specific value comes from the region passed to build().",
+ "seed": 100,
+ "params": {
+  "count": {
+   "range": [
+    200,
+    360
+   ],
+   "int": true
+  },
+  "spacing_m": {
+   "range": [
+    0.45,
+    0.55
+   ]
+  },
+  "palette": "ash",
+  "accessories": {
+   "hat": 0.15,
+   "backpack": 0.2
+  }
+ }
+}

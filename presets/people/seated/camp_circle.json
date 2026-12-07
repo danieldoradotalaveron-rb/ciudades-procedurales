@@ -1,0 +1,37 @@
+{
+ "_sources": [
+  "Authored convention for a muted, melancholic tone; counts, spacings and amplitudes are plausible ranges, not measurements of any place."
+ ],
+ "_notes": "Larger circles, blankets and bundles. Ranges are resolved with the seed; every place-specific value comes from the region passed to build().",
+ "seed": 101,
+ "params": {
+  "groups": {
+   "range": [
+    1,
+    2
+   ],
+   "int": true
+  },
+  "group_size": [
+   5,
+   8
+  ],
+  "radius_m": {
+   "range": [
+    1.8,
+    2.6
+   ]
+  },
+  "palette": "dust",
+  "ages": {
+   "adult": 4,
+   "child": 2,
+   "elder": 1
+  },
+  "accessories": {
+   "blanket": 0.8,
+   "bundle": 0.4,
+   "lantern": 0.2
+  }
+ }
+}

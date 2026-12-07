@@ -1,0 +1,68 @@
+{
+  "_description": "Cold fog: dense blue-grey fog low to the ground, near plane swallowed, silhouettes fade by depth.",
+  "_notes": "DATA: `now` is a merge-patch of keys the engine reads today (atmosphere.haze_*, sky_*, ash_density, ember_density; smoke.density/wind/wind_speed; weather.rain_* which only act if the scene has the `weather` layer; weather.rain_strength 0 = dry). Apply with a deep merge over the scene. CONVENTION: `stack` is the planned A13 format (atmosphere stack by depth); no engine code reads it yet. depth_m is metres from the camera over the visible ground; density is 0..1 relative to the strongest value that still lets the focus read; colour is linear RGB. WAITS FOR A13: every per-depth range (near low fog / mid dust / far haze), the `shafts` and `snow` kinds, and per-layer colour; today only one global haze (haze_density with height falloff) approximates the whole stack, and snow is approximated by slow ash. Pairs with looks mist and blue-night. Raise ground.fog_density in the scene for the near layer (not part of this patch).",
+  "stack": [
+    {
+      "kind": "low_fog",
+      "depth_m": [
+        0,
+        250
+      ],
+      "density": 0.85,
+      "colour": [
+        0.07,
+        0.085,
+        0.1
+      ],
+      "height_m": 14
+    },
+    {
+      "kind": "haze",
+      "depth_m": [
+        250,
+        6000
+      ],
+      "density": 0.7,
+      "colour": [
+        0.09,
+        0.11,
+        0.13
+      ]
+    }
+  ],
+  "now": {
+    "atmosphere": {
+      "haze_density": 0.00042,
+      "haze_height_falloff": 0.0065,
+      "haze_color": [
+        0.07,
+        0.085,
+        0.1
+      ],
+      "sky_zenith": [
+        0.012,
+        0.018,
+        0.03
+      ],
+      "sky_horizon": [
+        0.09,
+        0.11,
+        0.13
+      ],
+      "ash_density": 0.04,
+      "ember_density": 0.1
+    },
+    "smoke": {
+      "density": 0.6,
+      "wind": [
+        0.2,
+        0.2
+      ],
+      "wind_speed": 0.4
+    },
+    "weather": {
+      "rain_strength": 0.0,
+      "rain_streaks": 64
+    }
+  }
+}

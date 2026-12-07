@@ -1,0 +1,30 @@
+{
+  "_description": "A fever-coloured haze over a flattened centre: from a high view down into the dust of the street.",
+  "_notes": "Razed core leaves little skyline: the descent starts high to give the sky something to do. A mood binds one choice of look, atmosphere, damage, camera, plane recipes and events; `cli mood <slug> fever_haze` writes it into a scene as one merge patch.",
+  "_palette": "Brown-red air, violet shadows, flat low skyline. Heavy and airless.",
+  "look": "bruised-violet",
+  "atmosphere": "reddish_haze",
+  "damage": "razed_core",
+  "camera": "high_to_street_descent",
+  "planes": {
+    "extreme_foreground": "xfg_rubble_and_glass",
+    "foreground": "fg_burnt_avenue",
+    "midground": "mid_collapsed_block",
+    "background": "bg_broken_skyline",
+    "far": "far_horizon_glow"
+  },
+  "events": [
+    {
+      "recipe": "facade_collapse",
+      "t_frac": 0.2
+    },
+    {
+      "recipe": "dust_wave",
+      "t_frac": 0.28
+    },
+    {
+      "recipe": "smoke_column_born",
+      "t_frac": 0.55
+    }
+  ]
+}

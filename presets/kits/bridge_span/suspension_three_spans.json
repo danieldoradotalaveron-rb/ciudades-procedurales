@@ -1,0 +1,13 @@
+{
+ "_description": "A suspension bridge: two towers, hangers and a deck.",
+ "_tags": [
+  "suspension"
+ ],
+ "params": {
+  "rule": "suspension",
+  "spans": 3,
+  "span_m": 40,
+  "deck_w_m": 12,
+  "tower_h_m": 34
+ }
+}

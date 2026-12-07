@@ -1,0 +1,42 @@
+{
+  "_sources": [
+    "Convention: storey height ~3.2 m, window opening ~1.8 m high, sill ~0.9 m (common masonry facades)"
+  ],
+  "_notes": "Several smaller pieces thrown around a point.",
+  "_expected": {
+    "size_m": [
+      10.38,
+      17.88,
+      4.67
+    ]
+  },
+  "seed": 1,
+  "params": {
+    "layout": "scattered",
+    "pieces": {
+      "range": [
+        4,
+        5
+      ],
+      "int": true
+    },
+    "width_m": [
+      2.5,
+      5.0
+    ],
+    "floors": [
+      1,
+      2
+    ],
+    "bay_m": 2.8,
+    "thickness_m": 0.4,
+    "lean_deg": [
+      40,
+      85
+    ],
+    "cornice": true,
+    "glass": 0.2,
+    "spread_m": 6.0,
+    "chunks": 10
+  }
+}

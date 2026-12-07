@@ -1,0 +1,24 @@
+{
+  "capability": "echo_structured",
+  "models": [
+    {
+      "model": "gpt-oss:20b",
+      "backend": "ollama",
+      "cases": 6,
+      "valid": 6,
+      "valid_rate": 1.0,
+      "exact": 6,
+      "exact_rate": 1.0,
+      "paths": 6,
+      "paths_rate": 1.0,
+      "attempts_per_valid": 1.0,
+      "vram_peak_mb": 13600.0,
+      "latency_p50_ms": 350.093,
+      "latency_p95_ms": 3852.203,
+      "tokens": 926,
+      "cost_eur": 0.0,
+      "failures": []
+    }
+  ],
+  "reasoning_effort": "per-candidate default"
+}

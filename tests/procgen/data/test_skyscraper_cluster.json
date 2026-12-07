@@ -1,0 +1,83 @@
+{
+ "id": "test_skyscraper_cluster",
+ "description": "Test preset: four skyscrapers, one with an antenna, on a podium.",
+ "silhouette": {
+  "tower_count": 4,
+  "max_height_m": 300.0
+ },
+ "spire_cluster": {
+  "material": "glass",
+  "towers": [
+   {
+    "x": 0.0,
+    "y": 0.0,
+    "height": 260.0,
+    "base_radius": 18.0,
+    "tip_radius": 18.0,
+    "section": 4,
+    "finial": null,
+    "shaft_fraction": 1.0
+   },
+   {
+    "x": 60.0,
+    "y": 10.0,
+    "height": 300.0,
+    "base_radius": 14.0,
+    "tip_radius": 8.0,
+    "section": 4,
+    "finial": {
+     "kind": "spike",
+     "length": 40.0,
+     "radius": 1.0
+    },
+    "shaft_fraction": 0.6,
+    "taper_exponent": 1.0,
+    "rotation_deg": 20.0
+   },
+   {
+    "x": -55.0,
+    "y": -20.0,
+    "height": 200.0,
+    "base_radius": 16.0,
+    "tip_radius": 16.0,
+    "section": 8,
+    "finial": null,
+    "shaft_fraction": 1.0
+   },
+   {
+    "x": 25.0,
+    "y": -60.0,
+    "height": 150.0,
+    "base_radius": 12.0,
+    "tip_radius": 12.0,
+    "section": "round",
+    "finial": null,
+    "shaft_fraction": 1.0
+   }
+  ],
+  "body": [
+   {
+    "kind": "extrude",
+    "footprint": [
+     [
+      -80.0,
+      -80.0
+     ],
+     [
+      90.0,
+      -80.0
+     ],
+     [
+      90.0,
+      35.0
+     ],
+     [
+      -80.0,
+      35.0
+     ]
+    ],
+    "height": 12.0
+   }
+  ]
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "_description": "A stack of offset concrete volumes.",
+ "_tags": [
+  "brutalist",
+  "concrete"
+ ],
+ "params": {
+  "rule": "brutalist",
+  "height_m": 36,
+  "base_size_m": 10,
+  "top_size_m": 6,
+  "volumes": 6,
+  "offset_m": 1.8
+ }
+}

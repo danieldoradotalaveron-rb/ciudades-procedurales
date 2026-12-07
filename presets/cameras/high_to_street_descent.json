@@ -1,0 +1,53 @@
+{
+  "_description": "From a high view over the whole district down to street level, and back up like a held breath.",
+  "_notes": "Closed spline: t=0 high (320 m, 1300 m away), t=0.5 at roof level (38 m, 420 m away; lower than ~30 m the lens usually ends inside an OSM building), then back to the start by the wrap. Bearing barely moves, so the descent is almost a straight line towards the subject. DATA: patch for scene.json::camera.rig (src/core/camera_rigs.py). `_loop` says how the 15 s loop closes: 'loop' = ease loop (there and back), 'closed' = closed spline.",
+  "_suits": [
+    "tall subject seen from far away",
+    "skyline above, crowd or mass below",
+    "two keys with very different scale: skyline then close-up"
+  ],
+  "_warnings": [
+    "Bearings are absolute: written for camera.from 200 degrees; shift them to match.",
+    "At 38 m the camera is among the roofs: it can still end inside a tall building (seen at 12 m in a dense district, where frame 225 was a blank wall): check frames 0, 225 and 449 with `cli frame --stage blocking`, and fill xfg/fg planes (`cli mood` or `cli planes`).",
+    "Distance 1300 m needs geo.far_m over 6000."
+  ],
+  "_loop": "closed",
+  "rig": {
+    "use": "spline",
+    "closed": true,
+    "keys": [
+      {
+        "t": 0.0,
+        "bearing_deg": 200,
+        "distance_m": 1300,
+        "height_m": 320,
+        "aim_z_m": 50
+      },
+      {
+        "t": 0.3,
+        "bearing_deg": 203,
+        "distance_m": 850,
+        "height_m": 150,
+        "aim_z_m": 40
+      },
+      {
+        "t": 0.5,
+        "bearing_deg": 200,
+        "distance_m": 420,
+        "height_m": 38,
+        "aim_z_m": 35
+      },
+      {
+        "t": 0.75,
+        "bearing_deg": 197,
+        "distance_m": 850,
+        "height_m": 150,
+        "aim_z_m": 40
+      }
+    ],
+    "shake": {
+      "pos_m": 0.06,
+      "ang_deg": 0.03
+    }
+  }
+}

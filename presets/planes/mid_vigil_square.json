@@ -1,0 +1,134 @@
+{
+  "_description": "People gathered with candles and lanterns in an open square, quiet, with a few seated and some mourning.",
+  "_plane": "mid",
+  "_notes": "The melancholic recipe: low activity, warm points of light. Lantern bearers are the only warm colour in a cold frame.",
+  "details": [
+    {
+      "generator": "rubble_heap",
+      "preset": "small_concrete_heap",
+      "count": [
+        4,
+        10
+      ],
+      "on": "open",
+      "scale": [
+        1.4,
+        2.4
+      ],
+      "spacing_m": {
+        "range": [
+          14,
+          24
+        ]
+      }
+    },
+    {
+      "generator": "street_furniture_down",
+      "preset": "bench_toppled",
+      "count": [
+        2,
+        6
+      ],
+      "on": "open",
+      "scale": [
+        1.4,
+        1.8
+      ],
+      "spacing_m": {
+        "range": [
+          20,
+          30
+        ]
+      },
+      "chance": 0.6
+    },
+    {
+      "generator": "torn_banner",
+      "preset": {
+        "choice": [
+          "poster_wall",
+          "street_banner"
+        ]
+      },
+      "count": [
+        1,
+        3
+      ],
+      "on": "any",
+      "scale": [
+        1.6,
+        2.4
+      ],
+      "spacing_m": {
+        "range": [
+          30,
+          50
+        ]
+      },
+      "chance": 0.6
+    }
+  ],
+  "people": [
+    {
+      "kind": "mourning_group",
+      "preset": {
+        "choice": [
+          "candle_vigil",
+          "grey_gathering",
+          "graveside"
+        ]
+      },
+      "patches": [
+        2,
+        4
+      ],
+      "on": "open"
+    },
+    {
+      "kind": "lantern_bearers",
+      "preset": {
+        "choice": [
+          "scattered_watchers",
+          "slow_procession",
+          "dense_candlelight"
+        ]
+      },
+      "patches": [
+        1,
+        3
+      ],
+      "on": "open",
+      "count": [
+        14,
+        30
+      ]
+    },
+    {
+      "kind": "seated",
+      "preset": {
+        "choice": [
+          "camp_circle",
+          "curb_sitters"
+        ]
+      },
+      "patches": [
+        1,
+        2
+      ],
+      "on": "open",
+      "chance": 0.7
+    }
+  ],
+  "pair_atmosphere": {
+    "choice": [
+      "clean_night_embers",
+      "cold_fog"
+    ]
+  },
+  "pair_look": {
+    "choice": [
+      "blue-night",
+      "mist"
+    ]
+  }
+}

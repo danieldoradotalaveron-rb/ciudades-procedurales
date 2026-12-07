@@ -1,0 +1,42 @@
+{
+ "prompt": "Una catedral brutalista abandonada, parcialmente sumergida, rodeada de estructuras industriales oxidadas. Pixel art oscuro, luz rojiza, drones inspeccionando las ruinas y una cámara que desciende lentamente hacia el interior.",
+ "seed": 11,
+ "adjectives": [
+  "abandonada",
+  "oxidada",
+  "oscuro",
+  "rojiza"
+ ],
+ "world": {
+  "landmark": {
+   "family": "cathedral",
+   "traits": [
+    "brutalist"
+   ]
+  },
+  "water": "partial"
+ },
+ "props": [
+  {
+   "kind": "kit",
+   "id": "industrial_plant"
+  },
+  {
+   "kind": "layer",
+   "id": "drones"
+  }
+ ],
+ "motion": {
+  "camera_moves": [
+   "descend",
+   "enter_interior"
+  ],
+  "behaviours": [
+   "inspect"
+  ]
+ },
+ "must_have": [
+  "drones"
+ ],
+ "must_not": []
+}

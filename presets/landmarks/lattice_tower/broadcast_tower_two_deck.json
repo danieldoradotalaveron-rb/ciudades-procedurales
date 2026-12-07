@@ -1,0 +1,33 @@
+{
+ "_sources": [
+  "https://en.wikipedia.org/wiki/Tokyo_Tower (consulted 2026-10-25)"
+ ],
+ "_notes": "Data: height 333 m, main deck 150 m, top deck 249.6 m. Convention: base width 80 m (not stated on the consulted page), deck sides, the 75 m visible mast (the real antenna overlaps the body), curvature, panels and bar diameter.",
+ "_expected": {
+  "width_m": 83.3,
+  "height_m": 331.5
+ },
+ "legs": 4,
+ "base_width_m": 80.0,
+ "top_width_m": 12.0,
+ "height_m": 333.0,
+ "curvature": 0.35,
+ "platforms": [
+  {
+   "height_m": 150,
+   "side_m": 34
+  },
+  {
+   "height_m": 249.6,
+   "side_m": 16
+  }
+ ],
+ "pattern": "x",
+ "panels": 6,
+ "bar_thickness_m": 3.4,
+ "antenna": {
+  "height_m": 75.0,
+  "radius_m": 1.7
+ },
+ "material": "lattice_steel"
+}

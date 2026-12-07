@@ -1,0 +1,18 @@
+{
+ "_description": "A plain of concrete rubble with wall stumps only.",
+ "_tags": [
+  "concrete",
+  "plain"
+ ],
+ "params": {
+  "materials": {
+   "concrete_broken": 0.9,
+   "stone": 0.1
+  },
+  "mounds": 10,
+  "columns": 0,
+  "arches": 0,
+  "monuments": 0,
+  "volume_m3": 9000
+ }
+}

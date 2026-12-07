@@ -1,0 +1,298 @@
+# 2026-10-25 20:19:03 ensayo-barcelona
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli new ensayo-barcelona --keys data/silhouettes/pack_v1/images/city_003_iron_spires__kf01.png,data/silhouettes/pack_v1/images/city_003_iron_spires__kf02.png,data/silhouettes/pack_v1/images/city_003_iron_spires__kf03.png --brief Barcelona after the collapse: the basilica's spires against the night, a district losing its lights, people queueing under a barricade. Melancholic, blue night. --latlon 41.40363,2.17436 --place Sagrada Familia, Barcelona --region barcelona --landmark spire_cluster/sagrada_familia --mood blue_blackout
+[new] DEM chain `default` from presets/dem_sources.json (no country in the geocoder result)
+[new] sea found 2690 m from the origin: `place.sea_point` set
+[new] OSM data is not downloaded yet: next steps `cli fetch <slug>` then `cli layout <slug> --write`
+[new] mood `blue_blackout` applied (look, atmosphere, damage, camera, planes, events)
+[new] hero: given with --landmark
+[new] ~/projects/pac-p-p1/scenes/ensayo-barcelona (given as --latlon); brief.md lists the pending decisions
+[scene] ensayo-barcelona: OK
+
+[exit 0, 0.6 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli fetch ensayo-barcelona
+[osm] buildings: querying https://overpass-api.de/api/interpreter (attempt 1)
+[osm]  HTTP 502: # 502 Gateway Timeout
+
+This Overpass API server is currently at capacity. All query workers are busy
+and the request queue is full.
+
+## What to do
+
+Retry your request using exponential backoff: wait a
+[osm] buildings: querying https://overpass-api.de/api/interpreter (attempt 2)
+[osm]  HTTP 502: # 502 Gateway Timeout
+
+This Overpass API server is currently at capacity. All query workers are busy
+and the request queue is full.
+
+## What to do
+
+Retry your request using exponential backoff: wait a
+[osm] buildings: querying https://overpass.kumi.systems/api/interpreter (attempt 1)
+[osm] error HTTPSConnectionPool(host='overpass.kumi.systems', port=443): Read timed out. (read timeout=400)
+[osm] buildings: querying https://overpass.kumi.systems/api/interpreter (attempt 2)
+[osm]  HTTP 504: <?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:
+[osm] buildings: querying https://overpass.private.coffee/api/interpreter (attempt 1)
+[osm] error HTTPSConnectionPool(host='overpass.private.coffee', port=443): Read timed out. (read timeout=400)
+[osm] buildings: querying https://overpass.private.coffee/api/interpreter (attempt 2)
+[osm] error HTTPSConnectionPool(host='overpass.private.coffee', port=443): Read timed out. (read timeout=400)
+{"ok": false, "error": "Command '['~/projects/paris-after-collapse/.venv/bin/python', '-m', 'src.geography.fetch_osm', '--scene', 'ensayo-barcelona']' returned non-zero exit status 1."}
+
+[stderr]
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "~/projects/pac-p-p1/src/geography/fetch_osm.py", line 246, in <module>
+    fetch_all(load_config(places=False), force=a.force)      # placement requests need the data being fetched
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/projects/pac-p-p1/src/geography/fetch_osm.py", line 207, in fetch_all
+    feats["buildings"] = elements_to_features(overpass(q_buildings, "buildings", force))
+                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/projects/pac-p-p1/src/geography/fetch_osm.py", line 91, in overpass
+    raise RuntimeError(f"Overpass failed for {name}: {last_err}")
+RuntimeError: Overpass failed for buildings: HTTPSConnectionPool(host='overpass.private.coffee', port=443): Read timed out. (read timeout=400)
+
+[exit 1, 1359.2 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli layout ensayo-barcelona --write
+
+[stderr]
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "~/projects/pac-p-p1/src/cli.py", line 119, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "~/projects/pac-p-p1/src/cli.py", line 76, in main
+    return mod.run(a)
+           ^^^^^^^^^^
+  File "~/projects/pac-p-p1/src/agent/commands/layout.py", line 49, in run
+    patch, report = layout_scene(args.slug, props)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/projects/pac-p-p1/src/agent/layout.py", line 1378, in layout_scene
+    feats = json.loads(p.features.read_text())
+                       ^^^^^^^^^^^^^^^^^^^^^^
+  File "~/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '~/projects/pac-p-p1/scenes/ensayo-barcelona/data/features_local.json'
+
+[exit 1, 0.2 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli validate ensayo-barcelona
+[scene] ensayo-barcelona: OK
+
+[exit 0, 0.3 s]
+# 2026-10-25 20:44:43 ensayo-barcelona
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli fetch ensayo-barcelona
+[osm] coast: 71 coastline ways -> 1 sea polygons
+[heights] 26547 footprints, 3061 imputed, 4s -> ~/projects/pac-p-p1/scenes/ensayo-barcelona/data/heights.json
+[osm] buildings: 29946 features
+[osm] roads: 1544 features
+[osm] land: 391 features
+[osm] landmarks: 0 features
+[fetch] osm fetched {'buildings': 29946, 'roads': 1544, 'land': 391, 'landmarks': 0}; dem fetched Copernicus GLO-30 AWS Open Data
+{"scene": "ensayo-barcelona", "cache_home": "~/.cache/pac", "ok": true, "osm": {"status": "fetched", "path": "~/projects/pac-p-p1/scenes/ensayo-barcelona/data/features_local.json", "features": {"buildings": 29946, "roads": 1544, "land": 391, "landmarks": 0}, "seconds": 9.15}, "dem": {"status": "fetched", "source": "Copernicus GLO-30 AWS Open Data", "license": "Copernicus DEM free licence (attribution required)", "path": "~/projects/pac-p-p1/scenes/ensayo-barcelona/cache/dem_129f7744d6c0.npz", "sources": ["copernicus-glo-30", "copernicus-glo-90"], "seconds": 16.9}}
+
+[exit 0, 26.3 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli layout ensayo-barcelona --write
+[fire] 4374 candidate road points
+[fire] 5 large, 14 medium, 46 small fires
+[layout] ensayo-barcelona: applied (1 skipped); stages to redo: render,post,loops,audio,encode
+
+[stderr]
+[layout] skipped crowds.bridge: no named OSM bridge stays in the mid/lower frame
+[layout] arena 10044 m2 in frame, length 206 m, scale 0.35
+[layout] armour on 'Carrer de Mallorca', 392 m in the lower half
+[layout] convoy on 'Carrer de la Marina'
+[layout] marches on 'Avinguda de Gaudí', 'Carrer de Provença', 'Carrer del Rosselló', 'Carrer de Padilla'
+[layout] the explosion at t=8.6 s was behind a building at [0.0, 0.0]: solved with the placement solver (column seen over the roofs): [-10.2, 91.9]
+[layout] rave: placement request relaxed 3 step(s) to resolve
+[layout] visible at key times, fires: 2.5s: 5/5, 8.6s: 5/5, 12.4s: 5/5
+[layout] visible at key times, press: 2.5s: 1/6, 8.6s: 1/6, 12.4s: 1/6
+
+[exit 0, 74.2 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli validate ensayo-barcelona
+[scene] ensayo-barcelona: OK
+
+[exit 0, 0.4 s]
+# 2026-10-25 20:47:40 ensayo-barcelona
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli frame ensayo-barcelona --stage viewport --frames 75,258,372,0,225 --no-text
+[scene] building city ...
+[city] built 6937 detailed buildings, 87 burning
+[scene] building ground / roads / water ...
+[ground] coarse 601614 verts, dense 760320 verts (2.5 m over 660x1200 m)
+[scene] building landmarks ...
+[scene]   buildings     886350 verts
+[scene]   chimneys           0 verts
+[scene]   far          1915134 verts
+[scene]   glass           7203 verts
+[scene]   terrain      1361934 verts
+[scene]   roads          51618 verts
+[scene]   water           9396 verts
+[scene]   parks           5964 verts
+[scene]   bridges          237 verts
+[scene]   landmark_sagrada_familia    270648 verts
+[fire] 4374 candidate road points
+[fire] 5 large, 14 medium, 46 small fires
+[ctx] ready in 21.3s  (1080x1920)
+[frame] scenes/ensayo-barcelona/previews/frames/viewport_f0075.png  0.21s
+[frame] scenes/ensayo-barcelona/previews/frames/viewport_f0258.png  0.13s
+[frame] scenes/ensayo-barcelona/previews/frames/viewport_f0372.png  0.16s
+[frame] scenes/ensayo-barcelona/previews/frames/viewport_f0000.png  0.08s
+[frame] scenes/ensayo-barcelona/previews/frames/viewport_f0225.png  0.09s
+
+[exit 0, 23.0 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli run ensayo-barcelona --until evaluate --frames 75,258,372,0,225
+[scene] building city ...
+[scene] building city ...
+[city] built 7316 detailed buildings, 60 burning
+[city] built 7316 detailed buildings, 60 burning
+[scene] building ground / roads / water ...
+[scene] building ground / roads / water ...
+[ground] coarse 601566 verts, dense 787968 verts (2.5 m over 720x1140 m)
+[ground] coarse 601566 verts, dense 787968 verts (2.5 m over 720x1140 m)
+[scene] building landmarks ...
+[scene] building landmarks ...
+[scene]   buildings     935295 verts
+[scene]   chimneys           0 verts
+[scene]   far          2211105 verts
+[scene]   glass          10947 verts
+[scene]   terrain      1389534 verts
+[scene]   roads          50808 verts
+[scene]   water           9396 verts
+[scene]   parks           5964 verts
+[scene]   bridges          237 verts
+[scene]   landmark_sagrada_familia    270648 verts
+[scene]   buildings     935295 verts
+[scene]   chimneys           0 verts
+[scene]   far          2211105 verts
+[scene]   glass          10947 verts
+[scene]   terrain      1389534 verts
+[scene]   roads          50808 verts
+[scene]   water           9396 verts
+[scene]   parks           5964 verts
+[scene]   bridges          237 verts
+[scene]   landmark_sagrada_familia    270648 verts
+[fire] 4433 candidate road points
+[fire] 5 large, 14 medium, 46 small fires
+[fire] 4433 candidate road points
+[fire] 5 large, 14 medium, 46 small fires
+[ctx] ready in 25.4s  (1080x1920)
+[ctx] ready in 25.6s  (1080x1920)
+[playblast] 450 frames: render 74.6s, encode 2.1s -> scenes/ensayo-barcelona/previews/playblast.mp4
+[fire] 4433 candidate road points
+[fire] 5 large, 14 medium, 46 small fires
+[fire] 4433 candidate road points
+[fire] 5 large, 14 medium, 46 small fires
+[fire] 4433 candidate road points
+[fire] 5 large, 14 medium, 46 small fires
+[fire] 4433 candidate road points
+[fire] 5 large, 14 medium, 46 small fires
+[ctx] ready in 4.1s  (1080x1920)
+[ctx] ready in 4.3s  (1080x1920)
+[ctx] ready in 4.5s  (1080x1920)
+[ctx] ready in 4.6s  (1080x1920)
+[render] frame   75 done in 0.78s
+[render] frame  225 done in 1.14s
+[render] frame    0 done in 1.53s
+[render] frame  258 done in 1.22s
+[render] frame  372 done in 0.40s
+[render] 5 rendered, 0 cached, 7.2s -> ~/projects/pac-p-p1/scenes/ensayo-barcelona/renders/aov/5435e3bbc59f1c65
+[post] 5/5
+[post] 5 composited, 0 cached, 5.2s -> ~/projects/pac-p-p1/scenes/ensayo-barcelona/renders/post/69c42f6623e99e41
+{"stage": "validate", "status": "done", "seconds": 0.3, "detail": "[scene] ensayo-barcelona: OK"}
+{"stage": "fetch", "status": "cached", "seconds": 0.56, "detail": "osm cached, dem cached"}
+{"stage": "fit", "status": "done", "seconds": 50.61, "detail": "key-fit: mean IoU 0.576 -> 0.732 in 197 evaluations; applied; stages to redo: render,post,loops,audio,encode"}
+{"stage": "playblast", "status": "done", "seconds": 96.8, "detail": "evaluations/playblast_238a8b55f5.json", "findings": 0, "blocking": 0}
+{"stage": "render", "status": "done", "seconds": 7.19, "detail": "5 frames"}
+{"stage": "post", "status": "done", "seconds": 5.25, "detail": "5 frames"}
+{"stage": "evaluate", "status": "failed", "seconds": 36.09, "detail": "9 blocking finding(s) (alta): keys: k1: la silueta no se lee en su frame (IoU 0.38 < 0.6) -> render:75 post loops encode; keys: k1: la forma no se sostiene en +-0.3 s (IoU minimo 0.38 < 0.5) -> render:75 post loops encode; keys: k1: el texto tapa la silueta (90.0 % > 5 %) -> render:75 post loops encode; keys: k2: la silueta no se lee en su frame (IoU 0.41 < 0.6) -> render:258 post loops encode", "findings": 9, "blocking": 9}
+{"run": "ensayo-barcelona", "until": "evaluate", "ok": false, "stopped_at": "evaluate", "seconds": 196.8}
+[run] stopped at evaluate: 9 blocking finding(s) (alta): keys: k1: la silueta no se lee en su frame (IoU 0.38 < 0.6) -> render:75 post loops encode; keys: k1: la forma no se sostiene en +-0.3 s (IoU minimo 0.38 < 0.5) -> render:75 post loops encode; keys: k1: el texto tapa la silueta (90.0 % > 5 %) -> render:75 post loops encode; keys: k2: la silueta no se lee en su frame (IoU 0.41 < 0.6) -> render:258 post loops encode
+[run] suggested plan-change: {"text": {"block_top": 438}}
+[run] plan: redo loops,encode: 1350 frames, ~262 s
+
+[stderr]
+[fire] 4374 candidate road points
+[fire] 5 large, 14 medium, 46 small fires
+[ctx] ready in 2.5s  (270x480)
+
+[exit 1, 197.3 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli frame ensayo-barcelona --stage blocking --frames 75,258,372,0,225 --no-text
+[fire] 4433 candidate road points
+[fire] 5 large, 14 medium, 46 small fires
+[ctx] ready in 3.2s  (1080x1920)
+[frame] scenes/ensayo-barcelona/previews/frames/blocking_f0075.png  0.52s
+[frame] scenes/ensayo-barcelona/previews/frames/blocking_f0258.png  0.41s
+[frame] scenes/ensayo-barcelona/previews/frames/blocking_f0372.png  0.45s
+[frame] scenes/ensayo-barcelona/previews/frames/blocking_f0000.png  0.36s
+[frame] scenes/ensayo-barcelona/previews/frames/blocking_f0225.png  0.33s
+
+[exit 0, 6.4 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli render ensayo-barcelona --frames 75,258,372,0,225
+[render] 0 rendered, 5 cached, 0.1s -> ~/projects/pac-p-p1/scenes/ensayo-barcelona/renders/aov/5435e3bbc59f1c65
+
+[exit 0, 0.4 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli post ensayo-barcelona --frames 75,258,372,0,225
+[post] 0 composited, 5 cached, 0.0s -> ~/projects/pac-p-p1/scenes/ensayo-barcelona/renders/post/69c42f6623e99e41
+
+[exit 0, 0.2 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli evaluate ensayo-barcelona --json
+
+[stderr]
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "~/projects/pac-p-p1/src/cli.py", line 119, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "~/projects/pac-p-p1/src/cli.py", line 76, in main
+    return mod.run(a)
+           ^^^^^^^^^^
+  File "~/projects/pac-p-p1/src/agent/commands/evaluate.py", line 46, in run
+    print(json.dumps({k: res[k] for k in ("path", "summary", "findings", "sheets")}, ensure_ascii=False)
+                         ~~~^^^
+KeyError: 'sheets'
+
+[exit 1, 14.4 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli frame ensayo-barcelona --stage final --frames 75,258,372,0,225
+[fire] 4433 candidate road points
+[fire] 5 large, 14 medium, 46 small fires
+[ctx] ready in 3.0s  (1080x1920)
+[frame] scenes/ensayo-barcelona/previews/frames/final_f0075.png  1.76s
+[frame] scenes/ensayo-barcelona/previews/frames/final_f0258.png  1.42s
+[frame] scenes/ensayo-barcelona/previews/frames/final_f0372.png  1.36s
+[frame] scenes/ensayo-barcelona/previews/frames/final_f0000.png  1.70s
+[frame] scenes/ensayo-barcelona/previews/frames/final_f0225.png  1.65s
+
+[exit 0, 12.0 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli run ensayo-barcelona --until deliver
+{"stage": "validate", "status": "done", "seconds": 0.33, "detail": "[scene] ensayo-barcelona: OK"}
+{"stage": "fetch", "status": "cached", "seconds": 0.62, "detail": "osm cached, dem cached"}
+{"stage": "fit", "status": "cached", "seconds": 0.0, "detail": "key: inputs unchanged since the last fit"}
+{"stage": "playblast", "status": "cached", "seconds": 0.05, "detail": "evaluations/playblast_238a8b55f5.json", "findings": 0, "blocking": 0}
+{"stage": "render", "status": "refused", "seconds": 0.02, "detail": "render needs 445 frames; more than 30 is a full render and the rule is up to 30 frames in coordination. Pass --frames (at most 30) or --allow-full if the user approved it", "frames": 445}
+{"run": "ensayo-barcelona", "until": "deliver", "ok": false, "stopped_at": "render", "seconds": 1.02}
+[run] stopped at render: render needs 445 frames; more than 30 is a full render and the rule is up to 30 frames in coordination. Pass --frames (at most 30) or --allow-full if the user approved it
+
+[exit 2, 1.3 s]

@@ -1,0 +1,19 @@
+{
+  "name": "ig_story_reel",
+  "description": "Production master for Instagram Stories and Reels",
+  "format": {"allowed_names": ["mov", "mp4", "m4a", "3gp", "3g2", "mj2"]},
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "codec_name": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": 30,
+    "fps_tolerance": 0.02,
+    "colour": {"color_space": "bt709", "color_transfer": "bt709", "color_primaries": "bt709"}
+  },
+  "audio": {"required": true, "codec_name": "aac", "sample_rate": 48000, "channels": 2},
+  "sources": [
+    {"url": "https://www.facebook.com/business/ads/facebook-instagram-reels-ads", "note": "Meta recommends vertical 9:16 video, audio and safe-zone placement."}
+  ],
+  "reviewed": "2026-10-25"
+}

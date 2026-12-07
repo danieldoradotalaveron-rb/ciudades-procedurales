@@ -1,0 +1,29 @@
+{
+ "_sources": [
+  "Generic production convention, no single survey; consulted 2026-10-25",
+  "Derived from preset steel_truss_ten_panels with a damage block; generic collapse conventions, no single event"
+ ],
+ "_notes": "Broken variant of steel_truss_ten_panels: panel 6 has collapsed (deck, chords and diagonals gone, the deck slab lies fallen), the neighbouring panels sag toward the gap. Min z is -pier_depth_m (documented exception), size unchanged.",
+ "_expected": {
+  "width_m": 160.0,
+  "height_m": 17.0
+ },
+ "bridge_type": "truss",
+ "length_m": 160.0,
+ "deck_width_m": 9.0,
+ "deck_height_m": 8.0,
+ "deck_thickness_m": 1.0,
+ "truss_depth_m": 9.0,
+ "panel_count": 10,
+ "material": "bridge_steel",
+ "damage": {
+  "gaps": [
+   {
+    "at": 0.5498,
+    "width_m": 15.5
+   }
+  ],
+  "deck_tilt_deg": 15.0,
+  "collapsed_span": true
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "_sources": [
+  "Generic production convention, no single survey; consulted 2026-10-25",
+  "Derived from preset suspension_two_towers with a damage block; generic collapse conventions, no single event"
+ ],
+ "_notes": "Broken variant of suspension_two_towers: 90 m of mid-span deck has dropped (hangers in it hang from the cable as stubs), the rest of the deck droops towards the gap and three more hangers have snapped. Towers and cables intact; min z is -pier_depth_m (documented exception), size unchanged.",
+ "_expected": {
+  "width_m": 300.0,
+  "height_m": 52.0
+ },
+ "bridge_type": "suspension",
+ "length_m": 300.0,
+ "deck_width_m": 20.0,
+ "deck_height_m": 12.0,
+ "deck_thickness_m": 1.5,
+ "tower_height_m": 40.0,
+ "cable_sag_m": 22.0,
+ "hanger_spacing_m": 15.0,
+ "material": "bridge_steel",
+ "damage": {
+  "gaps": [
+   {
+    "at": 0.5,
+    "width_m": 90.0
+   }
+  ],
+  "deck_tilt_deg": 8.0,
+  "missing_hangers": 3,
+  "collapsed_span": true
+ }
+}

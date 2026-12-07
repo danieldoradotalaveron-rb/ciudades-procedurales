@@ -1,0 +1,23 @@
+{
+  "_description": "Almost still: the camera barely sinks and returns, with the faint tremor of someone holding their breath.",
+  "_notes": "No travel to speak of: 12 m of dolly and 4 m of lift (ease loop) plus a visible but small shake. For key silhouettes that must be read as a still image. DATA: patch for scene.json::camera.rig (src/core/camera_rigs.py). `_loop` says how the 15 s loop closes: 'loop' = ease loop (there and back), 'closed' = closed spline.",
+  "_suits": [
+    "any silhouette, especially precise ones",
+    "text-heavy frames",
+    "scenes with many events, so the camera does not compete"
+  ],
+  "_warnings": [
+    "Looks static on a phone if the shake is below 0.05 m; this is intentional."
+  ],
+  "_loop": "loop",
+  "rig": {
+    "use": "move",
+    "dolly_m": 12,
+    "dz_m": 4,
+    "ease": "loop",
+    "shake": {
+      "pos_m": 0.15,
+      "ang_deg": 0.08
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "_comment": "Third pass: ceniza again with the pixel style after the halftone dot field. apagon_azul on Porto repeated with the blue ramps.",
+  "recipes": {
+    "ceniza": [
+      "ensayo-barcelona",
+      "ensayo-porto"
+    ],
+    "apagon_azul": [
+      "ensayo-porto"
+    ]
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "capability": "scene_patch",
+  "models": [
+    {
+      "model": "qwen3.5:4b",
+      "backend": "ollama",
+      "cases": 14,
+      "valid": 13,
+      "valid_rate": 0.9285714285714286,
+      "exact": 10,
+      "exact_rate": 0.7142857142857143,
+      "paths": 12,
+      "paths_rate": 0.8571428571428571,
+      "attempts_per_valid": 1.0,
+      "vram_peak_mb": 5089.0,
+      "latency_p50_ms": 457.382,
+      "latency_p95_ms": 1287.666,
+      "tokens": 8094,
+      "cost_eur": 0.0,
+      "failures": [
+        {
+          "case": "timeline-hand-flare@hand",
+          "error": "scene_patch failed after 3 attempt(s): $.patch: result is not a valid scene: resolve: camera.drama.kicks[0].t_s: unknown timeline event 'blast_1'; $.patch: result is not a valid scene: resolve: camera.drama.kicks[0].t_s: unknown timeline event 'blast_1'; $.patch: result is not a valid scene: resolve: camera.drama.kicks[0].t_s: unknown timeline event 'blast_1'"
+        }
+      ]
+    },
+    {
+      "model": "qwen3.5:9b",
+      "backend": "ollama",
+      "cases": 14,
+      "valid": 14,
+      "valid_rate": 1.0,
+      "exact": 13,
+      "exact_rate": 0.9285714285714286,
+      "paths": 14,
+      "paths_rate": 1.0,
+      "attempts_per_valid": 1.0,
+      "vram_peak_mb": 7709.0,
+      "latency_p50_ms": 655.969,
+      "latency_p95_ms": 4268.903,
+      "tokens": 9278,
+      "cost_eur": 0.0,
+      "failures": []
+    },
+    {
+      "model": "gpt-oss:20b",
+      "backend": "ollama",
+      "cases": 14,
+      "valid": 13,
+      "valid_rate": 0.9285714285714286,
+      "exact": 10,
+      "exact_rate": 0.7142857142857143,
+      "paths": 12,
+      "paths_rate": 0.8571428571428571,
+      "attempts_per_valid": 1.0,
+      "vram_peak_mb": 13603.0,
+      "latency_p50_ms": 447.222,
+      "latency_p95_ms": 2726.353,
+      "tokens": 9155,
+      "cost_eur": 0.0,
+      "failures": [
+        {
+          "case": "text-body-size@d444b28",
+          "error": "scene_patch failed after 3 attempt(s): $.patch: result is not a valid scene: /line2: unknown top-level section; /line3: unknown top-level section; /line4: unknown top-level section; $.patch: result is not a valid scene: /line2: unknown top-level section; /line3: unknown top-level section; /line4: unknown top-level section; $.patch: result is not a valid scene: /line2: unknown top-level section; /line3: unknown top-level section; /line4: unknown top-level section"
+        }
+      ]
+    }
+  ],
+  "reasoning_effort": "per-candidate default"
+}

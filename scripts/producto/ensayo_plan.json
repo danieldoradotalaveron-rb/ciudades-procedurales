@@ -1,0 +1,41 @@
+{
+  "_comment": "Three cities for the P2 rehearsal: one with data that already works (Barcelona), one with coast and relief and no preparation (Porto), one unprepared inland (Florence). Keys from data/silhouettes/pack_v1 chosen by hero type. Place names are data of this plan, never code.",
+  "cities": [
+    {
+      "slug": "ensayo-barcelona",
+      "place": "Sagrada Familia, Barcelona",
+      "latlon": "41.40363,2.17436",
+      "region": "barcelona",
+      "landmark": "spire_cluster/sagrada_familia",
+      "mood": "blue_blackout",
+      "brief": "Barcelona after the collapse: the basilica's spires against the night, a district losing its lights, people queueing under a barricade. Melancholic, blue night.",
+      "keys": [
+        "data/silhouettes/pack_v1/images/city_003_iron_spires__kf01.png",
+        "data/silhouettes/pack_v1/images/city_003_iron_spires__kf02.png",
+        "data/silhouettes/pack_v1/images/city_003_iron_spires__kf03.png"
+      ]
+    },
+    {
+      "slug": "ensayo-porto",
+      "place": "Ponte Luís I, Porto, Portugal",
+      "mood": "rain_wake",
+      "brief": "Porto after the collapse: the iron bridge over the river between the two banks, steady rain on wet wreckage, a queue waiting in the wet, the hills of the old town behind.",
+      "keys": [
+        "data/silhouettes/pack_v1/images/city_029_bridge_town__kf01.png",
+        "data/silhouettes/pack_v1/images/city_029_bridge_town__kf02.png",
+        "data/silhouettes/pack_v1/images/city_029_bridge_town__kf03.png"
+      ]
+    },
+    {
+      "slug": "ensayo-florencia",
+      "place": "Cattedrale di Santa Maria del Fiore, Firenze",
+      "mood": "grey_vigil",
+      "brief": "Florence after the collapse: the great dome over the roofs at a grey dawn in cold fog, the city almost intact, people gathered in the square, a siren far away.",
+      "keys": [
+        "data/silhouettes/pack_v1/images/city_036_ice_frontier__kf01.png",
+        "data/silhouettes/pack_v1/images/city_036_ice_frontier__kf02.png",
+        "data/silhouettes/pack_v1/images/city_036_ice_frontier__kf03.png"
+      ]
+    }
+  ]
+}

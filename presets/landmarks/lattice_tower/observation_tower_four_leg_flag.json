@@ -1,0 +1,29 @@
+{
+ "_sources": [
+  "https://en.wikipedia.org/wiki/Blackpool_Tower (consulted 2026-10-25)"
+ ],
+ "_notes": "Data: total height about 158.1 m (to the flagpole), top deck 120 m. Convention: leg spacing 30 m (the base is hidden by the building), top width, deck side, 18 m flag mast, panels and bar diameter.",
+ "_expected": {
+  "width_m": 31.7,
+  "height_m": 157.9
+ },
+ "legs": 4,
+ "base_width_m": 30.0,
+ "top_width_m": 8.0,
+ "height_m": 158.1,
+ "curvature": 0.3,
+ "platforms": [
+  {
+   "height_m": 120,
+   "side_m": 14
+  }
+ ],
+ "pattern": "x",
+ "panels": 5,
+ "bar_thickness_m": 1.7,
+ "antenna": {
+  "height_m": 18.0,
+  "radius_m": 0.85
+ },
+ "material": "lattice_steel"
+}

@@ -1,0 +1,15 @@
+{
+ "_description": "A slim modern turbine with three blades.",
+ "_tags": [
+  "turbine",
+  "modern"
+ ],
+ "params": {
+  "rule": "turbine",
+  "height_m": 40,
+  "blades": 3,
+  "blade_len_m": 22,
+  "blade_w_m": 2.2,
+  "cycles_per_loop": 5
+ }
+}

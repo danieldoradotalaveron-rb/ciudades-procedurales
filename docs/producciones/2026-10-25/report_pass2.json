@@ -1,0 +1,98 @@
+[
+ {
+  "recipe": "vigilia_gris",
+  "scene": "ensayo-barcelona",
+  "frames": [
+   258
+  ],
+  "applied": true,
+  "errors": [],
+  "exit": 0,
+  "seconds": 54.0,
+  "traceback": false
+ },
+ {
+  "recipe": "vigilia_gris",
+  "scene": "ensayo-porto",
+  "frames": [
+   258
+  ],
+  "applied": true,
+  "errors": [],
+  "exit": 0,
+  "seconds": 41.8,
+  "traceback": false
+ },
+ {
+  "recipe": "derrumbe_ambar",
+  "scene": "ensayo-porto",
+  "frames": [
+   258
+  ],
+  "applied": true,
+  "errors": [],
+  "exit": 0,
+  "seconds": 38.9,
+  "traceback": false
+ },
+ {
+  "recipe": "lluvia_gris",
+  "scene": "ensayo-barcelona",
+  "frames": [
+   258
+  ],
+  "applied": true,
+  "errors": [],
+  "exit": 0,
+  "seconds": 227.9,
+  "traceback": false
+ },
+ {
+  "recipe": "ceniza",
+  "scene": "ensayo-porto",
+  "frames": [
+   258
+  ],
+  "applied": true,
+  "errors": [],
+  "exit": 0,
+  "seconds": 84.4,
+  "traceback": false
+ },
+ {
+  "recipe": "apagon_azul",
+  "scene": "ensayo-barcelona",
+  "frames": [
+   258
+  ],
+  "applied": true,
+  "errors": [],
+  "exit": 0,
+  "seconds": 53.3,
+  "traceback": false
+ },
+ {
+  "recipe": "niebla_salada",
+  "scene": "ensayo-porto",
+  "frames": [
+   258
+  ],
+  "applied": true,
+  "errors": [],
+  "exit": 0,
+  "seconds": 27.4,
+  "traceback": false
+ },
+ {
+  "recipe": "niebla_salada",
+  "scene": "ensayo-barcelona",
+  "frames": [
+   258
+  ],
+  "applied": true,
+  "errors": [],
+  "exit": 0,
+  "seconds": 50.2,
+  "traceback": false
+ }
+]

@@ -1,0 +1,23 @@
+{
+ "_description": "A small single-aisle chapel with one tower, for a hamlet or a plan-scale hero.",
+ "_tags": [
+  "small",
+  "stone",
+  "interior"
+ ],
+ "params": {
+  "nave_length_m": 24,
+  "nave_width_m": 8,
+  "wall_height_m": 10,
+  "roof_rise_m": 5,
+  "aisle_width_m": 0,
+  "transept_span_m": 0,
+  "towers": 1,
+  "tower_size_m": 5,
+  "tower_height_m": 20,
+  "spire_height_m": 9,
+  "buttresses": 3,
+  "buttress_depth_m": 2.0,
+  "rose_window": false
+ }
+}

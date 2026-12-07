@@ -1,0 +1,793 @@
+{
+ "_description": "Bridge from the silhouette generator's vocabulary (family, hero, event, beat) to our library. Data only: src/silbench/mapping.py loads and checks it. fit = good | approx | gap | none (none = off-theme by design). Every gap names who closes it: G (kits), E (effects), B (presets and regions).",
+ "profiles": {
+  "heights": {
+   "low_dense": {
+    "mode": "choice",
+    "values": [
+     9,
+     12,
+     15,
+     21
+    ],
+    "p": [
+     0.35,
+     0.3,
+     0.25,
+     0.1
+    ],
+    "jitter_m": 0.8
+   },
+   "midrise": {
+    "mode": "choice",
+    "values": [
+     15,
+     21,
+     27,
+     36
+    ],
+    "p": [
+     0.3,
+     0.35,
+     0.25,
+     0.1
+    ],
+    "jitter_m": 1.2
+   },
+   "high_rise": {
+    "mode": "choice",
+    "values": [
+     30,
+     45,
+     70,
+     110
+    ],
+    "p": [
+     0.3,
+     0.3,
+     0.25,
+     0.15
+    ],
+    "jitter_m": 2.0
+   },
+   "broken_low": {
+    "mode": "choice",
+    "values": [
+     6,
+     9,
+     12,
+     18
+    ],
+    "p": [
+     0.35,
+     0.3,
+     0.25,
+     0.1
+    ],
+    "jitter_m": 1.0
+   }
+  },
+  "damage": {
+   "intact": {},
+   "worn": {
+    "collapsed_share": 0.08,
+    "lost_floors_share": 0.2,
+    "max_lost_floors": 3,
+    "gutted_share": 0.15
+   },
+   "ruined": {
+    "collapsed_share": 0.3,
+    "lost_floors_share": 0.35,
+    "max_lost_floors": 4,
+    "gutted_share": 0.25
+   },
+   "razed": {
+    "collapsed_share": 0.5,
+    "lost_floors_share": 0.3,
+    "max_lost_floors": 5,
+    "gutted_share": 0.3
+   }
+  },
+  "roof": {
+   "flat": {
+    "style": "flat"
+   },
+   "pitched": {
+    "style": "pitched",
+    "pitch_deg": 35.0
+   },
+   "mansard": {
+    "style": "mansard",
+    "pitch_deg": 30.0
+   }
+  }
+ },
+ "families": {
+  "ruined_europe": {
+   "region": "paris",
+   "region_fit": "good",
+   "city_style": {
+    "heights": "midrise",
+    "damage": "ruined",
+    "roof": "mansard"
+   },
+   "planes": [
+    "bg_broken_skyline",
+    "mid_collapsed_block"
+   ]
+  },
+  "brutalist": {
+   "region": "madrid",
+   "region_fit": "approx",
+   "city_style": {
+    "heights": "high_rise",
+    "damage": "worn",
+    "roof": "flat"
+   },
+   "planes": [
+    "mid_collapsed_block",
+    "fg_street_after"
+   ],
+   "note": "no regional profile for concrete slab districts (ask B)"
+  },
+  "gothic": {
+   "region": "paris",
+   "region_fit": "good",
+   "city_style": {
+    "heights": "midrise",
+    "damage": "worn",
+    "roof": "pitched"
+   },
+   "planes": [
+    "bg_broken_skyline",
+    "fg_burnt_avenue"
+   ]
+  },
+  "industrial": {
+   "region": "new_york",
+   "region_fit": "approx",
+   "city_style": {
+    "heights": "midrise",
+    "damage": "worn",
+    "roof": "flat"
+   },
+   "planes": [
+    "mid_collapsed_block",
+    "xfg_cables_and_ash"
+   ],
+   "note": "no industrial-estate regional profile (ask B)"
+  },
+  "asian_futurist": {
+   "region": "tokyo",
+   "region_fit": "good",
+   "city_style": {
+    "heights": "high_rise",
+    "damage": "worn",
+    "roof": "flat"
+   },
+   "planes": [
+    "bg_drifting_pall",
+    "far_blackout_horizon"
+   ]
+  },
+  "coastal": {
+   "region": "lisbon",
+   "region_fit": "approx",
+   "city_style": {
+    "heights": "low_dense",
+    "damage": "worn",
+    "roof": "pitched"
+   },
+   "planes": [
+    "bg_broken_skyline",
+    "fg_street_after"
+   ]
+  },
+  "cliff": {
+   "region": "lisbon",
+   "region_fit": "approx",
+   "city_style": {
+    "heights": "low_dense",
+    "damage": "worn",
+    "roof": "pitched"
+   },
+   "planes": [
+    "bg_broken_skyline"
+   ],
+   "note": "needs steep relief: the DEM must come from the place, not from the profile"
+  },
+  "ancient": {
+   "region": "madrid",
+   "region_fit": "approx",
+   "city_style": {
+    "heights": "low_dense",
+    "damage": "ruined",
+    "roof": "flat"
+   },
+   "planes": [
+    "bg_broken_skyline",
+    "mid_collapsed_block"
+   ],
+   "note": "no ancient/walled-town regional profile (ask B)"
+  },
+  "port": {
+   "region": "barcelona",
+   "region_fit": "approx",
+   "city_style": {
+    "heights": "midrise",
+    "damage": "worn",
+    "roof": "flat"
+   },
+   "planes": [
+    "mid_collapsed_block",
+    "xfg_cables_and_ash"
+   ]
+  },
+  "highway": {
+   "region": "new_york",
+   "region_fit": "approx",
+   "city_style": {
+    "heights": "midrise",
+    "damage": "worn",
+    "roof": "flat"
+   },
+   "planes": [
+    "fg_burnt_avenue",
+    "xfg_cables_and_ash"
+   ]
+  },
+  "vertical_slums": {
+   "region": "tokyo",
+   "region_fit": "approx",
+   "city_style": {
+    "heights": "midrise",
+    "damage": "ruined",
+    "roof": "flat"
+   },
+   "planes": [
+    "mid_collapsed_block",
+    "xfg_cables_and_ash"
+   ]
+  },
+  "electrical": {
+   "region": "madrid",
+   "region_fit": "approx",
+   "city_style": {
+    "heights": "midrise",
+    "damage": "worn",
+    "roof": "flat"
+   },
+   "planes": [
+    "xfg_cables_and_ash",
+    "far_blackout_horizon"
+   ]
+  },
+  "volcanic": {
+   "region": "madrid",
+   "region_fit": "none",
+   "city_style": {
+    "heights": "low_dense",
+    "damage": "ruined",
+    "roof": "flat"
+   },
+   "planes": [
+    "bg_drifting_pall",
+    "far_horizon_glow"
+   ],
+   "note": "no volcanic-terrain profile (ask B)"
+  },
+  "amusement": {
+   "region": "madrid",
+   "region_fit": "approx",
+   "city_style": {
+    "heights": "low_dense",
+    "damage": "ruined",
+    "roof": "flat"
+   },
+   "planes": [
+    "bg_dead_grove",
+    "fg_street_after"
+   ]
+  },
+  "modular": {
+   "region": "new_york",
+   "region_fit": "approx",
+   "city_style": {
+    "heights": "midrise",
+    "damage": "worn",
+    "roof": "flat"
+   },
+   "planes": [
+    "mid_collapsed_block"
+   ]
+  },
+  "rural": {
+   "region": "madrid",
+   "region_fit": "none",
+   "city_style": {
+    "heights": "low_dense",
+    "damage": "worn",
+    "roof": "pitched"
+   },
+   "planes": [
+    "bg_dead_grove"
+   ],
+   "note": "no rural regional profile (ask B)"
+  },
+  "surveillance": {
+   "region": "new_york",
+   "region_fit": "approx",
+   "city_style": {
+    "heights": "high_rise",
+    "damage": "worn",
+    "roof": "flat"
+   },
+   "planes": [
+    "fg_street_after",
+    "far_blackout_horizon"
+   ]
+  },
+  "ice": {
+   "region": "madrid",
+   "region_fit": "none",
+   "city_style": {
+    "heights": "low_dense",
+    "damage": "worn",
+    "roof": "flat"
+   },
+   "planes": [
+    "bg_drifting_pall"
+   ],
+   "note": "no cold-climate profile (ask B)"
+  },
+  "collapsed_city": {
+   "region": "paris",
+   "region_fit": "good",
+   "city_style": {
+    "heights": "broken_low",
+    "damage": "razed",
+    "roof": "mansard"
+   },
+   "planes": [
+    "bg_broken_skyline",
+    "mid_collapsed_block",
+    "fg_street_after"
+   ]
+  },
+  "barricaded_district": {
+   "region": "paris",
+   "region_fit": "good",
+   "city_style": {
+    "heights": "midrise",
+    "damage": "ruined",
+    "roof": "mansard"
+   },
+   "planes": [
+    "fg_barricade_line",
+    "mid_collapsed_block"
+   ]
+  },
+  "fallen_bridges": {
+   "region": "lisbon",
+   "region_fit": "approx",
+   "city_style": {
+    "heights": "midrise",
+    "damage": "ruined",
+    "roof": "pitched"
+   },
+   "planes": [
+    "bg_broken_skyline",
+    "mid_collapsed_block"
+   ]
+  },
+  "crowd_square": {
+   "region": "madrid",
+   "region_fit": "good",
+   "city_style": {
+    "heights": "midrise",
+    "damage": "worn",
+    "roof": "pitched"
+   },
+   "planes": [
+    "mid_vigil_square",
+    "mid_crowd_and_fires"
+   ]
+  },
+  "smoke_city": {
+   "region": "new_york",
+   "region_fit": "approx",
+   "city_style": {
+    "heights": "midrise",
+    "damage": "ruined",
+    "roof": "flat"
+   },
+   "planes": [
+    "bg_drifting_pall",
+    "mid_collapsed_block"
+   ]
+  },
+  "science_fiction": {
+   "region": "tokyo",
+   "region_fit": "none",
+   "city_style": {
+    "heights": "high_rise",
+    "damage": "intact",
+    "roof": "flat"
+   },
+   "planes": [],
+   "note": "off-theme: stress only"
+  },
+  "alien": {
+   "region": "madrid",
+   "region_fit": "none",
+   "city_style": {
+    "heights": "low_dense",
+    "damage": "intact",
+    "roof": "flat"
+   },
+   "planes": [],
+   "note": "off-theme: stress only"
+  },
+  "cavern": {
+   "region": "madrid",
+   "region_fit": "none",
+   "city_style": {
+    "heights": "low_dense",
+    "damage": "intact",
+    "roof": "flat"
+   },
+   "planes": [],
+   "note": "off-theme: stress only"
+  },
+  "retrofuturist": {
+   "region": "new_york",
+   "region_fit": "none",
+   "city_style": {
+    "heights": "high_rise",
+    "damage": "intact",
+    "roof": "flat"
+   },
+   "planes": [],
+   "note": "off-theme: stress only"
+  },
+  "organic": {
+   "region": "madrid",
+   "region_fit": "none",
+   "city_style": {
+    "heights": "low_dense",
+    "damage": "intact",
+    "roof": "flat"
+   },
+   "planes": [],
+   "note": "off-theme: stress only"
+  },
+  "floating": {
+   "region": "madrid",
+   "region_fit": "none",
+   "city_style": {
+    "heights": "low_dense",
+    "damage": "intact",
+    "roof": "flat"
+   },
+   "planes": [],
+   "note": "off-theme: stress only"
+  }
+ },
+ "heroes": {
+  "tower": {
+   "landmark": {
+    "type": "lattice_tower",
+    "preset": "curved_four_leg_iron_tower"
+   },
+   "fit": "good"
+  },
+  "monolith": {
+   "landmark": {
+    "type": "spire_cluster",
+    "preset": "supertall_single_stepped"
+   },
+   "fit": "approx",
+   "note": "nearest silhouette: a single stepped supertall; the chamfered slab top is not a parameter"
+  },
+  "arcology": {
+   "landmark": {
+    "type": "kit",
+    "kit": "brutalist_block",
+    "preset": "squat_megablock"
+   },
+   "fit": "approx",
+   "pending": "landmark type 'kit' is pending in A (docs/GRAMATICA_KITS.md)"
+  },
+  "cathedral": {
+   "landmark": {
+    "type": "spire_cluster",
+    "preset": "gothic_cathedral_notre_dame"
+   },
+   "fit": "good"
+  },
+  "refinery": {
+   "landmark": {
+    "type": "kit",
+    "kit": "industrial_plant",
+    "preset": "refinery_stacks"
+   },
+   "fit": "approx",
+   "pending": "landmark type 'kit' is pending in A (docs/GRAMATICA_KITS.md)"
+  },
+  "pagoda": {
+   "landmark": null,
+   "fit": "gap",
+   "gap": "no tiered flared-roof tower (pagoda): a generic 'tiered_tower' kit with roof flare and tier count as parameters would also serve minarets and stepped temples",
+   "ask": "G"
+  },
+  "lighthouse": {
+   "landmark": {
+    "type": "kit",
+    "kit": "tower",
+    "preset": "watch_tower_slim"
+   },
+   "fit": "approx",
+   "pending": "landmark type 'kit' is pending in A (docs/GRAMATICA_KITS.md)"
+  },
+  "viaduct": {
+   "landmark": {
+    "type": "bridge",
+    "preset": "stone_arch_twelve_two_arms"
+   },
+   "fit": "good"
+  },
+  "bridge": {
+   "landmark": {
+    "type": "bridge",
+    "preset": "suspension_two_towers"
+   },
+   "fit": "good"
+  },
+  "terrace": {
+   "landmark": {
+    "type": "kit",
+    "kit": "brutalist_block",
+    "preset": "stepped_terraces"
+   },
+   "fit": "approx",
+   "pending": "landmark type 'kit' is pending in A (docs/GRAMATICA_KITS.md)"
+  },
+  "citadel": {
+   "landmark": {
+    "type": "kit",
+    "kit": "tower",
+    "preset": "stone_keep_round"
+   },
+   "fit": "approx",
+   "pending": "landmark type 'kit' is pending in A (docs/GRAMATICA_KITS.md)"
+  },
+  "crane": {
+   "landmark": {
+    "type": "kit",
+    "kit": "industrial_plant",
+    "preset": "dockside_cranes"
+   },
+   "fit": "approx",
+   "pending": "landmark type 'kit' is pending in A (docs/GRAMATICA_KITS.md)"
+  },
+  "ship": {
+   "landmark": null,
+   "fit": "gap",
+   "gap": "no hull generator (ship, barge, ferry): a hull with superstructure and cranes as parameters would also serve a drowned ferry or a barge",
+   "ask": "G"
+  },
+  "stack": {
+   "landmark": {
+    "type": "kit",
+    "kit": "brutalist_block",
+    "preset": "tower_slab_cores"
+   },
+   "fit": "approx",
+   "pending": "landmark type 'kit' is pending in A (docs/GRAMATICA_KITS.md)"
+  },
+  "dome": {
+   "landmark": {
+    "type": "dome",
+    "preset": "rotunda_hemisphere_oculus"
+   },
+   "fit": "good"
+  },
+  "antenna": {
+   "landmark": {
+    "type": "lattice_tower",
+    "preset": "broadcast_tower_two_deck"
+   },
+   "fit": "good"
+  },
+  "pylon": {
+   "landmark": {
+    "type": "lattice_tower",
+    "preset": "transmission_pylon_four_leg"
+   },
+   "fit": "good"
+  },
+  "spire": {
+   "landmark": {
+    "type": "spire_cluster",
+    "preset": "art_deco_setback_tower"
+   },
+   "fit": "approx",
+   "note": "a setback tower stands in for a bare spire; a thin spire generator would fit better"
+  },
+  "watchtower": {
+   "landmark": {
+    "type": "kit",
+    "kit": "tower",
+    "preset": "watch_tower_slim"
+   },
+   "fit": "approx",
+   "pending": "landmark type 'kit' is pending in A (docs/GRAMATICA_KITS.md)"
+  },
+  "wheel": {
+   "landmark": null,
+   "fit": "gap",
+   "gap": "no ring or wheel generator (observation wheel, gasometer, stadium ring): a spoked ring on a base as parameters",
+   "ask": "G"
+  },
+  "windmill": {
+   "landmark": null,
+   "fit": "gap",
+   "gap": "no rotor-on-tower generator (windmill, wind turbine): tower plus N blades as parameters",
+   "ask": "G"
+  },
+  "collapsed": {
+   "landmark": {
+    "type": "kit",
+    "kit": "ruin_field",
+    "preset": "industrial_aftermath",
+    "state": 0.6
+   },
+   "fit": "approx",
+   "pending": "landmark type 'kit' is pending in A (docs/GRAMATICA_KITS.md)"
+  },
+  "fallen_bridge": {
+   "landmark": {
+    "type": "bridge",
+    "preset": "suspension_two_towers"
+   },
+   "fit": "approx",
+   "gap": "the bridge generator has no damage state (broken span); kits do (state 0..1)",
+   "ask": "G"
+  },
+  "orbital": {
+   "landmark": null,
+   "fit": "none",
+   "gap": "off-theme: stress only"
+  },
+  "crystal": {
+   "landmark": null,
+   "fit": "none",
+   "gap": "off-theme: stress only"
+  },
+  "cavegate": {
+   "landmark": null,
+   "fit": "none",
+   "gap": "off-theme: stress only"
+  },
+  "floating": {
+   "landmark": null,
+   "fit": "none",
+   "gap": "off-theme: stress only"
+  },
+  "mushroom": {
+   "landmark": null,
+   "fit": "none",
+   "gap": "off-theme: stress only"
+  }
+ },
+ "events": {
+  "smoke_rise": {
+   "timeline": [
+    "smoke_column_born"
+   ],
+   "layers": [
+    "fires"
+   ],
+   "fit": "good"
+  },
+  "smoke_columns": {
+   "timeline": [
+    "smoke_column_born"
+   ],
+   "layers": [
+    "fires"
+   ],
+   "atmosphere": "oil_pall",
+   "fit": "good"
+  },
+  "drone_swarm": {
+   "timeline": [
+    "drone_sweep"
+   ],
+   "layers": [
+    "drones"
+   ],
+   "fit": "good"
+  },
+  "moon_rise": {
+   "timeline": [],
+   "layers": [],
+   "look": "blue-night",
+   "fit": "gap",
+   "ask": "E",
+   "gap": "no moon or sky-disc element: a parametric celestial disc (moon, sun, eclipse) with phase and rise path"
+  },
+  "flood_rise": {
+   "timeline": [],
+   "layers": [],
+   "fit": "gap",
+   "ask": "E",
+   "gap": "no rising-water effect: a water level that climbs over the loop and floods the streets (also tide or burst main)"
+  },
+  "dust_storm": {
+   "timeline": [
+    "dust_wave"
+   ],
+   "layers": [
+    "dust_motes"
+   ],
+   "atmosphere": "dust_dawn",
+   "fit": "good"
+  },
+  "searchlights": {
+   "timeline": [
+    "drone_sweep"
+   ],
+   "layers": [
+    "drones"
+   ],
+   "fit": "approx",
+   "ask": "E",
+   "gap": "the layers only have searchlights on drones and airships: ground-based beams that sweep the sky would also serve flares and lighthouses"
+  },
+  "crowd_march": {
+   "timeline": [],
+   "layers": [
+    "crowds"
+   ],
+   "people": "exodus/road_flight",
+   "fit": "good"
+  },
+  "collapse": {
+   "timeline": [
+    "facade_collapse",
+    "aftershock",
+    "dust_wave"
+   ],
+   "layers": [],
+   "kit_state_event": "collapse",
+   "fit": "good"
+  }
+ },
+ "beats": {
+  "ESTABLISH": {
+   "key": 1,
+   "default_t_s": 2.5
+  },
+  "APPROACH": {
+   "key": 2,
+   "default_t_s": 8.6
+  },
+  "REVEAL": {
+   "key": 3,
+   "default_t_s": 12.4
+  }
+ },
+ "rigs": {
+  "elevation": {
+   "use": "spline",
+   "closed": true,
+   "note": "Closed Catmull-Rom through the three key poses; the pull-back from REVEAL to ESTABLISH closes the loop. Distance and lateral shift per beat come from silgen's camera phases."
+  },
+  "perspective": {
+   "use": "spline",
+   "closed": true,
+   "note": "Same, plus a descent: camera height and distance to the hero fall from ESTABLISH to REVEAL."
+  }
+ }
+}

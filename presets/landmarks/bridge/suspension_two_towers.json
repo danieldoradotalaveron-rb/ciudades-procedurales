@@ -1,0 +1,19 @@
+{
+ "_sources": [
+  "Generic production convention, no single survey; consulted 2026-10-25"
+ ],
+ "_notes": "Dimensions are production conventions for a two-tower suspension bridge, not measured data.",
+ "_expected": {
+  "width_m": 300.0,
+  "height_m": 52.0
+ },
+ "bridge_type": "suspension",
+ "length_m": 300.0,
+ "deck_width_m": 20.0,
+ "deck_height_m": 12.0,
+ "deck_thickness_m": 1.5,
+ "tower_height_m": 40.0,
+ "cable_sag_m": 22.0,
+ "hanger_spacing_m": 15.0,
+ "material": "bridge_steel"
+}

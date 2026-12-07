@@ -1,0 +1,16 @@
+{
+ "_description": "A tall slim minaret with balconies and a pointed cap.",
+ "_tags": [
+  "minaret",
+  "slim"
+ ],
+ "params": {
+  "rule": "minaret",
+  "tiers": 4,
+  "base_size_m": 7,
+  "shrink": 0.88,
+  "tier_h_m": 9,
+  "roof_flare_m": 1.1,
+  "finial_m": 5
+ }
+}

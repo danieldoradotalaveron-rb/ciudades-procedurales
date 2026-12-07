@@ -1,0 +1,99 @@
+{
+  "_description": "A dense crowd in the open with columns of smoke rising behind them from fresh fires.",
+  "_plane": "mid",
+  "_notes": "Mass at 250-900 m is a few px per person: dense_mass presets are meant for it. Smoke columns carry the fire; no fire layer is touched here.",
+  "details": [
+    {
+      "generator": "rubble_heap",
+      "preset": "collapsed_masonry_mound",
+      "count": [
+        10,
+        24
+      ],
+      "on": "open",
+      "scale": [
+        1.6,
+        3.2
+      ],
+      "spacing_m": {
+        "range": [
+          10,
+          16
+        ]
+      }
+    },
+    {
+      "generator": "wrecked_vehicle",
+      "preset": {
+        "choice": [
+          "bus_burnt_out",
+          "car_overturned"
+        ]
+      },
+      "count": [
+        2,
+        6
+      ],
+      "on": "road",
+      "scale": [
+        1.6,
+        2.2
+      ],
+      "spacing_m": {
+        "range": [
+          30,
+          45
+        ]
+      }
+    }
+  ],
+  "people": [
+    {
+      "kind": "dense_mass",
+      "preset": {
+        "choice": [
+          "packed_square",
+          "restless_crowd"
+        ]
+      },
+      "patches": [
+        1,
+        3
+      ],
+      "on": "open",
+      "count": [
+        200,
+        420
+      ]
+    }
+  ],
+  "events": [
+    {
+      "recipe": "smoke_column_born",
+      "t_frac": [
+        0.15,
+        0.4
+      ]
+    },
+    {
+      "recipe": "smoke_column_born",
+      "t_frac": [
+        0.4,
+        0.8
+      ],
+      "chance": 0.7
+    }
+  ],
+  "pair_atmosphere": {
+    "choice": [
+      "reddish_haze",
+      "oil_pall"
+    ]
+  },
+  "pair_look": {
+    "choice": [
+      "amber-dusk",
+      "bruised-violet"
+    ]
+  }
+}

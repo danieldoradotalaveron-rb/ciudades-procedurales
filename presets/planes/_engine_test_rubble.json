@@ -1,0 +1,8 @@
+{
+  "_description": "Engine test recipe (A11): chunky rubble on the open ground of the plane. Agent C writes the real library.",
+  "details": [
+    {"generator": "primitive_blocks", "params": {"size_m": 1.0}, "count": [80, 120], "on": "open", "scale": [1.5, 3.0],
+     "material": "concrete_broken", "spacing_m": 4}
+  ],
+  "layers": {"dust_motes": {"count": 300, "intensity": 0.4}}
+}

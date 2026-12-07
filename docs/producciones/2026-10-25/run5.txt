@@ -1,0 +1,4 @@
+[vigilia_gris] ensayo-florencia: applied=True exit=0 45.6s
+[derrumbe_ambar] ensayo-florencia: applied=True exit=0 51.4s
+[lluvia_gris] ensayo-florencia: applied=True exit=0 32.2s
+[ceniza] ensayo-florencia: applied=True exit=0 31.1s

@@ -1,0 +1,95 @@
+{
+  "_description": "A fallen mains cable arcs: two to four stuttering blue-white flashes, a few tenths of a second apart.",
+  "_notes": "Today: a burst of short flashes. Waits for A14: the spark particles at the cable (a position) and the crackle sound.",
+  "type": "flash",
+  "params": {
+    "dur_s": [
+      0.4,
+      1.2
+    ]
+  },
+  "envelope": {
+    "attack_s": [
+      0.005,
+      0.02
+    ],
+    "decay_s": [
+      0.08,
+      0.2
+    ],
+    "peak": [
+      0.15,
+      0.35
+    ],
+    "shape": "exp",
+    "flicker": [
+      0.3,
+      0.6
+    ]
+  },
+  "camera_kick": null,
+  "sound": {
+    "description": "Dry electrical crackle, 2-4 snaps, a brief buzz between them.",
+    "layers": [
+      "crackle",
+      "buzz"
+    ],
+    "gain_db": [
+      -10.0,
+      -4.0
+    ],
+    "delay_s": [
+      0.0,
+      0.3
+    ]
+  },
+  "footprint": {
+    "radius_m": [
+      2.0,
+      6.0
+    ],
+    "height_m": [
+      0.0,
+      6.0
+    ],
+    "screen": "low",
+    "light": "cool"
+  },
+  "place": {
+    "band": "low",
+    "on": "road",
+    "distance_m": [
+      40,
+      300
+    ],
+    "see_height_m": 3.0,
+    "visible": true,
+    "text": false
+  },
+  "events": [
+    {
+      "name": "arc",
+      "type": "flash",
+      "offset_s": 0.0,
+      "count": [
+        2,
+        4
+      ],
+      "gap_s": [
+        0.06,
+        0.22
+      ],
+      "fields": {
+        "dur_s": [
+          0.05,
+          0.12
+        ],
+        "amp": "$peak"
+      }
+    }
+  ],
+  "pending": [
+    "fx: spark particles at a position (needs a registered type)",
+    "sound: crackle"
+  ]
+}

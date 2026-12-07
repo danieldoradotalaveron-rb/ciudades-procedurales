@@ -1,0 +1,257 @@
+{
+ "_comment": "Scene list of the user's pack_v1 (create_silhouettes.py). Titles are data, not code.",
+ "scenes": [
+  {
+   "slug": "paris_afterfall",
+   "family": "ruined_europe",
+   "hero": "tower",
+   "event": "smoke_rise",
+   "title": "Paris Afterfall"
+  },
+  {
+   "slug": "megablocks",
+   "family": "brutalist",
+   "hero": "monolith",
+   "event": "drone_swarm",
+   "title": "Megablocks"
+  },
+  {
+   "slug": "iron_spires",
+   "family": "gothic",
+   "hero": "cathedral",
+   "event": "moon_rise",
+   "title": "Iron Spires"
+  },
+  {
+   "slug": "refinery_zero",
+   "family": "industrial",
+   "hero": "refinery",
+   "event": "smoke_rise",
+   "title": "Refinery Zero"
+  },
+  {
+   "slug": "neon_without_light",
+   "family": "asian_futurist",
+   "hero": "pagoda",
+   "event": "drone_swarm",
+   "title": "Neon Without Light"
+  },
+  {
+   "slug": "sunken_quarters",
+   "family": "coastal",
+   "hero": "lighthouse",
+   "event": "flood_rise",
+   "title": "Sunken Quarters"
+  },
+  {
+   "slug": "cliff_tenements",
+   "family": "cliff",
+   "hero": "terrace",
+   "event": "dust_storm",
+   "title": "Cliff Tenements"
+  },
+  {
+   "slug": "desert_citadel",
+   "family": "ancient",
+   "hero": "citadel",
+   "event": "moon_rise",
+   "title": "Desert Citadel"
+  },
+  {
+   "slug": "terminal_harbor",
+   "family": "port",
+   "hero": "crane",
+   "event": "smoke_rise",
+   "title": "Terminal Harbor"
+  },
+  {
+   "slug": "flyover_city",
+   "family": "highway",
+   "hero": "viaduct",
+   "event": "drone_swarm",
+   "title": "Flyover City"
+  },
+  {
+   "slug": "stacked_slums",
+   "family": "vertical_slums",
+   "hero": "stack",
+   "event": "searchlights",
+   "title": "Stacked Slums"
+  },
+  {
+   "slug": "orbitals",
+   "family": "science_fiction",
+   "hero": "orbital",
+   "event": "drone_swarm",
+   "title": "Orbitals"
+  },
+  {
+   "slug": "crystal_district",
+   "family": "alien",
+   "hero": "crystal",
+   "event": "moon_rise",
+   "title": "Crystal District"
+  },
+  {
+   "slug": "stairwell_city",
+   "family": "ancient",
+   "hero": "terrace",
+   "event": "dust_storm",
+   "title": "Stairwell City"
+  },
+  {
+   "slug": "the_arcology",
+   "family": "brutalist",
+   "hero": "arcology",
+   "event": "searchlights",
+   "title": "The Arcology"
+  },
+  {
+   "slug": "wire_forest",
+   "family": "electrical",
+   "hero": "antenna",
+   "event": "searchlights",
+   "title": "Wire Forest"
+  },
+  {
+   "slug": "the_domes",
+   "family": "science_fiction",
+   "hero": "dome",
+   "event": "moon_rise",
+   "title": "The Domes"
+  },
+  {
+   "slug": "underdeep",
+   "family": "cavern",
+   "hero": "cavegate",
+   "event": "drone_swarm",
+   "title": "Underdeep"
+  },
+  {
+   "slug": "lava_bastion",
+   "family": "volcanic",
+   "hero": "citadel",
+   "event": "smoke_rise",
+   "title": "Lava Bastion"
+  },
+  {
+   "slug": "dead_fairground",
+   "family": "amusement",
+   "hero": "wheel",
+   "event": "dust_storm",
+   "title": "Dead Fairground"
+  },
+  {
+   "slug": "retro_sector",
+   "family": "retrofuturist",
+   "hero": "orbital",
+   "event": "drone_swarm",
+   "title": "Retro Sector"
+  },
+  {
+   "slug": "blackout_grid",
+   "family": "electrical",
+   "hero": "pylon",
+   "event": "searchlights",
+   "title": "Blackout Grid"
+  },
+  {
+   "slug": "cathedral_row",
+   "family": "gothic",
+   "hero": "cathedral",
+   "event": "moon_rise",
+   "title": "Cathedral Row"
+  },
+  {
+   "slug": "floodwall_nine",
+   "family": "coastal",
+   "hero": "viaduct",
+   "event": "flood_rise",
+   "title": "Floodwall Nine"
+  },
+  {
+   "slug": "forest_of_spires",
+   "family": "alien",
+   "hero": "spire",
+   "event": "moon_rise",
+   "title": "Forest of Spires"
+  },
+  {
+   "slug": "container_nation",
+   "family": "modular",
+   "hero": "stack",
+   "event": "drone_swarm",
+   "title": "Container Nation"
+  },
+  {
+   "slug": "ghost_shipyard",
+   "family": "port",
+   "hero": "ship",
+   "event": "smoke_rise",
+   "title": "Ghost Shipyard"
+  },
+  {
+   "slug": "radio_silence",
+   "family": "electrical",
+   "hero": "antenna",
+   "event": "searchlights",
+   "title": "Radio Silence"
+  },
+  {
+   "slug": "bridge_town",
+   "family": "highway",
+   "hero": "bridge",
+   "event": "drone_swarm",
+   "title": "Bridge Town"
+  },
+  {
+   "slug": "aerial_colonies",
+   "family": "floating",
+   "hero": "floating",
+   "event": "moon_rise",
+   "title": "Aerial Colonies"
+  },
+  {
+   "slug": "spore_capital",
+   "family": "organic",
+   "hero": "mushroom",
+   "event": "dust_storm",
+   "title": "Spore Capital"
+  },
+  {
+   "slug": "windward",
+   "family": "rural",
+   "hero": "windmill",
+   "event": "dust_storm",
+   "title": "Windward"
+  },
+  {
+   "slug": "watcher_city",
+   "family": "surveillance",
+   "hero": "watchtower",
+   "event": "searchlights",
+   "title": "Watcher City"
+  },
+  {
+   "slug": "rooftop_labyrinth",
+   "family": "vertical_slums",
+   "hero": "stack",
+   "event": "drone_swarm",
+   "title": "Rooftop Labyrinth"
+  },
+  {
+   "slug": "halo_city",
+   "family": "science_fiction",
+   "hero": "orbital",
+   "event": "moon_rise",
+   "title": "Halo City"
+  },
+  {
+   "slug": "ice_frontier",
+   "family": "ice",
+   "hero": "dome",
+   "event": "dust_storm",
+   "title": "Ice Frontier"
+  }
+ ]
+}

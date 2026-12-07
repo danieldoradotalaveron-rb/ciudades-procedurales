@@ -1,0 +1,14 @@
+{
+ "_description": "A taller three-legged tower with a small tank.",
+ "_tags": [
+  "industrial",
+  "slim"
+ ],
+ "params": {
+  "rule": "industrial",
+  "height_m": 44,
+  "base_size_m": 8,
+  "tank_height_m": 5,
+  "legs": 3
+ }
+}

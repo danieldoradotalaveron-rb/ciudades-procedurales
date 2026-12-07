@@ -1,0 +1,14 @@
+{
+ "_description": "A small wooden post mill on a trestle.",
+ "_tags": [
+  "mill",
+  "wood"
+ ],
+ "params": {
+  "rule": "post_mill",
+  "height_m": 12,
+  "blades": 4,
+  "blade_len_m": 7,
+  "blade_w_m": 1.3
+ }
+}

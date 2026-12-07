@@ -1,0 +1,37 @@
+{
+  "_sources": [
+    "Convention: improvised street barricades are 1-2 m high and 4-8 m long; pallets 1.2 x 0.8 m (EUR pallet), sandbag ~55 x 32 cm"
+  ],
+  "_notes": "Pallets and furniture piled across a street.",
+  "_expected": {
+    "size_m": [
+      5.9,
+      1.13,
+      3.03
+    ]
+  },
+  "seed": 1,
+  "params": {
+    "length_m": {
+      "range": [
+        5,
+        7
+      ]
+    },
+    "height_m": {
+      "range": [
+        1.4,
+        1.8
+      ]
+    },
+    "mix": [
+      4,
+      3,
+      0.5,
+      0,
+      0
+    ],
+    "wire": 0.4,
+    "disorder": 0.4
+  }
+}

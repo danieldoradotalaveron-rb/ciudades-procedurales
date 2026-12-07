@@ -1,0 +1,100 @@
+{
+  "_description": "Street by street the windows go dark and part of the city comes back, flickering.",
+  "_notes": "Fits blackout_wave today; the position is the wave origin distance only. Waits for A14: a spatial mask (which districts) and the transformer hum dropping out.",
+  "type": "blackout_wave",
+  "params": {
+    "dur_s": [
+      1.5,
+      3.0
+    ]
+  },
+  "envelope": {
+    "attack_s": [
+      0.2,
+      0.5
+    ],
+    "decay_s": [
+      1.0,
+      2.0
+    ],
+    "peak": [
+      0.6,
+      1.0
+    ],
+    "shape": "linear",
+    "flicker": [
+      0.05,
+      0.25
+    ]
+  },
+  "camera_kick": null,
+  "sound": {
+    "description": "Transformer hum that swells and cuts, a faint electrical thunk, then silence with a distant dog.",
+    "layers": [
+      "hum_cut",
+      "thunk"
+    ],
+    "gain_db": [
+      -16.0,
+      -10.0
+    ],
+    "delay_s": [
+      0.0,
+      0.0
+    ]
+  },
+  "footprint": {
+    "radius_m": [
+      800.0,
+      3200.0
+    ],
+    "height_m": [
+      0.0,
+      0.0
+    ],
+    "screen": "mid",
+    "light": "none"
+  },
+  "place": {
+    "band": "mid",
+    "on": "any",
+    "distance_m": [
+      300,
+      1500
+    ],
+    "see_height_m": 15.0,
+    "visible": true,
+    "text": false
+  },
+  "events": [
+    {
+      "name": "wave",
+      "type": "blackout_wave",
+      "offset_s": 0.0,
+      "fields": {
+        "dur_s": "$dur_s",
+        "end_s": {
+          "after_s": "$dur_s"
+        },
+        "from_m": [
+          800.0,
+          3200.0
+        ],
+        "return_s": {
+          "after_s": [
+            4.0,
+            7.0
+          ]
+        },
+        "residual": [
+          0.3,
+          0.6
+        ],
+        "flicker": "$flicker"
+      }
+    }
+  ],
+  "pending": [
+    "sound: hum cut-out"
+  ]
+}

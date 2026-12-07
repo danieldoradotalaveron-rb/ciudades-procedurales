@@ -1,0 +1,14 @@
+{
+ "_description": "A gothic cathedral already half fallen: roof gone, one tower standing, nave open to the sky.",
+ "_tags": [
+  "gothic",
+  "ruin",
+  "interior"
+ ],
+ "state": 0.55,
+ "params": {
+  "nave_length_m": 64,
+  "towers": 2,
+  "tower_height_m": 50
+ }
+}

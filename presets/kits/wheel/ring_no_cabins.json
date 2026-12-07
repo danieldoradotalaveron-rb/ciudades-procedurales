@@ -1,0 +1,11 @@
+{
+ "_description": "A bare spoked ring on a low frame.",
+ "_tags": [
+  "ring"
+ ],
+ "params": {
+  "form": "ring",
+  "cabins": 0,
+  "radius_m": 20
+ }
+}

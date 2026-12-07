@@ -1,0 +1,137 @@
+{
+  "_description": "A long file of people carrying what they can along a road strewn with dropped luggage and stalled cars.",
+  "_plane": "fg",
+  "_notes": "The crowd is the point: exodus presets walk along road paths. Luggage instances use the Instance output of personal_objects.",
+  "details": [
+    {
+      "generator": "personal_objects",
+      "preset": {
+        "choice": [
+          "luggage_instances",
+          "suitcase_queue",
+          "scattered_carts"
+        ]
+      },
+      "count": [
+        10,
+        24
+      ],
+      "on": "road",
+      "scale": [
+        0.9,
+        1.2
+      ],
+      "spacing_m": {
+        "range": [
+          3,
+          6
+        ]
+      }
+    },
+    {
+      "generator": "wrecked_vehicle",
+      "preset": {
+        "choice": [
+          "van_overturned",
+          "car_crushed",
+          "bus_overturned"
+        ]
+      },
+      "count": [
+        1,
+        4
+      ],
+      "on": "road",
+      "scale": [
+        1.0,
+        1.0
+      ],
+      "spacing_m": {
+        "range": [
+          18,
+          28
+        ]
+      }
+    },
+    {
+      "generator": "stain_puddle",
+      "preset": "soot_patch",
+      "count": [
+        2,
+        6
+      ],
+      "on": "road",
+      "scale": [
+        1.2,
+        2.4
+      ],
+      "chance": 0.5
+    }
+  ],
+  "people": [
+    {
+      "kind": "exodus",
+      "preset": {
+        "choice": [
+          "road_flight",
+          "evacuation_slow",
+          "night_trek"
+        ]
+      },
+      "patches": [
+        1,
+        2
+      ],
+      "on": "road",
+      "count": [
+        30,
+        60
+      ]
+    },
+    {
+      "kind": "elderly",
+      "preset": {
+        "choice": [
+          "cane_walkers",
+          "blanket_elders"
+        ]
+      },
+      "patches": [
+        1,
+        1
+      ],
+      "on": "road",
+      "count": [
+        4,
+        8
+      ],
+      "chance": 0.6
+    },
+    {
+      "kind": "children",
+      "preset": "orphans_huddle",
+      "patches": [
+        1,
+        1
+      ],
+      "on": "open",
+      "count": [
+        3,
+        6
+      ],
+      "chance": 0.4
+    }
+  ],
+  "pair_atmosphere": {
+    "choice": [
+      "cold_fog",
+      "salt_mist"
+    ]
+  },
+  "pair_look": {
+    "choice": [
+      "grey-dawn",
+      "mist"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+ "_sources": [
+  "Generic production convention, no single survey; consulted 2026-10-25"
+ ],
+ "_notes": "Approximate proportions of a large renaissance dome on a drum with lantern; no external source consulted. Dimensions are production conventions, not survey data.",
+ "_expected": {
+  "width_m": 44.0,
+  "height_m": 72.3
+ },
+ "base_shape": "square",
+ "base_size_m": 44.0,
+ "base_height_m": 22.0,
+ "drum_radius_m": 20.0,
+ "drum_height_m": 16.0,
+ "dome_profile": "hemisphere",
+ "dome_height_m": 20.0,
+ "lantern_radius_m": 4.0,
+ "lantern_height_m": 10.0,
+ "finial_height_m": 5.0,
+ "material": "dome_stone"
+}

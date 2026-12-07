@@ -1,0 +1,21 @@
+{
+ "_sources": [
+  "https://en.wikipedia.org/wiki/Hagia_Sophia (consulted 2026-10-25)"
+ ],
+ "_notes": "Data: building 82 x 73 m, interior height about 55.6 m, dome diameter 32-33 m. Convention: square body 73 m, drum 4.5 m with the window ring, hemisphere of radius 15.5 m flattened to 15 m; semi-domes, buttresses and minarets are not expressible (gap).",
+ "_expected": {
+  "width_m": 73.0,
+  "height_m": 55.1
+ },
+ "base_shape": "square",
+ "base_size_m": 73.0,
+ "base_height_m": 36.0,
+ "drum_radius_m": 15.5,
+ "drum_height_m": 4.5,
+ "dome_profile": "hemisphere",
+ "dome_height_m": 15.0,
+ "lantern_radius_m": 0.0,
+ "lantern_height_m": 0.0,
+ "finial_height_m": 0.0,
+ "material": "dome_marble"
+}

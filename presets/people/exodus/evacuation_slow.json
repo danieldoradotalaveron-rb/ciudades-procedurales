@@ -1,0 +1,36 @@
+{
+ "_sources": [
+  "Authored convention for a muted, melancholic tone; counts, spacings and amplitudes are plausible ranges, not measurements of any place."
+ ],
+ "_notes": "Slow, tired column carrying bundles, many elders. Ranges are resolved with the seed; every place-specific value comes from the region passed to build().",
+ "seed": 101,
+ "params": {
+  "count": {
+   "range": [
+    30,
+    50
+   ],
+   "int": true
+  },
+  "palette": "ash",
+  "behaviour_mix": {
+   "carry": 5,
+   "walk": 2
+  },
+  "speed_mps": [
+   0.5,
+   0.9
+  ],
+  "ages": {
+   "adult": 4,
+   "elder": 3,
+   "child": 2
+  },
+  "accessories": {
+   "bundle": 0.5,
+   "blanket": 0.4,
+   "cane": 0.2,
+   "cart_handle": 0.1
+  }
+ }
+}

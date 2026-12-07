@@ -1,0 +1,24 @@
+{
+  "_description": "The camera lifts and the city opens below it, a slow reveal of how far the damage goes.",
+  "_notes": "Crane up 95 m with a 40 m pull-back so the subject stays framed while the horizon drops; returns by ease loop. One-way variant: ease smoothstep plus loop_blend_frames. DATA: patch for scene.json::camera.rig (src/core/camera_rigs.py). `_loop` says how the 15 s loop closes: 'loop' = ease loop (there and back), 'closed' = closed spline.",
+  "_suits": [
+    "wide plain with a low horizon",
+    "skyline that is only visible from above",
+    "silhouette with sky on top and ground in the lower third"
+  ],
+  "_warnings": [
+    "Higher cameras see more of the OSM wedge: keep far_m large enough (geo.far_m) or the edge of the data shows.",
+    "Do not combine with a key whose subject is close to the lens."
+  ],
+  "_loop": "loop",
+  "rig": {
+    "use": "crane",
+    "dz_m": 95,
+    "dolly_m": -40,
+    "ease": "loop",
+    "shake": {
+      "pos_m": 0.08,
+      "ang_deg": 0.04
+    }
+  }
+}

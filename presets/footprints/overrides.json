@@ -1,0 +1,44 @@
+{
+  "_notes": "Hand-declared inputs of src/keyfit/footprints.py. Everything geometric (bounds, aspect, fill) is derived from the generators; only what geometry cannot say lives here: semantic tags, anchor, opacity overrides, plausible viewing distances per family, and the apparent height of instance-only details. Distances are conventions (plane depth bands in src/planes_lib, placement ranges in presets/events), not measurements of any place. No place names.",
+  "_sources": ["Convention: plane depth bands of src/planes_lib PLANE_DEPTHS", "Convention: people LOD thresholds of src/people/base.py"],
+  "distance_m": {
+    "landmark": [300, 6000],
+    "detail": [6, 900],
+    "people": [6, 600],
+    "fx": [300, 4000]
+  },
+  "sparse_rule": {"_notes": "A landmark silhouette is sparse (lattice, truss, cables) when its mean row solidity (dark / span between its outermost dark pixels, per row) is below `solidity` or when its bounding-box fill is below `fill` while it is not fully solid per row (< `fill_solidity`).", "solidity": 0.6, "fill": 0.3, "fill_solidity": 0.9},
+  "landmark": {
+    "lattice_tower": {"tags": ["tower", "lattice", "tall", "thin", "landmark"]},
+    "spire_cluster": {"tags": ["spire", "tower", "landmark"]},
+    "dome": {"tags": ["dome", "mass", "landmark"]},
+    "bridge": {"tags": ["bridge", "span", "wide", "landmark"]},
+    "fountain": {"tags": ["fountain", "basin", "low", "landmark"]}
+  },
+  "detail": {
+    "barricade": {"tags": ["barricade", "mass", "low"]},
+    "dead_tree": {"tags": ["tree", "thin"], "opacity": "sparse"},
+    "facade_fragment": {"tags": ["rubble", "wall", "mass"]},
+    "fallen_cables": {"tags": ["cables", "thin", "low"], "opacity": "sparse"},
+    "personal_objects": {"tags": ["objects", "low"], "instance_height_m": 0.6, "instance_size_m": 0.8},
+    "rubble_heap": {"tags": ["rubble", "mass", "low"]},
+    "stain_puddle": {"tags": ["stain", "flat"], "blob_candidate": false},
+    "street_furniture_down": {"tags": ["furniture", "low"]},
+    "torn_banner": {"tags": ["banner", "tall", "thin"], "opacity": "sparse"},
+    "wrecked_vehicle": {"tags": ["vehicle", "wreck", "mass", "low"]}
+  },
+  "people": {
+    "children": {"tags": ["crowd", "small"]},
+    "dense_mass": {"tags": ["crowd", "mass", "wide", "low"]},
+    "elderly": {"tags": ["crowd", "small"]},
+    "exodus": {"tags": ["crowd", "mass", "wide", "low", "column"]},
+    "individual": {"tags": ["person", "small"]},
+    "lantern_bearers": {"tags": ["crowd", "procession", "low"]},
+    "mourning_group": {"tags": ["crowd", "mass", "low"]},
+    "patrol": {"tags": ["person", "small", "line"]},
+    "queue": {"tags": ["crowd", "line", "low"]},
+    "rubble_clearing": {"tags": ["crowd", "mass", "low"]},
+    "seated": {"tags": ["crowd", "mass", "low", "seated"]},
+    "small_group": {"tags": ["crowd", "small"]}
+  }
+}

@@ -1,0 +1,33 @@
+{
+ "prompt": "Una plaza de piedra de noche, miles de velas, gente de pie en silencio y una torre apagada al fondo.",
+ "seed": 13,
+ "adjectives": [
+  "nocturno",
+  "velas",
+  "solemne"
+ ],
+ "world": {
+  "landmark": {
+   "family": "lattice_tower"
+  }
+ },
+ "axes": {
+  "narrative": "vigil"
+ },
+ "props": [
+  {
+   "kind": "people",
+   "id": "lantern_bearers",
+   "preset": "dense_candlelight"
+  }
+ ],
+ "events": [
+  {
+   "recipe": "partial_blackout",
+   "anchor": "k2"
+  }
+ ],
+ "must_have": [
+  "velas"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+  "_sources": [
+    "Typical dimensions: compact car ~4.5 x 1.8 x 1.5 m; city bus ~12 x 2.5 x 3 m; panel van ~5.5 x 2.0 x 2.2 m"
+  ],
+  "_notes": "Burnt-out bus. Real vehicle dimensions.",
+  "_expected": {
+    "size_m": [
+      13.83,
+      3.82,
+      3.0
+    ]
+  },
+  "seed": 1,
+  "params": {
+    "kind": "bus",
+    "state": "burnt_out"
+  }
+}

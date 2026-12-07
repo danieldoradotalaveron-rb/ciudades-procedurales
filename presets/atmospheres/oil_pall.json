@@ -1,0 +1,80 @@
+{
+  "_description": "Oil pall: a low black ceiling of burning-oil smoke, almost no sky, red underlight on the horizon.",
+  "_notes": "DATA: `now` is a merge-patch of keys the engine reads today (atmosphere.haze_*, sky_*, ash_density, ember_density; smoke.density/wind/wind_speed; weather.rain_* which only act if the scene has the `weather` layer; weather.rain_strength 0 = dry). Apply with a deep merge over the scene. CONVENTION: `stack` is the planned A13 format (atmosphere stack by depth); no engine code reads it yet. depth_m is metres from the camera over the visible ground; density is 0..1 relative to the strongest value that still lets the focus read; colour is linear RGB. WAITS FOR A13: every per-depth range (near low fog / mid dust / far haze), the `shafts` and `snow` kinds, and per-layer colour; today only one global haze (haze_density with height falloff) approximates the whole stack, and snow is approximated by slow ash. Own addition. Pairs with look storm and the base look. Heavy smoke density; keep the focus lit or it disappears.",
+  "stack": [
+    {
+      "kind": "smoke_pall",
+      "depth_m": [
+        200,
+        6000
+      ],
+      "density": 1.0,
+      "colour": [
+        0.02,
+        0.02,
+        0.022
+      ]
+    },
+    {
+      "kind": "ash",
+      "depth_m": [
+        2,
+        200
+      ],
+      "density": 0.4,
+      "colour": [
+        0.2,
+        0.18,
+        0.16
+      ]
+    },
+    {
+      "kind": "haze",
+      "depth_m": [
+        1000,
+        14000
+      ],
+      "density": 0.7,
+      "colour": [
+        0.11,
+        0.045,
+        0.025
+      ]
+    }
+  ],
+  "now": {
+    "atmosphere": {
+      "haze_density": 0.00038,
+      "haze_height_falloff": 0.0028,
+      "haze_color": [
+        0.045,
+        0.03,
+        0.028
+      ],
+      "sky_zenith": [
+        0.003,
+        0.003,
+        0.004
+      ],
+      "sky_horizon": [
+        0.11,
+        0.045,
+        0.025
+      ],
+      "ash_density": 0.5,
+      "ember_density": 0.9
+    },
+    "smoke": {
+      "density": 1.6,
+      "wind": [
+        -0.5,
+        0.7
+      ],
+      "wind_speed": 1.3
+    },
+    "weather": {
+      "rain_strength": 0.0,
+      "rain_streaks": 64
+    }
+  }
+}

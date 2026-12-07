@@ -1,0 +1,351 @@
+{
+ "meta": {
+  "split": "test",
+  "fitter": "camera-fit",
+  "budget": 300,
+  "bases": [
+   "smoke-barcelona",
+   "smoke-lisbon",
+   "smoke-new-york",
+   "smoke-tokyo"
+  ],
+  "n": 4,
+  "date": "2026-10-25",
+  "commit": "1e55dba"
+ },
+ "summary": {
+  "all": {
+   "sequences": 4,
+   "fitted": 4,
+   "keys": 12,
+   "keys_ok": 0,
+   "mean_iou": 0.14,
+   "sequences_reached": 0,
+   "coherent": 0,
+   "seconds": 75.4
+  },
+  "on_theme": {
+   "sequences": 4,
+   "fitted": 4,
+   "keys": 12,
+   "keys_ok": 0,
+   "mean_iou": 0.14,
+   "sequences_reached": 0,
+   "coherent": 0,
+   "seconds": 75.4
+  },
+  "by_family": {
+   "cliff": {
+    "sequences": 1,
+    "fitted": 1,
+    "keys": 3,
+    "keys_ok": 0,
+    "mean_iou": 0.211,
+    "sequences_reached": 0,
+    "coherent": 0,
+    "seconds": 46.3
+   },
+   "coastal": {
+    "sequences": 1,
+    "fitted": 1,
+    "keys": 3,
+    "keys_ok": 0,
+    "mean_iou": 0.104,
+    "sequences_reached": 0,
+    "coherent": 0,
+    "seconds": 50.6
+   },
+   "ice": {
+    "sequences": 1,
+    "fitted": 1,
+    "keys": 3,
+    "keys_ok": 0,
+    "mean_iou": 0.124,
+    "sequences_reached": 0,
+    "coherent": 0,
+    "seconds": 86.8
+   },
+   "port": {
+    "sequences": 1,
+    "fitted": 1,
+    "keys": 3,
+    "keys_ok": 0,
+    "mean_iou": 0.122,
+    "sequences_reached": 0,
+    "coherent": 0,
+    "seconds": 117.8
+   }
+  }
+ },
+ "results": [
+  {
+   "scene_id": "city_007_cliff_tenements",
+   "family": "cliff",
+   "hero": "terrace",
+   "event": "dust_storm",
+   "split": "test",
+   "on_theme": true,
+   "status": "ok",
+   "reason": "",
+   "base": "smoke-lisbon",
+   "region": "lisbon",
+   "region_fit": "approx",
+   "hero_proxy": "proxy tower box 47.3 m (no procgen mesh for type 'kit')",
+   "seconds": 46.3,
+   "keys": [
+    {
+     "id": "k1",
+     "t_s": 2.5,
+     "iou_before": 0.107,
+     "iou_after": 0.113,
+     "meets": false,
+     "unreachable": "best IoU 0.11: the landmark's silhouette covers 0.02x the key's black area; a viewpoint cannot reproduce this shape (layers, or a different landmark/view, must make it)",
+     "hero_dx": 0.197,
+     "hero_dy": -0.147,
+     "hero_height_key": 0.302,
+     "hero_height_fit": 0.172
+    },
+    {
+     "id": "k2",
+     "t_s": 8.6,
+     "iou_before": 0.087,
+     "iou_after": 0.252,
+     "meets": false,
+     "unreachable": "best IoU 0.25: the landmark's silhouette covers 0.03x the key's black area; a viewpoint cannot reproduce this shape (layers, or a different landmark/view, must make it)",
+     "hero_dx": -0.017,
+     "hero_dy": -0.189,
+     "hero_height_key": 0.396,
+     "hero_height_fit": 0.229
+    },
+    {
+     "id": "k3",
+     "t_s": 12.4,
+     "iou_before": 0.06,
+     "iou_after": 0.268,
+     "meets": false,
+     "unreachable": "best IoU 0.27: the landmark's silhouette covers 0.04x the key's black area; a viewpoint cannot reproduce this shape (layers, or a different landmark/view, must make it)",
+     "hero_dx": -0.282,
+     "hero_dy": -0.301,
+     "hero_height_key": 0.505,
+     "hero_height_fit": 0.292
+    }
+   ],
+   "mean_iou": 0.211,
+   "min_iou": 0.113,
+   "keys_ok": 0,
+   "coherent": false,
+   "growth_key": 1.672,
+   "growth_fit": 1.698,
+   "gaps": [
+    "[B] family cliff"
+   ],
+   "notes": [
+    "landmark type 'kit' is pending in the engine (A): the fit uses a proxy box of 47.3 m",
+    "start camera: distance 250 m, height 21.3 m, aim 18.9 m (multiples of the hero height 47 m); closed spline rig through the three beats",
+    "context mass: 4000 OSM buildings as clay boxes (nearest the hero)"
+   ]
+  },
+  {
+   "scene_id": "city_009_terminal_harbor",
+   "family": "port",
+   "hero": "crane",
+   "event": "smoke_rise",
+   "split": "test",
+   "on_theme": true,
+   "status": "ok",
+   "reason": "",
+   "base": "smoke-tokyo",
+   "region": "barcelona",
+   "region_fit": "approx",
+   "hero_proxy": "proxy tower box 43.9 m (no procgen mesh for type 'kit')",
+   "seconds": 117.8,
+   "keys": [
+    {
+     "id": "k1",
+     "t_s": 2.5,
+     "iou_before": 0.081,
+     "iou_after": 0.081,
+     "meets": false,
+     "unreachable": "best IoU 0.08: the landmark's silhouette covers 0.05x the key's black area; a viewpoint cannot reproduce this shape (layers, or a different landmark/view, must make it)",
+     "hero_dx": -0.199,
+     "hero_dy": -0.25,
+     "hero_height_key": 0.286,
+     "hero_height_fit": 0.318
+    },
+    {
+     "id": "k2",
+     "t_s": 8.6,
+     "iou_before": 0.076,
+     "iou_after": 0.076,
+     "meets": false,
+     "unreachable": "best IoU 0.08: the landmark's silhouette covers 0.07x the key's black area; a viewpoint cannot reproduce this shape (layers, or a different landmark/view, must make it)",
+     "hero_dx": 0.005,
+     "hero_dy": -0.323,
+     "hero_height_key": 0.375,
+     "hero_height_fit": 0.427
+    },
+    {
+     "id": "k3",
+     "t_s": 12.4,
+     "iou_before": 0.21,
+     "iou_after": 0.21,
+     "meets": false,
+     "unreachable": "best IoU 0.21: the landmark's silhouette covers 0.09x the key's black area; a viewpoint cannot reproduce this shape (layers, or a different landmark/view, must make it)",
+     "hero_dx": 0.272,
+     "hero_dy": -0.445,
+     "hero_height_key": 0.479,
+     "hero_height_fit": 0.51
+    }
+   ],
+   "mean_iou": 0.122,
+   "min_iou": 0.076,
+   "keys_ok": 0,
+   "coherent": false,
+   "growth_key": 1.675,
+   "growth_fit": 1.604,
+   "gaps": [],
+   "notes": [
+    "landmark type 'kit' is pending in the engine (A): the fit uses a proxy box of 43.9 m",
+    "start camera: distance 250 m, height 19.8 m, aim 17.6 m (multiples of the hero height 44 m); closed spline rig through the three beats",
+    "best candidate gains only +0.293 score / -0.004 mean IoU on the proxy (margin 0.05): kept the current camera, patch is empty (the proxy overfits small gains)",
+    "the landmark leaves the frame in 30 % of the loop samples",
+    "context mass: 4000 OSM buildings as clay boxes (nearest the hero)"
+   ]
+  },
+  {
+   "scene_id": "city_024_floodwall_nine",
+   "family": "coastal",
+   "hero": "viaduct",
+   "event": "flood_rise",
+   "split": "test",
+   "on_theme": true,
+   "status": "ok",
+   "reason": "",
+   "base": "smoke-lisbon",
+   "region": "lisbon",
+   "region_fit": "approx",
+   "hero_proxy": "procgen bridge/stone_arch_twelve_two_arms",
+   "seconds": 50.6,
+   "keys": [
+    {
+     "id": "k1",
+     "t_s": 2.5,
+     "iou_before": 0.068,
+     "iou_after": 0.068,
+     "meets": false,
+     "unreachable": "best IoU 0.07: the landmark's silhouette covers 0.18x the key's black area; a viewpoint cannot reproduce this shape (layers, or a different landmark/view, must make it)",
+     "hero_dx": 0.17,
+     "hero_dy": -0.183,
+     "hero_height_key": 0.193,
+     "hero_height_fit": 0.115
+    },
+    {
+     "id": "k2",
+     "t_s": 8.6,
+     "iou_before": 0.122,
+     "iou_after": 0.122,
+     "meets": false,
+     "unreachable": "best IoU 0.12: the landmark's silhouette covers 0.24x the key's black area; a viewpoint cannot reproduce this shape (layers, or a different landmark/view, must make it)",
+     "hero_dx": -0.047,
+     "hero_dy": -0.243,
+     "hero_height_key": 0.255,
+     "hero_height_fit": 0.141
+    },
+    {
+     "id": "k3",
+     "t_s": 12.4,
+     "iou_before": 0.123,
+     "iou_after": 0.123,
+     "meets": false,
+     "unreachable": "best IoU 0.12: the landmark's silhouette covers 0.37x the key's black area; a viewpoint cannot reproduce this shape (layers, or a different landmark/view, must make it)",
+     "hero_dx": -0.213,
+     "hero_dy": -0.367,
+     "hero_height_key": 0.297,
+     "hero_height_fit": 0.167
+    }
+   ],
+   "mean_iou": 0.104,
+   "min_iou": 0.068,
+   "keys_ok": 0,
+   "coherent": false,
+   "growth_key": 1.539,
+   "growth_fit": 1.452,
+   "gaps": [
+    "[E] event flood_rise"
+   ],
+   "notes": [
+    "start camera: distance 250 m, height 4.5 m, aim 4 m (multiples of the hero height 10 m); closed spline rig through the three beats",
+    "best candidate gains only +0.031 score / +0.032 mean IoU on the proxy (margin 0.05): kept the current camera, patch is empty (the proxy overfits small gains)",
+    "the landmark leaves the frame in 100 % of the loop samples",
+    "context mass: 4000 OSM buildings as clay boxes (nearest the hero)"
+   ]
+  },
+  {
+   "scene_id": "city_036_ice_frontier",
+   "family": "ice",
+   "hero": "dome",
+   "event": "dust_storm",
+   "split": "test",
+   "on_theme": true,
+   "status": "ok",
+   "reason": "",
+   "base": "smoke-barcelona",
+   "region": "madrid",
+   "region_fit": "none",
+   "hero_proxy": "procgen dome/rotunda_hemisphere_oculus",
+   "seconds": 86.8,
+   "keys": [
+    {
+     "id": "k1",
+     "t_s": 2.5,
+     "iou_before": 0.047,
+     "iou_after": 0.248,
+     "meets": false,
+     "unreachable": "best IoU 0.25: the landmark's silhouette covers 0.20x the key's black area; a viewpoint cannot reproduce this shape (layers, or a different landmark/view, must make it)",
+     "hero_dx": -0.179,
+     "hero_dy": -0.188,
+     "hero_height_key": 0.328,
+     "hero_height_fit": 0.234
+    },
+    {
+     "id": "k2",
+     "t_s": 8.6,
+     "iou_before": 0.067,
+     "iou_after": 0.064,
+     "meets": false,
+     "unreachable": "best IoU 0.06: the landmark's silhouette covers 0.36x the key's black area; a viewpoint cannot reproduce this shape (layers, or a different landmark/view, must make it)",
+     "hero_dx": 0.033,
+     "hero_dy": -0.246,
+     "hero_height_key": 0.432,
+     "hero_height_fit": 0.323
+    },
+    {
+     "id": "k3",
+     "t_s": 12.4,
+     "iou_before": 0.067,
+     "iou_after": 0.059,
+     "meets": false,
+     "unreachable": "best IoU 0.06: the landmark's silhouette covers 0.68x the key's black area; a viewpoint cannot reproduce this shape (layers, or a different landmark/view, must make it)",
+     "hero_dx": 0.316,
+     "hero_dy": -0.356,
+     "hero_height_key": 0.552,
+     "hero_height_fit": 0.417
+    }
+   ],
+   "mean_iou": 0.124,
+   "min_iou": 0.059,
+   "keys_ok": 0,
+   "coherent": false,
+   "growth_key": 1.683,
+   "growth_fit": 1.782,
+   "gaps": [
+    "[B] family ice"
+   ],
+   "notes": [
+    "start camera: distance 250 m, height 19.5 m, aim 17.3 m (multiples of the hero height 43 m); closed spline rig through the three beats",
+    "the landmark leaves the frame in 30 % of the loop samples",
+    "context mass: 4000 OSM buildings as clay boxes (nearest the hero)"
+   ]
+  }
+ ]
+}

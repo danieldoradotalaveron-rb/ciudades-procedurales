@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estudio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Estudio</h1>
+  <select id="scene" aria-label="Escena"></select>
+  <span id="ro" class="tag" hidden>solo lectura</span>
+  <button id="newvideo">Nuevo vídeo</button><span class="grow"></span>
+  <span id="live" class="tag">sin conexión</span>
+</header>
+<main>
+  <section id="stage">
+    <div id="viewer">
+      <div id="media"><div class="empty">Elige una escena.</div></div>
+      <div class="tabs" id="tabs"></div>
+    </div>
+    <div id="timeline" aria-label="Línea de tiempo"><div id="bar"></div><div id="marks"></div><div id="cursor"></div></div>
+    <div id="where"></div>
+    <div id="stages"></div>
+  </section>
+  <section id="props"><h2>Propuestas</h2><div id="proposals" class="muted">Aún no hay una ronda abierta.</div></section>
+  <section id="intentp"><details id="intentd"><summary><h2 style="display:inline">Intención</h2> <span class="muted">qué se entendió, candados y explicación</span></summary>
+    <div class="row"><textarea id="itext" rows="2" placeholder="Describe lo que quieres ver: «una catedral brutalista parcialmente sumergida, luz rojiza, drones inspeccionando, la cámara desciende»"></textarea>
+      <button id="iparse">Entender</button></div>
+    <div id="iinfo" class="muted"></div><div id="iev"></div><div id="iform"></div><div id="ireport"></div>
+    <div class="row"><label class="muted"><input type="checkbox" id="ikeep" checked> conservar el landmark actual</label>
+      <button id="icompose">Componer</button><button id="iapply" class="rec">Aplicar como decisión</button></div>
+    <div id="iexpl"></div></details></section>
+  <aside>
+    <section><h2>Preguntas <span id="qcount" class="badge" hidden></span></h2><div id="questions" class="muted">Nada pendiente.</div></section>
+    <section><h2>Gusto <button id="tasteoff" class="mini"></button></h2><div id="taste" class="muted">Todavía no sé nada de tu gusto.</div></section>
+    <section><h2>Versiones</h2><div id="tree" class="muted"></div></section>
+    <section><h2>Cola</h2><div id="jobs" class="muted">Vacía.</div></section>
+  </aside>
+</main>
+<dialog id="wizard"><div class="wiz">
+  <div class="row"><h2>Nuevo vídeo</h2><span class="grow"></span><button id="wclose">Cerrar</button></div>
+  <div id="wpick" class="row"><select id="wdrafts"></select><span class="muted">o</span>
+    <input id="wslug" placeholder="nombre-de-la-escena"><input id="wprompt" class="wide" placeholder="Qué quieres ver (el prompt)"><button id="wcreate">Empezar</button></div>
+  <div id="wbody" hidden>
+    <div class="row"><b id="wtitle"></b><span class="grow"></span>
+      <input id="wquery" placeholder="lugar (si el prompt no basta)"><button id="wsetq">Guardar</button></div>
+    <div class="row">Siluetas: <span id="wkeys" class="muted"></span>
+      <input type="file" id="wfile1" accept="image/*"><input type="file" id="wfile2" accept="image/*"><input type="file" id="wfile3" accept="image/*"></div>
+    <div class="row"><span class="muted">Para sugerir siluetas:</span>
+      <select id="wtone"><option value="">tono: cualquiera</option><option>melancholic</option><option>tense</option><option>epic</option><option>calm</option></select>
+      <select id="wprog"><option value="approach">se acerca</option><option value="pull_back">se aleja</option><option value="hold">cámara fija</option></select></div>
+    <div id="wchoices" class="muted"></div>
+    <div class="tabs" id="wtabs"></div>
+    <div id="wcards"></div>
+    <div class="row"><button id="wmore">Otra tanda</button><span class="grow"></span><button id="wmake" class="rec">Crear la escena</button></div>
+  </div></div></dialog>
+<script type="module" src="app.js"></script>
+<script type="module" src="wizard.js"></script>
+<script type="module" src="intent.js"></script>
+</body>
+</html>

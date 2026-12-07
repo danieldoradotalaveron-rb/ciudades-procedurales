@@ -1,0 +1,17 @@
+{
+ "_description": "A derelict quay of cranes and low tanks, no chimneys.",
+ "_tags": [
+  "cranes",
+  "quay"
+ ],
+ "params": {
+  "chimneys": 0,
+  "tanks": 3,
+  "sheds": 1,
+  "cranes": 3,
+  "racks": 1,
+  "crane_h_m": 42,
+  "crane_jib_m": 36,
+  "beacons": false
+ }
+}

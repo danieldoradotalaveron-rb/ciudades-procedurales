@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://paris-after-collapse.local/schemas/region.schema.json",
+  "title": "Regional procedural profile",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version", "id", "label", "locale", "_sources", "architecture",
+    "building_heights", "streets", "vegetation", "furniture", "signage",
+    "lighting", "source_catalog"
+  ],
+  "properties": {
+    "$schema": {"type": "string"},
+    "schema_version": {"const": 1},
+    "id": {"type": "string", "pattern": "^[a-z][a-z0-9_-]*$"},
+    "label": {"type": "string", "minLength": 1},
+    "locale": {"type": "string", "pattern": "^[a-z]{2}-[A-Z]{2}$"},
+    "_sources": {"$ref": "#/$defs/sourceRefs"},
+    "architecture": {"$ref": "#/$defs/architecture"},
+    "building_heights": {"$ref": "#/$defs/buildingHeights"},
+    "streets": {"$ref": "#/$defs/streets"},
+    "vegetation": {"$ref": "#/$defs/vegetation"},
+    "furniture": {"$ref": "#/$defs/furniture"},
+    "signage": {"$ref": "#/$defs/signage"},
+    "lighting": {"$ref": "#/$defs/lighting"},
+    "source_catalog": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {"$ref": "#/$defs/source"}
+    }
+  },
+  "$defs": {
+    "sourceRefs": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string"}},
+    "source": {
+      "type": "object",
+      "required": ["title", "publisher"],
+      "properties": {
+        "title": {"type": "string"}, "url": {"type": ["string", "null"]},
+        "publisher": {"type": "string"}, "license": {"type": "string"},
+        "retrieved": {"type": "string", "format": "date"}, "note": {"type": "string"}
+      },
+      "additionalProperties": false
+    },
+    "sourced": {"type": "object", "required": ["_sources"], "properties": {"_sources": {"$ref": "#/$defs/sourceRefs"}}},
+    "architecture": {
+      "allOf": [{"$ref": "#/$defs/sourced"}], "required": ["block_styles", "preferred_block_style", "roof_styles", "preferred_roof_style", "roof_pitch_deg", "facade_materials", "floor_height_m"],
+      "properties": {"_sources": {"$ref": "#/$defs/sourceRefs"}, "block_styles": {"type": "array", "items": {"type": "string"}}, "preferred_block_style": {"type": "string"}, "roof_styles": {"type": "array", "items": {"type": "string"}}, "preferred_roof_style": {"type": "string"}, "roof_pitch_deg": {"type": "number", "minimum": 0, "maximum": 90}, "facade_materials": {"type": "array", "items": {"type": "string"}}, "floor_height_m": {"type": "number", "exclusiveMinimum": 0}, "block_geometry": {"$ref": "#/$defs/blockGeometry"}, "grammar": {"$ref": "#/$defs/grammar"}}, "additionalProperties": false
+    },
+    "grammar": {"description": "Optional massing rules for src.procgen.grammar. Missing keys fall back to the generic style (storey and pitch to floor_height_m / roof_pitch_deg).", "type": "object", "properties": {"floors": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"type": "integer", "minimum": 1}}, "storey_height_m": {"$ref": "#/$defs/positiveNumber"}, "upper_setback_m": {"type": "number", "minimum": 0}, "upper_setback_floors": {"type": "integer", "minimum": 0}, "roof_types": {"type": "array", "minItems": 1, "items": {"enum": ["flat", "gable", "hip", "mansard"]}}, "roof_pitch_deg": {"type": "number", "minimum": 0, "maximum": 90}, "material": {"type": "string"}}, "additionalProperties": false},
+    "positiveNumber": {"type": "number", "exclusiveMinimum": 0},
+    "blockGeometry": {"description": "Optional parametric geometry for gridded block styles such as 'ensanche'. Lengths in metres; grid_pitch_m is axis to axis.", "type": "object", "required": ["_sources", "style", "grid_pitch_m", "block_side_m", "street_width_m", "chamfer_length_m", "chamfer_angle_deg", "courtyard"], "properties": {"_sources": {"$ref": "#/$defs/sourceRefs"}, "style": {"type": "string"}, "grid_pitch_m": {"$ref": "#/$defs/positiveNumber"}, "block_side_m": {"$ref": "#/$defs/positiveNumber"}, "street_width_m": {"$ref": "#/$defs/positiveNumber"}, "chamfer_length_m": {"$ref": "#/$defs/positiveNumber", "description": "Length of the chamfer edge itself (hypotenuse of the cut corner)."}, "chamfer_angle_deg": {"type": "number", "exclusiveMinimum": 0, "maximum": 90}, "parcel_frontage_m": {"type": "array", "minItems": 2, "maxItems": 2, "prefixItems": [{"$ref": "#/$defs/positiveNumber"}, {"$ref": "#/$defs/positiveNumber"}], "items": false}, "courtyard": {"type": "object", "required": ["_sources", "inset_m", "built_fraction_ground"], "properties": {"_sources": {"$ref": "#/$defs/sourceRefs"}, "inset_m": {"$ref": "#/$defs/positiveNumber"}, "built_fraction_ground": {"type": "number", "minimum": 0, "maximum": 1}}, "additionalProperties": false}, "floors": {"type": "object", "required": ["_sources", "min", "max", "typical", "ground_floor_height_m"], "properties": {"_sources": {"$ref": "#/$defs/sourceRefs"}, "min": {"type": "integer", "minimum": 1}, "max": {"type": "integer", "minimum": 1}, "typical": {"type": "integer", "minimum": 1}, "ground_floor_height_m": {"$ref": "#/$defs/positiveNumber"}}, "additionalProperties": false}}, "additionalProperties": false},
+    "sourcedNumberMap": {"type": "object", "required": ["_sources"], "minProperties": 2, "properties": {"_sources": {"$ref": "#/$defs/sourceRefs"}}, "additionalProperties": {"type": "number", "exclusiveMinimum": 0}},
+    "buildingHeights": {"allOf": [{"$ref": "#/$defs/sourced"}], "required": ["description", "typical_height_m_by_osm_use"], "properties": {"_sources": {"$ref": "#/$defs/sourceRefs"}, "description": {"type": "string"}, "typical_height_m_by_osm_use": {"$ref": "#/$defs/sourcedNumberMap"}}, "additionalProperties": false},
+    "streets": {"allOf": [{"$ref": "#/$defs/sourced"}], "required": ["description", "width_m_by_highway_class"], "properties": {"_sources": {"$ref": "#/$defs/sourceRefs"}, "description": {"type": "string"}, "width_m_by_highway_class": {"$ref": "#/$defs/sourcedNumberMap"}}, "additionalProperties": false},
+    "vegetation": {"allOf": [{"$ref": "#/$defs/sourced"}], "required": ["street_tree_species", "tree_frame"], "properties": {"_sources": {"$ref": "#/$defs/sourceRefs"}, "street_tree_species": {"type": "array", "minItems": 1, "items": {"type": "string"}}, "tree_frame": {"type": "object", "required": ["_sources", "shape", "outer_size_m", "opening_size_m", "material"], "properties": {"_sources": {"$ref": "#/$defs/sourceRefs"}, "shape": {"type": "string"}, "outer_size_m": {"$ref": "#/$defs/size2"}, "opening_size_m": {"$ref": "#/$defs/size2"}, "material": {"type": "string"}}, "additionalProperties": false}}, "additionalProperties": false},
+    "size2": {"type": "array", "minItems": 2, "maxItems": 2, "prefixItems": [{"type": "number", "exclusiveMinimum": 0}, {"type": "number", "exclusiveMinimum": 0}], "items": false},
+    "furniture": {"allOf": [{"$ref": "#/$defs/sourced"}], "required": ["landscape_units", "preferred_unit", "elements", "finish"], "properties": {"_sources": {"$ref": "#/$defs/sourceRefs"}, "landscape_units": {"type": "array", "items": {"type": "string"}}, "preferred_unit": {"type": "string"}, "elements": {"type": "array", "items": {"type": "string"}}, "finish": {"type": "string"}}, "additionalProperties": false},
+    "signage": {"allOf": [{"$ref": "#/$defs/sourced"}], "required": ["language", "locale", "wayfinding_system", "primary_typeface", "display_typeface", "zone_typeface", "fallback_typeface", "typeface_license_note"], "properties": {"_sources": {"$ref": "#/$defs/sourceRefs"}, "language": {"type": "string"}, "locale": {"type": "string"}, "wayfinding_system": {"type": "string"}, "primary_typeface": {"type": "string"}, "display_typeface": {"type": "string"}, "zone_typeface": {"type": "string"}, "fallback_typeface": {"type": "string"}, "typeface_license_note": {"type": "string"}}, "additionalProperties": false},
+    "lighting": {"allOf": [{"$ref": "#/$defs/sourced"}], "required": ["technology", "colour_temperature_k", "allowed_colour_temperature_k", "exceptional_max_colour_temperature_k", "minimum_cri_ra", "light_colour"], "properties": {"_sources": {"$ref": "#/$defs/sourceRefs"}, "technology": {"type": "string"}, "colour_temperature_k": {"type": "integer", "minimum": 1000, "maximum": 10000}, "allowed_colour_temperature_k": {"type": "array", "minItems": 2, "maxItems": 2, "prefixItems": [{"type": "integer", "minimum": 1000, "maximum": 10000}, {"type": "integer", "minimum": 1000, "maximum": 10000}], "items": false}, "exceptional_max_colour_temperature_k": {"type": "integer", "minimum": 1000, "maximum": 10000}, "minimum_cri_ra": {"type": "integer", "minimum": 0, "maximum": 100}, "light_colour": {"type": "string"}}, "additionalProperties": false}
+  }
+}

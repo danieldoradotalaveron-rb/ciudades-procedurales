@@ -1,0 +1,80 @@
+{
+  "stage": "baseline",
+  "frames": [
+    0,
+    100,
+    200,
+    300,
+    400
+  ],
+  "scene": "default",
+  "runs": [
+    {
+      "run": 0,
+      "returncode": 0,
+      "wall_s": 34.553,
+      "frame_s": [
+        0.92,
+        0.57,
+        0.8,
+        0.65,
+        0.56
+      ]
+    },
+    {
+      "run": 1,
+      "returncode": 0,
+      "wall_s": 14.382,
+      "frame_s": [
+        0.72,
+        0.65,
+        0.56,
+        0.52,
+        1.05
+      ]
+    },
+    {
+      "run": 2,
+      "returncode": 0,
+      "wall_s": 15.071,
+      "frame_s": [
+        0.71,
+        0.58,
+        0.48,
+        0.55,
+        0.63
+      ]
+    }
+  ],
+  "frame_s": {
+    "n": 15,
+    "min": 0.48,
+    "p50": 0.63,
+    "p95": 0.92,
+    "max": 1.05,
+    "mean": 0.663
+  },
+  "wall_s": {
+    "n": 3,
+    "min": 14.382,
+    "p50": 15.071,
+    "p95": 34.553,
+    "max": 34.553,
+    "mean": 21.335
+  },
+  "machine": {
+    "gpu": 16303.0,
+    "ollama": {
+      "OLLAMA_HOST": "127.0.0.1:11434",
+      "OLLAMA_NO_CLOUD": "1",
+      "OLLAMA_MAX_LOADED_MODELS": "1",
+      "OLLAMA_NUM_PARALLEL": "1",
+      "OLLAMA_MAX_QUEUE": "16",
+      "OLLAMA_CONTEXT_LENGTH": "8192",
+      "OLLAMA_FLASH_ATTENTION": "1",
+      "OLLAMA_KV_CACHE_TYPE": "q8_0",
+      "OLLAMA_KEEP_ALIVE": "60s"
+    },
+    "date": "2026-10-25 20:26"
+  }
+}

@@ -1,0 +1,11 @@
+{
+ "_description": "A liner broken amidships, heeling over.",
+ "_tags": [
+  "liner",
+  "wreck"
+ ],
+ "state": 0.55,
+ "params": {
+  "heel_deg": 6
+ }
+}

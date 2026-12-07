@@ -1,0 +1,12 @@
+{
+  "_description": "Policy of the prompt parser ladder (G5): rules first, then a small local model only if it passed the harness, then nothing (Claude is the caller's decision, never automatic). Results are recorded here by `python -m src.grammar eval-parse`.",
+  "rules": {
+    "dev_f1": 1.0,
+    "held_f1_first_score": 0.889,
+    "held_f1_after_morphology": 0.9157,
+    "held_f1_after_synonyms": 0.9545,
+    "_note": "held_f1_first_score is the only number measured before any rule saw the 12 held-out prompts; later numbers are no longer independent."
+  },
+  "model": {"capability": "intent_parse", "min_f1": 0.9, "approved": [], "_note": "A model is used only if its name is in `approved`, i.e. `eval-parse --model M` scored >= min_f1 on the held-out split. Empty until that has been run (needs Ollama and the GPU, announced first)."},
+  "use_model_when": {"leftover_clauses_at_least": 1}
+}

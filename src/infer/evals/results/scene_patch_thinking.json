@@ -1,0 +1,98 @@
+{
+  "capability": "scene_patch",
+  "models": [
+    {
+      "model": "qwen3.5:4b",
+      "backend": "ollama",
+      "cases": 14,
+      "valid": 7,
+      "valid_rate": 0.5,
+      "exact": 7,
+      "exact_rate": 0.5,
+      "paths": 7,
+      "paths_rate": 0.5,
+      "attempts_per_valid": 1.0,
+      "vram_peak_mb": 5088.0,
+      "latency_p50_ms": 14352.149,
+      "latency_p95_ms": 23804.443,
+      "tokens": 19117,
+      "cost_eur": 0.0,
+      "failures": [
+        {
+          "case": "look-haze-sky@5e8e805",
+          "error": "scene_patch failed after 3 attempt(s): $.patch: result is not a valid scene: /atmosphere.haze_density: unknown top-level section; /atmosphere.sky_horizon: unknown top-level section; $.patch: result is not a valid scene: /atmosphere.haze_density: unknown top-level section; /atmosphere.sky_horizon: unknown top-level section; $.patch: result is not a valid scene: /atmosphere.haze_density: unknown top-level section; /atmosphere.sky_horizon: unknown top-level section"
+        },
+        {
+          "case": "look-grade@108bc64",
+          "error": "scene_patch failed after 3 attempt(s): ollama returned an invalid completion: Expecting value: line 1 column 1 (char 0); ollama returned an invalid completion: Expecting value: line 1 column 1 (char 0); ollama returned an invalid completion: Expecting value: line 1 column 1 (char 0)"
+        },
+        {
+          "case": "look-wind@d444b28",
+          "error": "scene_patch failed after 3 attempt(s): $.patch: result is not a valid scene: /smoke.wind: unknown top-level section; $.patch: result is not a valid scene: /smoke.wind: unknown top-level section; output token budget exceeded"
+        },
+        {
+          "case": "camera-lens@d444b28",
+          "error": "scene_patch failed after 3 attempt(s): ollama returned an invalid completion: Expecting value: line 1 column 1 (char 0); ollama returned an invalid completion: Expecting value: line 1 column 1 (char 0); ollama returned an invalid completion: Expecting value: line 1 column 1 (char 0)"
+        },
+        {
+          "case": "camera-rig@d444b28",
+          "error": "scene_patch failed after 3 attempt(s): ollama returned an invalid completion: Expecting value: line 1 column 1 (char 0); ollama returned an invalid completion: Expecting value: line 1 column 1 (char 0); ollama returned an invalid completion: Expecting value: line 1 column 1 (char 0)"
+        },
+        {
+          "case": "timeline-kick-anchor@379c3c6",
+          "error": "scene_patch failed after 3 attempt(s): ollama returned an invalid completion: Expecting value: line 1 column 1 (char 0); ollama returned an invalid completion: Expecting value: line 1 column 1 (char 0); ollama returned an invalid completion: Expecting value: line 1 column 1 (char 0)"
+        },
+        {
+          "case": "timeline-hand-flare@hand",
+          "error": "scene_patch failed after 3 attempt(s): ollama returned an invalid completion: Expecting value: line 1 column 1 (char 0); ollama returned an invalid completion: Expecting value: line 1 column 1 (char 0); ollama returned an invalid completion: Expecting value: line 1 column 1 (char 0)"
+        }
+      ]
+    },
+    {
+      "model": "qwen3.5:9b",
+      "backend": "ollama",
+      "cases": 14,
+      "valid": 12,
+      "valid_rate": 0.8571428571428571,
+      "exact": 9,
+      "exact_rate": 0.6428571428571429,
+      "paths": 12,
+      "paths_rate": 0.8571428571428571,
+      "attempts_per_valid": 1.0,
+      "vram_peak_mb": 7705.0,
+      "latency_p50_ms": 3144.037,
+      "latency_p95_ms": 6116.088,
+      "tokens": 11585,
+      "cost_eur": 0.0,
+      "failures": [
+        {
+          "case": "text-headline@d444b28",
+          "error": "scene_patch failed after 3 attempt(s): $.patch: result is not a valid scene: /line1: unknown top-level section; $.patch: result is not a valid scene: /line1: unknown top-level section; $.patch: result is not a valid scene: /line1: unknown top-level section"
+        },
+        {
+          "case": "text-block@d444b28",
+          "error": "scene_patch failed after 3 attempt(s): $.patch: result is not a valid scene: /margin_x: unknown top-level section; /block_top: unknown top-level section; $.patch: result is not a valid scene: /margin_x: unknown top-level section; /block_top: unknown top-level section; $.patch: result is not a valid scene: /margin_x: unknown top-level section; /block_top: unknown top-level section"
+        }
+      ]
+    },
+    {
+      "model": "gpt-oss:20b",
+      "backend": "ollama",
+      "cases": 14,
+      "valid": 14,
+      "valid_rate": 1.0,
+      "exact": 12,
+      "exact_rate": 0.8571428571428571,
+      "paths": 14,
+      "paths_rate": 1.0,
+      "attempts_per_valid": 1.0,
+      "vram_peak_mb": 13603.0,
+      "latency_p50_ms": 1467.623,
+      "latency_p95_ms": 6379.521,
+      "tokens": 12815,
+      "cost_eur": 0.0,
+      "failures": []
+    }
+  ],
+  "reasoning_effort": "medium"
+}

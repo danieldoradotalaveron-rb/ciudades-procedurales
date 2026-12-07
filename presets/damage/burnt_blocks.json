@@ -1,0 +1,11 @@
+{
+  "_description": "Fire went through the neighbourhood: the walls stand, the insides are black, and every second window is a dark mouth.",
+  "_notes": "Few collapsed, many gutted (facades blown and darkened). Pairs with smoke and ash looks; the heights barely change so tall silhouettes survive. DATA for scene.json::city_style.damage (src/architecture/city_style.py building_damage): collapsed_share (0..1, low broken stump), lost_floors_share (0..1, top floors missing; collapsed_share + lost_floors_share must stay <= 1), max_lost_floors (>=1), gutted_share (0..1, blown facades). Decided per building from the scene seed.",
+  "_severity": 3,
+  "damage": {
+    "collapsed_share": 0.06,
+    "lost_floors_share": 0.14,
+    "max_lost_floors": 2,
+    "gutted_share": 0.5
+  }
+}

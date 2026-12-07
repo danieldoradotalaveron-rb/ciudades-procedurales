@@ -1,0 +1,38 @@
+{
+ "prompt": "Un campo abierto de ruinas con estatuas y arcos caídos, lluvia fina, cielo violeta, una persona sola caminando, la cámara orbita despacio.",
+ "seed": 16,
+ "adjectives": [
+  "lluvioso",
+  "solitario",
+  "en ruinas"
+ ],
+ "world": {
+  "landmark": {
+   "family": "ruin_field",
+   "preset": "monument_garden"
+  }
+ },
+ "style": {
+  "look": "bruised-violet"
+ },
+ "axes": {
+  "structural": "monument_field",
+  "narrative": "aftermath"
+ },
+ "props": [
+  {
+   "kind": "people",
+   "id": "individual",
+   "preset": "night_walkers"
+  }
+ ],
+ "motion": {
+  "camera_moves": [
+   "orbit"
+  ],
+  "pace": "slow"
+ },
+ "must_have": [
+  "estatuas"
+ ]
+}

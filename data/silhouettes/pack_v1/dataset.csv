@@ -1,0 +1,109 @@
+file,scene_id,scene_title,family,hero,event,split,keyframe,beat,shot,camera_zoom,camera_offset_x,camera_world_y,time_normalized,width,height,foreground,background,seed,black_pixel_fraction
+images/city_001_paris_afterfall__kf01.png,city_001_paris_afterfall,Paris Afterfall,ruined_europe,tower,smoke_rise,train,1,ESTABLISH,establishing_wide,0.73,-136,465,0.0,540,960,0,255,420100,0.4652
+images/city_001_paris_afterfall__kf02.png,city_001_paris_afterfall,Paris Afterfall,ruined_europe,tower,smoke_rise,train,2,APPROACH,medium_reveal,0.97,16,468,0.5,540,960,0,255,420100,0.4295
+images/city_001_paris_afterfall__kf03.png,city_001_paris_afterfall,Paris Afterfall,ruined_europe,tower,smoke_rise,train,3,REVEAL,close_climax,1.23,137,430,1.0,540,960,0,255,420100,0.3704
+images/city_002_megablocks__kf01.png,city_002_megablocks,Megablocks,brutalist,monolith,drone_swarm,train,1,ESTABLISH,establishing_wide,0.73,136,465,0.0,540,960,0,255,421437,0.4955
+images/city_002_megablocks__kf02.png,city_002_megablocks,Megablocks,brutalist,monolith,drone_swarm,train,2,APPROACH,medium_reveal,0.97,-16,468,0.5,540,960,0,255,421437,0.5076
+images/city_002_megablocks__kf03.png,city_002_megablocks,Megablocks,brutalist,monolith,drone_swarm,train,3,REVEAL,close_climax,1.23,-137,430,1.0,540,960,0,255,421437,0.4895
+images/city_003_iron_spires__kf01.png,city_003_iron_spires,Iron Spires,gothic,cathedral,moon_rise,train,1,ESTABLISH,establishing_wide,0.73,136,465,0.0,540,960,0,255,422774,0.4918
+images/city_003_iron_spires__kf02.png,city_003_iron_spires,Iron Spires,gothic,cathedral,moon_rise,train,2,APPROACH,medium_reveal,0.97,-16,468,0.5,540,960,0,255,422774,0.5148
+images/city_003_iron_spires__kf03.png,city_003_iron_spires,Iron Spires,gothic,cathedral,moon_rise,train,3,REVEAL,close_climax,1.23,-137,430,1.0,540,960,0,255,422774,0.5045
+images/city_004_refinery_zero__kf01.png,city_004_refinery_zero,Refinery Zero,industrial,refinery,smoke_rise,val,1,ESTABLISH,establishing_wide,0.73,-136,465,0.0,540,960,0,255,424111,0.5177
+images/city_004_refinery_zero__kf02.png,city_004_refinery_zero,Refinery Zero,industrial,refinery,smoke_rise,val,2,APPROACH,medium_reveal,0.97,16,468,0.5,540,960,0,255,424111,0.5177
+images/city_004_refinery_zero__kf03.png,city_004_refinery_zero,Refinery Zero,industrial,refinery,smoke_rise,val,3,REVEAL,close_climax,1.23,137,430,1.0,540,960,0,255,424111,0.4982
+images/city_005_neon_without_light__kf01.png,city_005_neon_without_light,Neon Without Light,asian_futurist,pagoda,drone_swarm,train,1,ESTABLISH,establishing_wide,0.73,-136,465,0.0,540,960,0,255,425448,0.4285
+images/city_005_neon_without_light__kf02.png,city_005_neon_without_light,Neon Without Light,asian_futurist,pagoda,drone_swarm,train,2,APPROACH,medium_reveal,0.97,16,468,0.5,540,960,0,255,425448,0.4045
+images/city_005_neon_without_light__kf03.png,city_005_neon_without_light,Neon Without Light,asian_futurist,pagoda,drone_swarm,train,3,REVEAL,close_climax,1.23,137,430,1.0,540,960,0,255,425448,0.356
+images/city_006_sunken_quarters__kf01.png,city_006_sunken_quarters,Sunken Quarters,coastal,lighthouse,flood_rise,val,1,ESTABLISH,establishing_wide,0.73,-136,465,0.0,540,960,0,255,426785,0.4131
+images/city_006_sunken_quarters__kf02.png,city_006_sunken_quarters,Sunken Quarters,coastal,lighthouse,flood_rise,val,2,APPROACH,medium_reveal,0.97,16,468,0.5,540,960,0,255,426785,0.3498
+images/city_006_sunken_quarters__kf03.png,city_006_sunken_quarters,Sunken Quarters,coastal,lighthouse,flood_rise,val,3,REVEAL,close_climax,1.23,137,430,1.0,540,960,0,255,426785,0.3049
+images/city_007_cliff_tenements__kf01.png,city_007_cliff_tenements,Cliff Tenements,cliff,terrace,dust_storm,test,1,ESTABLISH,establishing_wide,0.73,136,465,0.0,540,960,0,255,428122,0.4715
+images/city_007_cliff_tenements__kf02.png,city_007_cliff_tenements,Cliff Tenements,cliff,terrace,dust_storm,test,2,APPROACH,medium_reveal,0.97,-16,468,0.5,540,960,0,255,428122,0.457
+images/city_007_cliff_tenements__kf03.png,city_007_cliff_tenements,Cliff Tenements,cliff,terrace,dust_storm,test,3,REVEAL,close_climax,1.23,-137,430,1.0,540,960,0,255,428122,0.417
+images/city_008_desert_citadel__kf01.png,city_008_desert_citadel,Desert Citadel,ancient,citadel,moon_rise,train,1,ESTABLISH,establishing_wide,0.73,-136,465,0.0,540,960,0,255,429459,0.4548
+images/city_008_desert_citadel__kf02.png,city_008_desert_citadel,Desert Citadel,ancient,citadel,moon_rise,train,2,APPROACH,medium_reveal,0.97,16,468,0.5,540,960,0,255,429459,0.4505
+images/city_008_desert_citadel__kf03.png,city_008_desert_citadel,Desert Citadel,ancient,citadel,moon_rise,train,3,REVEAL,close_climax,1.23,137,430,1.0,540,960,0,255,429459,0.408
+images/city_009_terminal_harbor__kf01.png,city_009_terminal_harbor,Terminal Harbor,port,crane,smoke_rise,test,1,ESTABLISH,establishing_wide,0.73,-136,465,0.0,540,960,0,255,430796,0.4341
+images/city_009_terminal_harbor__kf02.png,city_009_terminal_harbor,Terminal Harbor,port,crane,smoke_rise,test,2,APPROACH,medium_reveal,0.97,16,468,0.5,540,960,0,255,430796,0.4012
+images/city_009_terminal_harbor__kf03.png,city_009_terminal_harbor,Terminal Harbor,port,crane,smoke_rise,test,3,REVEAL,close_climax,1.23,137,430,1.0,540,960,0,255,430796,0.3728
+images/city_010_flyover_city__kf01.png,city_010_flyover_city,Flyover City,highway,viaduct,drone_swarm,train,1,ESTABLISH,establishing_wide,0.73,136,465,0.0,540,960,0,255,432133,0.4193
+images/city_010_flyover_city__kf02.png,city_010_flyover_city,Flyover City,highway,viaduct,drone_swarm,train,2,APPROACH,medium_reveal,0.97,-16,468,0.5,540,960,0,255,432133,0.3859
+images/city_010_flyover_city__kf03.png,city_010_flyover_city,Flyover City,highway,viaduct,drone_swarm,train,3,REVEAL,close_climax,1.23,-137,430,1.0,540,960,0,255,432133,0.3205
+images/city_011_stacked_slums__kf01.png,city_011_stacked_slums,Stacked Slums,vertical_slums,stack,searchlights,train,1,ESTABLISH,establishing_wide,0.73,136,465,0.0,540,960,0,255,433470,0.457
+images/city_011_stacked_slums__kf02.png,city_011_stacked_slums,Stacked Slums,vertical_slums,stack,searchlights,train,2,APPROACH,medium_reveal,0.97,-16,468,0.5,540,960,0,255,433470,0.4455
+images/city_011_stacked_slums__kf03.png,city_011_stacked_slums,Stacked Slums,vertical_slums,stack,searchlights,train,3,REVEAL,close_climax,1.23,-137,430,1.0,540,960,0,255,433470,0.3806
+images/city_012_orbitals__kf01.png,city_012_orbitals,Orbitals,science_fiction,orbital,drone_swarm,train,1,ESTABLISH,establishing_wide,0.73,-136,465,0.0,540,960,0,255,434807,0.4101
+images/city_012_orbitals__kf02.png,city_012_orbitals,Orbitals,science_fiction,orbital,drone_swarm,train,2,APPROACH,medium_reveal,0.97,16,468,0.5,540,960,0,255,434807,0.3528
+images/city_012_orbitals__kf03.png,city_012_orbitals,Orbitals,science_fiction,orbital,drone_swarm,train,3,REVEAL,close_climax,1.23,137,430,1.0,540,960,0,255,434807,0.2358
+images/city_013_crystal_district__kf01.png,city_013_crystal_district,Crystal District,alien,crystal,moon_rise,train,1,ESTABLISH,establishing_wide,0.73,136,465,0.0,540,960,0,255,436144,0.4616
+images/city_013_crystal_district__kf02.png,city_013_crystal_district,Crystal District,alien,crystal,moon_rise,train,2,APPROACH,medium_reveal,0.97,-16,468,0.5,540,960,0,255,436144,0.4788
+images/city_013_crystal_district__kf03.png,city_013_crystal_district,Crystal District,alien,crystal,moon_rise,train,3,REVEAL,close_climax,1.23,-137,430,1.0,540,960,0,255,436144,0.403
+images/city_014_stairwell_city__kf01.png,city_014_stairwell_city,Stairwell City,ancient,terrace,dust_storm,train,1,ESTABLISH,establishing_wide,0.73,-136,465,0.0,540,960,0,255,437481,0.4551
+images/city_014_stairwell_city__kf02.png,city_014_stairwell_city,Stairwell City,ancient,terrace,dust_storm,train,2,APPROACH,medium_reveal,0.97,16,468,0.5,540,960,0,255,437481,0.4582
+images/city_014_stairwell_city__kf03.png,city_014_stairwell_city,Stairwell City,ancient,terrace,dust_storm,train,3,REVEAL,close_climax,1.23,137,430,1.0,540,960,0,255,437481,0.3906
+images/city_015_the_arcology__kf01.png,city_015_the_arcology,The Arcology,brutalist,arcology,searchlights,train,1,ESTABLISH,establishing_wide,0.73,136,465,0.0,540,960,0,255,438818,0.4749
+images/city_015_the_arcology__kf02.png,city_015_the_arcology,The Arcology,brutalist,arcology,searchlights,train,2,APPROACH,medium_reveal,0.97,-16,468,0.5,540,960,0,255,438818,0.462
+images/city_015_the_arcology__kf03.png,city_015_the_arcology,The Arcology,brutalist,arcology,searchlights,train,3,REVEAL,close_climax,1.23,-137,430,1.0,540,960,0,255,438818,0.4231
+images/city_016_wire_forest__kf01.png,city_016_wire_forest,Wire Forest,electrical,antenna,searchlights,val,1,ESTABLISH,establishing_wide,0.73,-136,465,0.0,540,960,0,255,440155,0.4106
+images/city_016_wire_forest__kf02.png,city_016_wire_forest,Wire Forest,electrical,antenna,searchlights,val,2,APPROACH,medium_reveal,0.97,16,468,0.5,540,960,0,255,440155,0.3788
+images/city_016_wire_forest__kf03.png,city_016_wire_forest,Wire Forest,electrical,antenna,searchlights,val,3,REVEAL,close_climax,1.23,137,430,1.0,540,960,0,255,440155,0.3484
+images/city_017_the_domes__kf01.png,city_017_the_domes,The Domes,science_fiction,dome,moon_rise,train,1,ESTABLISH,establishing_wide,0.73,136,465,0.0,540,960,0,255,441492,0.4079
+images/city_017_the_domes__kf02.png,city_017_the_domes,The Domes,science_fiction,dome,moon_rise,train,2,APPROACH,medium_reveal,0.97,-16,468,0.5,540,960,0,255,441492,0.4008
+images/city_017_the_domes__kf03.png,city_017_the_domes,The Domes,science_fiction,dome,moon_rise,train,3,REVEAL,close_climax,1.23,-137,430,1.0,540,960,0,255,441492,0.3454
+images/city_018_underdeep__kf01.png,city_018_underdeep,Underdeep,cavern,cavegate,drone_swarm,train,1,ESTABLISH,establishing_wide,0.73,-136,465,0.0,540,960,0,255,442829,0.6557
+images/city_018_underdeep__kf02.png,city_018_underdeep,Underdeep,cavern,cavegate,drone_swarm,train,2,APPROACH,medium_reveal,0.97,16,468,0.5,540,960,0,255,442829,0.5575
+images/city_018_underdeep__kf03.png,city_018_underdeep,Underdeep,cavern,cavegate,drone_swarm,train,3,REVEAL,close_climax,1.23,137,430,1.0,540,960,0,255,442829,0.4726
+images/city_019_lava_bastion__kf01.png,city_019_lava_bastion,Lava Bastion,volcanic,citadel,smoke_rise,train,1,ESTABLISH,establishing_wide,0.73,-136,465,0.0,540,960,0,255,444166,0.4805
+images/city_019_lava_bastion__kf02.png,city_019_lava_bastion,Lava Bastion,volcanic,citadel,smoke_rise,train,2,APPROACH,medium_reveal,0.97,16,468,0.5,540,960,0,255,444166,0.4807
+images/city_019_lava_bastion__kf03.png,city_019_lava_bastion,Lava Bastion,volcanic,citadel,smoke_rise,train,3,REVEAL,close_climax,1.23,137,430,1.0,540,960,0,255,444166,0.4521
+images/city_020_dead_fairground__kf01.png,city_020_dead_fairground,Dead Fairground,amusement,wheel,dust_storm,val,1,ESTABLISH,establishing_wide,0.73,136,465,0.0,540,960,0,255,445503,0.372
+images/city_020_dead_fairground__kf02.png,city_020_dead_fairground,Dead Fairground,amusement,wheel,dust_storm,val,2,APPROACH,medium_reveal,0.97,-16,468,0.5,540,960,0,255,445503,0.3515
+images/city_020_dead_fairground__kf03.png,city_020_dead_fairground,Dead Fairground,amusement,wheel,dust_storm,val,3,REVEAL,close_climax,1.23,-137,430,1.0,540,960,0,255,445503,0.2352
+images/city_021_retro_sector__kf01.png,city_021_retro_sector,Retro Sector,retrofuturist,orbital,drone_swarm,val,1,ESTABLISH,establishing_wide,0.73,-136,465,0.0,540,960,0,255,446840,0.3842
+images/city_021_retro_sector__kf02.png,city_021_retro_sector,Retro Sector,retrofuturist,orbital,drone_swarm,val,2,APPROACH,medium_reveal,0.97,16,468,0.5,540,960,0,255,446840,0.3397
+images/city_021_retro_sector__kf03.png,city_021_retro_sector,Retro Sector,retrofuturist,orbital,drone_swarm,val,3,REVEAL,close_climax,1.23,137,430,1.0,540,960,0,255,446840,0.2406
+images/city_022_blackout_grid__kf01.png,city_022_blackout_grid,Blackout Grid,electrical,pylon,searchlights,val,1,ESTABLISH,establishing_wide,0.73,-136,465,0.0,540,960,0,255,448177,0.4281
+images/city_022_blackout_grid__kf02.png,city_022_blackout_grid,Blackout Grid,electrical,pylon,searchlights,val,2,APPROACH,medium_reveal,0.97,16,468,0.5,540,960,0,255,448177,0.4134
+images/city_022_blackout_grid__kf03.png,city_022_blackout_grid,Blackout Grid,electrical,pylon,searchlights,val,3,REVEAL,close_climax,1.23,137,430,1.0,540,960,0,255,448177,0.3329
+images/city_023_cathedral_row__kf01.png,city_023_cathedral_row,Cathedral Row,gothic,cathedral,moon_rise,train,1,ESTABLISH,establishing_wide,0.73,-136,465,0.0,540,960,0,255,449514,0.4852
+images/city_023_cathedral_row__kf02.png,city_023_cathedral_row,Cathedral Row,gothic,cathedral,moon_rise,train,2,APPROACH,medium_reveal,0.97,16,468,0.5,540,960,0,255,449514,0.5072
+images/city_023_cathedral_row__kf03.png,city_023_cathedral_row,Cathedral Row,gothic,cathedral,moon_rise,train,3,REVEAL,close_climax,1.23,137,430,1.0,540,960,0,255,449514,0.4608
+images/city_024_floodwall_nine__kf01.png,city_024_floodwall_nine,Floodwall Nine,coastal,viaduct,flood_rise,test,1,ESTABLISH,establishing_wide,0.73,136,465,0.0,540,960,0,255,450851,0.3833
+images/city_024_floodwall_nine__kf02.png,city_024_floodwall_nine,Floodwall Nine,coastal,viaduct,flood_rise,test,2,APPROACH,medium_reveal,0.97,-16,468,0.5,540,960,0,255,450851,0.3454
+images/city_024_floodwall_nine__kf03.png,city_024_floodwall_nine,Floodwall Nine,coastal,viaduct,flood_rise,test,3,REVEAL,close_climax,1.23,-137,430,1.0,540,960,0,255,450851,0.2589
+images/city_025_forest_of_spires__kf01.png,city_025_forest_of_spires,Forest of Spires,alien,spire,moon_rise,train,1,ESTABLISH,establishing_wide,0.73,136,465,0.0,540,960,0,255,452188,0.4565
+images/city_025_forest_of_spires__kf02.png,city_025_forest_of_spires,Forest of Spires,alien,spire,moon_rise,train,2,APPROACH,medium_reveal,0.97,-16,468,0.5,540,960,0,255,452188,0.4666
+images/city_025_forest_of_spires__kf03.png,city_025_forest_of_spires,Forest of Spires,alien,spire,moon_rise,train,3,REVEAL,close_climax,1.23,-137,430,1.0,540,960,0,255,452188,0.4151
+images/city_026_container_nation__kf01.png,city_026_container_nation,Container Nation,modular,stack,drone_swarm,train,1,ESTABLISH,establishing_wide,0.73,136,465,0.0,540,960,0,255,453525,0.4394
+images/city_026_container_nation__kf02.png,city_026_container_nation,Container Nation,modular,stack,drone_swarm,train,2,APPROACH,medium_reveal,0.97,-16,468,0.5,540,960,0,255,453525,0.4308
+images/city_026_container_nation__kf03.png,city_026_container_nation,Container Nation,modular,stack,drone_swarm,train,3,REVEAL,close_climax,1.23,-137,430,1.0,540,960,0,255,453525,0.3661
+images/city_027_ghost_shipyard__kf01.png,city_027_ghost_shipyard,Ghost Shipyard,port,ship,smoke_rise,train,1,ESTABLISH,establishing_wide,0.73,136,465,0.0,540,960,0,255,454862,0.4447
+images/city_027_ghost_shipyard__kf02.png,city_027_ghost_shipyard,Ghost Shipyard,port,ship,smoke_rise,train,2,APPROACH,medium_reveal,0.97,-16,468,0.5,540,960,0,255,454862,0.4278
+images/city_027_ghost_shipyard__kf03.png,city_027_ghost_shipyard,Ghost Shipyard,port,ship,smoke_rise,train,3,REVEAL,close_climax,1.23,-137,430,1.0,540,960,0,255,454862,0.3768
+images/city_028_radio_silence__kf01.png,city_028_radio_silence,Radio Silence,electrical,antenna,searchlights,train,1,ESTABLISH,establishing_wide,0.73,136,465,0.0,540,960,0,255,456199,0.3976
+images/city_028_radio_silence__kf02.png,city_028_radio_silence,Radio Silence,electrical,antenna,searchlights,train,2,APPROACH,medium_reveal,0.97,-16,468,0.5,540,960,0,255,456199,0.3464
+images/city_028_radio_silence__kf03.png,city_028_radio_silence,Radio Silence,electrical,antenna,searchlights,train,3,REVEAL,close_climax,1.23,-137,430,1.0,540,960,0,255,456199,0.2619
+images/city_029_bridge_town__kf01.png,city_029_bridge_town,Bridge Town,highway,bridge,drone_swarm,train,1,ESTABLISH,establishing_wide,0.73,136,465,0.0,540,960,0,255,457536,0.4612
+images/city_029_bridge_town__kf02.png,city_029_bridge_town,Bridge Town,highway,bridge,drone_swarm,train,2,APPROACH,medium_reveal,0.97,-16,468,0.5,540,960,0,255,457536,0.4616
+images/city_029_bridge_town__kf03.png,city_029_bridge_town,Bridge Town,highway,bridge,drone_swarm,train,3,REVEAL,close_climax,1.23,-137,430,1.0,540,960,0,255,457536,0.4162
+images/city_030_aerial_colonies__kf01.png,city_030_aerial_colonies,Aerial Colonies,floating,floating,moon_rise,train,1,ESTABLISH,establishing_wide,0.73,136,465,0.0,540,960,0,255,458873,0.2612
+images/city_030_aerial_colonies__kf02.png,city_030_aerial_colonies,Aerial Colonies,floating,floating,moon_rise,train,2,APPROACH,medium_reveal,0.97,-16,468,0.5,540,960,0,255,458873,0.3859
+images/city_030_aerial_colonies__kf03.png,city_030_aerial_colonies,Aerial Colonies,floating,floating,moon_rise,train,3,REVEAL,close_climax,1.23,-137,430,1.0,540,960,0,255,458873,0.3945
+images/city_031_spore_capital__kf01.png,city_031_spore_capital,Spore Capital,organic,mushroom,dust_storm,train,1,ESTABLISH,establishing_wide,0.73,-136,465,0.0,540,960,0,255,460210,0.4407
+images/city_031_spore_capital__kf02.png,city_031_spore_capital,Spore Capital,organic,mushroom,dust_storm,train,2,APPROACH,medium_reveal,0.97,16,468,0.5,540,960,0,255,460210,0.4214
+images/city_031_spore_capital__kf03.png,city_031_spore_capital,Spore Capital,organic,mushroom,dust_storm,train,3,REVEAL,close_climax,1.23,137,430,1.0,540,960,0,255,460210,0.3597
+images/city_032_windward__kf01.png,city_032_windward,Windward,rural,windmill,dust_storm,train,1,ESTABLISH,establishing_wide,0.73,136,465,0.0,540,960,0,255,461547,0.4753
+images/city_032_windward__kf02.png,city_032_windward,Windward,rural,windmill,dust_storm,train,2,APPROACH,medium_reveal,0.97,-16,468,0.5,540,960,0,255,461547,0.485
+images/city_032_windward__kf03.png,city_032_windward,Windward,rural,windmill,dust_storm,train,3,REVEAL,close_climax,1.23,-137,430,1.0,540,960,0,255,461547,0.419
+images/city_033_watcher_city__kf01.png,city_033_watcher_city,Watcher City,surveillance,watchtower,searchlights,train,1,ESTABLISH,establishing_wide,0.73,136,465,0.0,540,960,0,255,462884,0.4379
+images/city_033_watcher_city__kf02.png,city_033_watcher_city,Watcher City,surveillance,watchtower,searchlights,train,2,APPROACH,medium_reveal,0.97,-16,468,0.5,540,960,0,255,462884,0.43
+images/city_033_watcher_city__kf03.png,city_033_watcher_city,Watcher City,surveillance,watchtower,searchlights,train,3,REVEAL,close_climax,1.23,-137,430,1.0,540,960,0,255,462884,0.3916
+images/city_034_rooftop_labyrinth__kf01.png,city_034_rooftop_labyrinth,Rooftop Labyrinth,vertical_slums,stack,drone_swarm,train,1,ESTABLISH,establishing_wide,0.73,136,465,0.0,540,960,0,255,464221,0.4379
+images/city_034_rooftop_labyrinth__kf02.png,city_034_rooftop_labyrinth,Rooftop Labyrinth,vertical_slums,stack,drone_swarm,train,2,APPROACH,medium_reveal,0.97,-16,468,0.5,540,960,0,255,464221,0.4177
+images/city_034_rooftop_labyrinth__kf03.png,city_034_rooftop_labyrinth,Rooftop Labyrinth,vertical_slums,stack,drone_swarm,train,3,REVEAL,close_climax,1.23,-137,430,1.0,540,960,0,255,464221,0.3641
+images/city_035_halo_city__kf01.png,city_035_halo_city,Halo City,science_fiction,orbital,moon_rise,train,1,ESTABLISH,establishing_wide,0.73,136,465,0.0,540,960,0,255,465558,0.4474
+images/city_035_halo_city__kf02.png,city_035_halo_city,Halo City,science_fiction,orbital,moon_rise,train,2,APPROACH,medium_reveal,0.97,-16,468,0.5,540,960,0,255,465558,0.4024
+images/city_035_halo_city__kf03.png,city_035_halo_city,Halo City,science_fiction,orbital,moon_rise,train,3,REVEAL,close_climax,1.23,-137,430,1.0,540,960,0,255,465558,0.3236
+images/city_036_ice_frontier__kf01.png,city_036_ice_frontier,Ice Frontier,ice,dome,dust_storm,test,1,ESTABLISH,establishing_wide,0.73,-136,465,0.0,540,960,0,255,466895,0.4667
+images/city_036_ice_frontier__kf02.png,city_036_ice_frontier,Ice Frontier,ice,dome,dust_storm,test,2,APPROACH,medium_reveal,0.97,16,468,0.5,540,960,0,255,466895,0.4652
+images/city_036_ice_frontier__kf03.png,city_036_ice_frontier,Ice Frontier,ice,dome,dust_storm,test,3,REVEAL,close_climax,1.23,137,430,1.0,540,960,0,255,466895,0.4067

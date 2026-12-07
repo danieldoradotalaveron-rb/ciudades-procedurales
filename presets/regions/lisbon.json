@@ -1,0 +1,199 @@
+{
+  "$schema": "region.schema.json",
+  "schema_version": 1,
+  "id": "lisbon",
+  "label": "Lisbon (hilly historic fabric)",
+  "locale": "pt-PT",
+  "_sources": [
+    "lisboa_manual_espaco_publico",
+    "production_convention"
+  ],
+  "architecture": {
+    "_sources": [
+      "lisboa_pombaline",
+      "production_convention"
+    ],
+    "block_styles": [
+      "pombaline_grid_block",
+      "hillside_terrace_row",
+      "irregular_old_town"
+    ],
+    "preferred_block_style": "hillside_terrace_row",
+    "roof_styles": [
+      "pitched_ceramic_tile",
+      "flat_terrace"
+    ],
+    "preferred_roof_style": "pitched_ceramic_tile",
+    "roof_pitch_deg": 25.0,
+    "facade_materials": [
+      "whitewashed_stucco",
+      "ochre_stucco",
+      "azulejo_tile",
+      "lioz_limestone"
+    ],
+    "floor_height_m": 3.0
+  },
+  "building_heights": {
+    "_sources": [
+      "lisboa_pdm_heights",
+      "lisboa_pombaline",
+      "production_convention"
+    ],
+    "description": "Fallback priors only; measured heights take precedence. Strong relief (steep hills) is handled by terrain data, not by this profile; heights are low-to-mid-rise priors.",
+    "typical_height_m_by_osm_use": {
+      "_sources": [
+        "production_convention"
+      ],
+      "apartments": 16.0,
+      "residential": 14.0,
+      "house": 7.0,
+      "commercial": 14.0,
+      "retail": 6.0,
+      "office": 20.0,
+      "civic": 16.0,
+      "school": 11.0,
+      "industrial": 9.0,
+      "default": 13.0
+    }
+  },
+  "streets": {
+    "_sources": [
+      "lisboa_manual_espaco_publico",
+      "osm_highway",
+      "production_convention"
+    ],
+    "description": "Whole-corridor fallback widths for narrow hillside streets; not legal lane-width claims.",
+    "width_m_by_highway_class": {
+      "_sources": [
+        "production_convention"
+      ],
+      "motorway": 28.0,
+      "trunk": 22.0,
+      "primary": 16.0,
+      "secondary": 12.0,
+      "tertiary": 9.0,
+      "residential": 6.0,
+      "living_street": 4.5,
+      "service": 3.5,
+      "footway": 2.0
+    }
+  },
+  "vegetation": {
+    "_sources": [
+      "production_convention"
+    ],
+    "street_tree_species": [
+      "Jacaranda mimosifolia",
+      "Platanus x hispanica",
+      "Celtis australis",
+      "Tilia tomentosa"
+    ],
+    "tree_frame": {
+      "_sources": [
+        "production_convention"
+      ],
+      "shape": "square",
+      "outer_size_m": [
+        1.0,
+        1.0
+      ],
+      "opening_size_m": [
+        0.7,
+        0.7
+      ],
+      "material": "cast_iron"
+    }
+  },
+  "furniture": {
+    "_sources": [
+      "lisboa_manual_espaco_publico",
+      "production_convention"
+    ],
+    "landscape_units": [
+      "baixa",
+      "hillside_street",
+      "avenida"
+    ],
+    "preferred_unit": "none",
+    "elements": [
+      "bench",
+      "bollard",
+      "litter_bin",
+      "bicycle_rack",
+      "bus_shelter",
+      "drinking_fountain"
+    ],
+    "finish": "dark_cast_metal"
+  },
+  "signage": {
+    "_sources": [
+      "production_convention"
+    ],
+    "language": "pt",
+    "locale": "pt-PT",
+    "wayfinding_system": "Municipal street signage and azulejo street-name plaques",
+    "primary_typeface": "Source Sans 3",
+    "display_typeface": "Source Sans 3",
+    "zone_typeface": "Source Sans 3",
+    "fallback_typeface": "Inter",
+    "typeface_license_note": "Source Sans 3 and Inter are SIL OFL engine choices; the real municipal typeface was not verified."
+  },
+  "lighting": {
+    "_sources": [
+      "lisboa_led_3000k_motion",
+      "production_convention"
+    ],
+    "technology": "LED",
+    "colour_temperature_k": 3000,
+    "allowed_colour_temperature_k": [
+      2700,
+      3000
+    ],
+    "exceptional_max_colour_temperature_k": 4000,
+    "minimum_cri_ra": 70,
+    "light_colour": "warm_white"
+  },
+  "source_catalog": {
+    "lisboa_manual_espaco_publico": {
+      "title": "Lisboa: o Desenho da Rua, Manual de espaco publico",
+      "url": "https://recrutamento.cm-lisboa.pt/cmlisboa-wirerecruit/uploads/writer_file/document/161/manual_de_espaco_publico.pdf",
+      "publisher": "Camara Municipal de Lisboa",
+      "retrieved": "2026-10-25",
+      "note": "Only the preface was read in search; used as the context for street and furniture priors, not for specific numbers."
+    },
+    "lisboa_pdm_heights": {
+      "title": "Lisbon PDM height rule (new facade height from average of existing buildings), as reported",
+      "url": "https://www.dn.pt/arquivo/diario-de-noticias/camara-de-lisboa-rejeita-projeto-portugalia-plaza-que-previa-edificio-em-torre-12459837.html",
+      "publisher": "Diario de Noticias",
+      "retrieved": "2026-10-25",
+      "note": "Secondary source for the PDM general height rule."
+    },
+    "lisboa_pombaline": {
+      "title": "Terramoto de 1755 e Reconstrucao Pombalina",
+      "url": "https://www.infopedia.pt/artigos/$terramoto-de-1755-e-reconstrucao-pombalina",
+      "publisher": "Infopedia (Porto Editora)",
+      "retrieved": "2026-10-25",
+      "note": "Baixa rebuilt with uniform-height, regular buildings."
+    },
+    "lisboa_led_3000k_motion": {
+      "title": "Requerimento on public LED lighting above 3000 K",
+      "url": "https://gab-pcp.cm-lisboa.pt/uploads/media/007_-_Requerimento_-_Ilumina%C3%A7%C3%A3o_Led_revJF.pdf",
+      "publisher": "Camara Municipal de Lisboa, PCP group",
+      "retrieved": "2026-10-25",
+      "note": "A councillor question, not an official limit; used only to justify a warm 3000 K prior."
+    },
+    "production_convention": {
+      "title": "PAC regional-profile production convention",
+      "url": null,
+      "publisher": "paris-after-collapse",
+      "note": "Clearly identified procedural defaults, derived from cited constraints and intended only for missing data."
+    },
+    "osm_highway": {
+      "title": "OpenStreetMap highway key",
+      "url": "https://wiki.openstreetmap.org/wiki/Key:highway",
+      "publisher": "OpenStreetMap contributors",
+      "license": "CC BY-SA 2.0",
+      "retrieved": "2026-10-25"
+    }
+  }
+}

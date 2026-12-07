@@ -1,0 +1,29 @@
+{
+ "_sources": [
+  "Authored convention for a muted, melancholic tone; counts, spacings and amplitudes are plausible ranges, not measurements of any place."
+ ],
+ "_notes": "Elders walking slowly with canes. Ranges are resolved with the seed; every place-specific value comes from the region passed to build().",
+ "seed": 101,
+ "params": {
+  "groups": {
+   "range": [
+    2,
+    3
+   ],
+   "int": true
+  },
+  "behaviour_mix": {
+   "wander": 4,
+   "walk": 2
+  },
+  "amp_m": [
+   1.0,
+   4.0
+  ],
+  "palette": "ash",
+  "accessories": {
+   "cane": 0.8,
+   "hat": 0.4
+  }
+ }
+}

@@ -1,0 +1,176 @@
+{
+  "_description": "Fallen power cables, charred stumps and drifts of ash at the lens: a burnt street at ground level.",
+  "_plane": "xfg",
+  "_notes": "Thin tubes need scale >= 1 to read at 540x960. Ash drift stains are flat and never block the focus.",
+  "details": [
+    {
+      "generator": "fallen_cables",
+      "preset": {
+        "choice": [
+          "ground_tangle",
+          "downed_power_line"
+        ]
+      },
+      "count": [
+        2,
+        5
+      ],
+      "on": "road",
+      "scale": [
+        1.0,
+        1.5
+      ],
+      "spacing_m": {
+        "range": [
+          5,
+          9
+        ]
+      }
+    },
+    {
+      "generator": "dead_tree",
+      "preset": {
+        "choice": [
+          "burnt_stump",
+          "charred_trunk"
+        ]
+      },
+      "count": [
+        1,
+        3
+      ],
+      "on": "open",
+      "scale": [
+        0.8,
+        1.3
+      ],
+      "spacing_m": {
+        "range": [
+          8,
+          14
+        ]
+      }
+    },
+    {
+      "generator": "stain_puddle",
+      "preset": {
+        "choice": [
+          "ash_drift",
+          "soot_patch"
+        ]
+      },
+      "count": [
+        4,
+        8
+      ],
+      "on": "any",
+      "scale": [
+        1.2,
+        2.6
+      ]
+    },
+    {
+      "generator": "rubble_heap",
+      "preset": "small_concrete_heap",
+      "count": [
+        1,
+        3
+      ],
+      "on": "open",
+      "scale": [
+        0.6,
+        1.0
+      ],
+      "chance": 0.5
+    }
+  ],
+  "events": [
+    {
+      "recipe": "cable_spark",
+      "t_frac": [
+        0.2,
+        0.8
+      ],
+      "chance": 0.7
+    }
+  ],
+  "pair_atmosphere": "falling_ash",
+  "pair_look": {
+    "choice": [
+      "collapse-noir-pixel",
+      "noir-day"
+    ]
+  },
+  "layers": {
+    "dust_motes": {
+      "count": {
+        "range": [
+          300,
+          600
+        ]
+      },
+      "intensity": {
+        "range": [
+          0.25,
+          0.45
+        ]
+      },
+      "colour": [
+        0.6,
+        0.55,
+        0.5
+      ]
+    },
+    "cable_sparks": {
+      "points": [
+        {
+          "fwd_m": {
+            "range": [
+              25,
+              60
+            ]
+          },
+          "lat_m": {
+            "range": [
+              -10,
+              10
+            ]
+          },
+          "h_m": 0.4
+        },
+        {
+          "fwd_m": {
+            "range": [
+              60,
+              120
+            ]
+          },
+          "lat_m": {
+            "range": [
+              -25,
+              25
+            ]
+          },
+          "h_m": 5.0
+        }
+      ],
+      "bursts_per_loop": {
+        "range": [
+          2,
+          4
+        ],
+        "int": true
+      },
+      "burst_s": [
+        0.4,
+        0.9
+      ],
+      "sparks": 24,
+      "glow_m": 2.5,
+      "intensity": 0.8,
+      "max_lights": 2,
+      "light_radius_m": 8,
+      "light_intensity": 1.8
+    }
+  }
+}

@@ -1,0 +1,38 @@
+[
+ {
+  "recipe": "ceniza",
+  "scene": "ensayo-barcelona",
+  "frames": [
+   258
+  ],
+  "applied": true,
+  "errors": [],
+  "exit": 0,
+  "seconds": 66.8,
+  "traceback": false
+ },
+ {
+  "recipe": "ceniza",
+  "scene": "ensayo-porto",
+  "frames": [
+   258
+  ],
+  "applied": true,
+  "errors": [],
+  "exit": 0,
+  "seconds": 9.3,
+  "traceback": false
+ },
+ {
+  "recipe": "apagon_azul",
+  "scene": "ensayo-porto",
+  "frames": [
+   258
+  ],
+  "applied": true,
+  "errors": [],
+  "exit": 0,
+  "seconds": 31.2,
+  "traceback": false
+ }
+]

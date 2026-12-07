@@ -1,0 +1,82 @@
+{
+  "_description": "Salt mist: thin pale sea mist with a drizzle, soft horizon and quiet air.",
+  "_notes": "DATA: `now` is a merge-patch of keys the engine reads today (atmosphere.haze_*, sky_*, ash_density, ember_density; smoke.density/wind/wind_speed; weather.rain_* which only act if the scene has the `weather` layer; weather.rain_strength 0 = dry). Apply with a deep merge over the scene. CONVENTION: `stack` is the planned A13 format (atmosphere stack by depth); no engine code reads it yet. depth_m is metres from the camera over the visible ground; density is 0..1 relative to the strongest value that still lets the focus read; colour is linear RGB. WAITS FOR A13: every per-depth range (near low fog / mid dust / far haze), the `shafts` and `snow` kinds, and per-layer colour; today only one global haze (haze_density with height falloff) approximates the whole stack, and snow is approximated by slow ash. Own addition. Pairs with looks mist and overcast.",
+  "stack": [
+    {
+      "kind": "low_fog",
+      "depth_m": [
+        0,
+        400
+      ],
+      "density": 0.6,
+      "colour": [
+        0.1,
+        0.115,
+        0.125
+      ],
+      "height_m": 20
+    },
+    {
+      "kind": "rain",
+      "depth_m": [
+        2,
+        60
+      ],
+      "density": 0.2,
+      "colour": [
+        0.4,
+        0.42,
+        0.45
+      ]
+    },
+    {
+      "kind": "haze",
+      "depth_m": [
+        400,
+        9000
+      ],
+      "density": 0.7,
+      "colour": [
+        0.14,
+        0.155,
+        0.17
+      ]
+    }
+  ],
+  "now": {
+    "atmosphere": {
+      "haze_density": 0.0003,
+      "haze_height_falloff": 0.006,
+      "haze_color": [
+        0.1,
+        0.115,
+        0.125
+      ],
+      "sky_zenith": [
+        0.02,
+        0.026,
+        0.038
+      ],
+      "sky_horizon": [
+        0.14,
+        0.155,
+        0.17
+      ],
+      "ash_density": 0.08,
+      "ember_density": 0.05
+    },
+    "smoke": {
+      "density": 0.55,
+      "wind": [
+        0.5,
+        -0.2
+      ],
+      "wind_speed": 0.6
+    },
+    "weather": {
+      "rain_strength": 0.35,
+      "rain_streaks": 700,
+      "rain_light": 0.06
+    }
+  }
+}

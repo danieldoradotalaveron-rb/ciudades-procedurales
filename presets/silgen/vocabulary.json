@@ -1,0 +1,41 @@
+{
+  "_description": "Words (Spanish and English) that steer propose_keys: which families, heroes and events an intent points to, and which events each tone prefers. Plain substring matching on the lower-cased intent; no model.",
+  "families": {
+    "collapsed_city": ["derrumb", "colaps", "collaps", "ruina", "ruin", "escombro", "rubble", "semidestruid"],
+    "barricaded_district": ["barricada", "barricade", "revuelta", "riot", "protesta", "protest"],
+    "fallen_bridges": ["puente caído", "puente roto", "fallen bridge", "broken bridge", "río", "river"],
+    "crowd_square": ["multitud", "masa", "crowd", "plaza", "square", "vigilia", "vigil", "marcha", "march"],
+    "smoke_city": ["humo", "smoke", "incendio", "fire", "refiner"],
+    "gothic": ["catedral", "cathedral", "gótic", "gothic", "iglesia"],
+    "ruined_europe": ["torre", "tower", "europa", "europe"],
+    "industrial": ["industrial", "fábrica", "factory", "chimenea"],
+    "port": ["puerto", "port", "harbor", "harbour", "grúa", "crane"],
+    "coastal": ["costa", "coast", "faro", "lighthouse", "inund", "flood"],
+    "highway": ["autopista", "highway", "viaducto", "viaduct"],
+    "brutalist": ["brutalis", "hormigón", "concrete"],
+    "vertical_slums": ["barrio", "slum", "chabola"]
+  },
+  "events": {
+    "smoke_columns": ["columnas de humo", "smoke columns", "humo", "smoke"],
+    "crowd_march": ["multitud", "crowd", "marcha", "march", "éxodo", "exodus"],
+    "collapse": ["derrumb", "colaps", "collaps"],
+    "drone_swarm": ["dron", "drone"],
+    "moon_rise": ["luna", "moon", "noche", "night"],
+    "flood_rise": ["inund", "flood", "agua", "water"],
+    "dust_storm": ["polvo", "dust", "tormenta", "storm"],
+    "searchlights": ["foco", "searchlight", "vigilancia", "surveillance"],
+    "smoke_rise": ["humo", "smoke"]
+  },
+  "tones": {
+    "melancholic": ["smoke_rise", "dust_storm", "moon_rise", "flood_rise"],
+    "tense": ["drone_swarm", "searchlights", "crowd_march"],
+    "epic": ["collapse", "smoke_columns", "crowd_march"],
+    "calm": ["moon_rise", "dust_storm"]
+  },
+  "tone_words": {
+    "melancholic": ["melancól", "melanchol", "triste", "sad", "elegía"],
+    "tense": ["tens", "amenaza", "threat", "opresi"],
+    "epic": ["épic", "epic", "grandios"],
+    "calm": ["calm", "sereno", "quiet", "silen"]
+  }
+}

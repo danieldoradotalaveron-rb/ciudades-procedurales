@@ -1,0 +1,14 @@
+{
+  "_notes": "Visual footprint of each event recipe (presets/events/*.json). Geometry (height, width = 2 x radius, viewing distance) is read from the recipe's own `footprint` and `place` blocks; this table adds what a recipe does not say: what the thing looks like on screen (kind), where it is anchored, its opacity, tags, and whether it can be a silhouette blob at all (`blob_candidate`: false for sound-only, full-frame light or camera-only events). `aspect` replaces the aspect derived from the recipe sizes. `geometry` replaces recipe values when the recipe has zeros (point-like or full-frame events). A new recipe without an entry here fails tests/keyfit. No place names.",
+  "aftershock": {"kind": "full_frame_flash", "anchor": "either", "opacity": "smoke", "tags": ["flash", "full_frame"], "blob_candidate": false, "full_frame": true, "geometry": {"height_m": [50.0, 500.0], "width_m": [30.0, 900.0]}},
+  "birds_takeoff": {"kind": "flock", "anchor": "sky", "opacity": "sparse", "tags": ["birds", "flock", "sky"], "blob_candidate": true},
+  "cable_spark": {"kind": "spark", "anchor": "ground", "opacity": "solid", "tags": ["spark", "small", "bright"], "blob_candidate": true},
+  "car_fire_burst": {"kind": "explosion", "anchor": "ground", "opacity": "solid", "tags": ["explosion", "fire", "low"], "blob_candidate": true},
+  "distant_siren": {"kind": "audio_only", "anchor": "either", "opacity": "sparse", "tags": ["sound"], "blob_candidate": false, "geometry": {"height_m": [0.5, 1.0], "width_m": [0.5, 1.0]}},
+  "drone_sweep": {"kind": "light_sweep", "anchor": "sky", "opacity": "sparse", "tags": ["drone", "light", "sky"], "blob_candidate": true},
+  "dust_wave": {"kind": "dust_front", "anchor": "ground", "opacity": "smoke", "tags": ["dust", "smoke", "wide", "low"], "blob_candidate": true},
+  "facade_collapse": {"kind": "explosion", "anchor": "either", "opacity": "smoke", "tags": ["explosion", "dust", "collapse", "mass"], "blob_candidate": true},
+  "green_flare": {"kind": "flare", "anchor": "sky", "opacity": "solid", "tags": ["flare", "sky", "small", "bright"], "blob_candidate": true, "geometry": {"width_m": [2.0, 8.0]}},
+  "partial_blackout": {"kind": "light_wave", "anchor": "either", "opacity": "smoke", "tags": ["blackout", "wide"], "blob_candidate": false, "geometry": {"height_m": [30.0, 120.0], "width_m": [800.0, 3200.0]}},
+  "smoke_column_born": {"kind": "smoke_column", "anchor": "either", "opacity": "smoke", "tags": ["smoke", "column", "tall", "thin"], "blob_candidate": true, "aspect": [2.0, 8.0]}
+}

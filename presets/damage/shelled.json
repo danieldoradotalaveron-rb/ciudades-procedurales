@@ -1,0 +1,11 @@
+{
+  "_description": "Scattered hits: here a corner bitten off, there a roof gone, windows blown out on one street and untouched on the next.",
+  "_notes": "Light, irregular damage. The skyline stays continuous so the silhouette of the block still reads. Good default for a first pass. DATA for scene.json::city_style.damage (src/architecture/city_style.py building_damage): collapsed_share (0..1, low broken stump), lost_floors_share (0..1, top floors missing; collapsed_share + lost_floors_share must stay <= 1), max_lost_floors (>=1), gutted_share (0..1, blown facades). Decided per building from the scene seed.",
+  "_severity": 2,
+  "damage": {
+    "collapsed_share": 0.04,
+    "lost_floors_share": 0.12,
+    "max_lost_floors": 2,
+    "gutted_share": 0.15
+  }
+}

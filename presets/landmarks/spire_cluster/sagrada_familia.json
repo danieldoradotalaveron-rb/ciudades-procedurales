@@ -1,0 +1,387 @@
+{
+ "_sources": [
+  "https://sagradafamilia.org (press releases reported by Catalan News, KTVZ/AP and Finestres sull'Arte, 2021-2025; consulted 2026-10-25)",
+  "https://sagradafamilia.org/documents/20142/1693659/SF_Booklet_10_20260227_digital_AF.pdf/b2061581-3ab8-b179-44b6-7825004f4162 (official booklet; consulted 2026-10-25)",
+  "https://barcelona.com/barcelona_tickets/sagrada_familia/sagrada_familia_facades_towers"
+ ],
+ "_notes": "Data: tower heights (Jesus 172.5 m, Mary 138 m, evangelists 135 m, apostles 98.5-120 m); see conventions/height_discrepancies. Plan positions, radii and body volumes are production conventions.",
+ "_expected": {
+  "width_m": 112.2,
+  "height_m": 170.8
+ },
+ "id": "sagrada_familia",
+ "name": "Sagrada Fam\u00edlia (Barcelona)",
+ "units": "metres; local frame: origin at the crossing, +Y towards the apse, -Y towards the Glory facade, +X towards the Nativity facade; Z up, ground at z = 0",
+ "sources": [
+  {
+   "claim": "Jesus Christ 172.5 m including a 17 m four-armed cross; Mary 138 m; four evangelists 135 m",
+   "url": "https://sagradafamilia.org",
+   "note": "press releases reported by Catalan News, KTVZ/AP and Finestres sull'Arte, 2021-2025"
+  },
+  {
+   "claim": "Twelve apostles: 98.5-120 m",
+   "url": "https://sagradafamilia.org/documents/20142/1693659/SF_Booklet_10_20260227_digital_AF.pdf/b2061581-3ab8-b179-44b6-7825004f4162",
+   "note": "official booklet"
+  },
+  {
+   "claim": "Nativity and Passion facades: 98.5 m (outer pair) and 107 m (central pair)",
+   "url": "https://barcelona.com/barcelona_tickets/sagrada_familia/sagrada_familia_facades_towers"
+  }
+ ],
+ "height_discrepancies": "The four Glory-facade towers are unbuilt and set to 120 m, the booklet's upper bound. Sources disagree at the +-10 m level on the apostle towers.",
+ "conventions": "Plan positions, tower radii and the body volumes are PRODUCTION CONVENTIONS (schematic, not survey).",
+ "silhouette": {
+  "tower_count": 18,
+  "max_height_m": 172.5
+ },
+ "spire_cluster": {
+  "material": "basilica_stone",
+  "towers": [
+   {
+    "name": "jesus",
+    "group": "jesus",
+    "x": 0.0,
+    "y": 0.0,
+    "height": 172.5,
+    "base_radius": 6.22,
+    "tip_radius": 1.54,
+    "section": "round",
+    "shaft_fraction": 0.35,
+    "taper_exponent": 0.7,
+    "finial": {
+     "kind": "cross",
+     "length": 20.42,
+     "arm_span": 8.0,
+     "thickness": 1.4,
+     "base_radius": 3.42
+    }
+   },
+   {
+    "name": "mary",
+    "group": "mary",
+    "x": 0.0,
+    "y": 36.0,
+    "height": 138.0,
+    "base_radius": 5.52,
+    "tip_radius": 1.91,
+    "section": "round",
+    "shaft_fraction": 0.35,
+    "taper_exponent": 0.7,
+    "finial": {
+     "kind": "ball",
+     "radius": 4.25
+    }
+   },
+   {
+    "name": "matthew",
+    "group": "evangelist",
+    "x": 11.0,
+    "y": -11.0,
+    "height": 135.0,
+    "base_radius": 5.4,
+    "tip_radius": 1.34,
+    "section": "round",
+    "shaft_fraction": 0.35,
+    "taper_exponent": 0.7,
+    "finial": {
+     "kind": "ball",
+     "radius": 2.97
+    }
+   },
+   {
+    "name": "mark",
+    "group": "evangelist",
+    "x": -11.0,
+    "y": -11.0,
+    "height": 135.0,
+    "base_radius": 5.4,
+    "tip_radius": 1.34,
+    "section": "round",
+    "shaft_fraction": 0.35,
+    "taper_exponent": 0.7,
+    "finial": {
+     "kind": "ball",
+     "radius": 2.97
+    }
+   },
+   {
+    "name": "luke",
+    "group": "evangelist",
+    "x": 11.0,
+    "y": 11.0,
+    "height": 135.0,
+    "base_radius": 5.4,
+    "tip_radius": 1.34,
+    "section": "round",
+    "shaft_fraction": 0.35,
+    "taper_exponent": 0.7,
+    "finial": {
+     "kind": "ball",
+     "radius": 2.97
+    }
+   },
+   {
+    "name": "john",
+    "group": "evangelist",
+    "x": -11.0,
+    "y": 11.0,
+    "height": 135.0,
+    "base_radius": 5.4,
+    "tip_radius": 1.34,
+    "section": "round",
+    "shaft_fraction": 0.35,
+    "taper_exponent": 0.7,
+    "finial": {
+     "kind": "ball",
+     "radius": 2.97
+    }
+   },
+   {
+    "name": "nativity_1",
+    "group": "apostle_nativity",
+    "x": 33.0,
+    "y": -15.0,
+    "height": 98.5,
+    "base_radius": 3.94,
+    "tip_radius": 0.98,
+    "section": "round",
+    "shaft_fraction": 0.35,
+    "taper_exponent": 0.7,
+    "finial": {
+     "kind": "ball",
+     "radius": 2.17
+    }
+   },
+   {
+    "name": "passion_1",
+    "group": "apostle_passion",
+    "x": -33.0,
+    "y": -15.0,
+    "height": 98.5,
+    "base_radius": 3.94,
+    "tip_radius": 0.98,
+    "section": "round",
+    "shaft_fraction": 0.35,
+    "taper_exponent": 0.7,
+    "finial": {
+     "kind": "ball",
+     "radius": 2.17
+    }
+   },
+   {
+    "name": "nativity_2",
+    "group": "apostle_nativity",
+    "x": 33.0,
+    "y": -5.0,
+    "height": 107.0,
+    "base_radius": 4.28,
+    "tip_radius": 1.06,
+    "section": "round",
+    "shaft_fraction": 0.35,
+    "taper_exponent": 0.7,
+    "finial": {
+     "kind": "ball",
+     "radius": 2.35
+    }
+   },
+   {
+    "name": "passion_2",
+    "group": "apostle_passion",
+    "x": -33.0,
+    "y": -5.0,
+    "height": 107.0,
+    "base_radius": 4.28,
+    "tip_radius": 1.06,
+    "section": "round",
+    "shaft_fraction": 0.35,
+    "taper_exponent": 0.7,
+    "finial": {
+     "kind": "ball",
+     "radius": 2.35
+    }
+   },
+   {
+    "name": "nativity_3",
+    "group": "apostle_nativity",
+    "x": 33.0,
+    "y": 5.0,
+    "height": 107.0,
+    "base_radius": 4.28,
+    "tip_radius": 1.06,
+    "section": "round",
+    "shaft_fraction": 0.35,
+    "taper_exponent": 0.7,
+    "finial": {
+     "kind": "ball",
+     "radius": 2.35
+    }
+   },
+   {
+    "name": "passion_3",
+    "group": "apostle_passion",
+    "x": -33.0,
+    "y": 5.0,
+    "height": 107.0,
+    "base_radius": 4.28,
+    "tip_radius": 1.06,
+    "section": "round",
+    "shaft_fraction": 0.35,
+    "taper_exponent": 0.7,
+    "finial": {
+     "kind": "ball",
+     "radius": 2.35
+    }
+   },
+   {
+    "name": "nativity_4",
+    "group": "apostle_nativity",
+    "x": 33.0,
+    "y": 15.0,
+    "height": 98.5,
+    "base_radius": 3.94,
+    "tip_radius": 0.98,
+    "section": "round",
+    "shaft_fraction": 0.35,
+    "taper_exponent": 0.7,
+    "finial": {
+     "kind": "ball",
+     "radius": 2.17
+    }
+   },
+   {
+    "name": "passion_4",
+    "group": "apostle_passion",
+    "x": -33.0,
+    "y": 15.0,
+    "height": 98.5,
+    "base_radius": 3.94,
+    "tip_radius": 0.98,
+    "section": "round",
+    "shaft_fraction": 0.35,
+    "taper_exponent": 0.7,
+    "finial": {
+     "kind": "ball",
+     "radius": 2.17
+    }
+   },
+   {
+    "name": "glory_1",
+    "group": "apostle_glory",
+    "x": -19.5,
+    "y": -66.0,
+    "height": 120.0,
+    "base_radius": 4.8,
+    "tip_radius": 1.19,
+    "section": "round",
+    "shaft_fraction": 0.35,
+    "taper_exponent": 0.7,
+    "finial": {
+     "kind": "ball",
+     "radius": 2.64
+    }
+   },
+   {
+    "name": "glory_2",
+    "group": "apostle_glory",
+    "x": -6.5,
+    "y": -66.0,
+    "height": 120.0,
+    "base_radius": 4.8,
+    "tip_radius": 1.19,
+    "section": "round",
+    "shaft_fraction": 0.35,
+    "taper_exponent": 0.7,
+    "finial": {
+     "kind": "ball",
+     "radius": 2.64
+    }
+   },
+   {
+    "name": "glory_3",
+    "group": "apostle_glory",
+    "x": 6.5,
+    "y": -66.0,
+    "height": 120.0,
+    "base_radius": 4.8,
+    "tip_radius": 1.19,
+    "section": "round",
+    "shaft_fraction": 0.35,
+    "taper_exponent": 0.7,
+    "finial": {
+     "kind": "ball",
+     "radius": 2.64
+    }
+   },
+   {
+    "name": "glory_4",
+    "group": "apostle_glory",
+    "x": 19.5,
+    "y": -66.0,
+    "height": 120.0,
+    "base_radius": 4.8,
+    "tip_radius": 1.19,
+    "section": "round",
+    "shaft_fraction": 0.35,
+    "taper_exponent": 0.7,
+    "finial": {
+     "kind": "ball",
+     "radius": 2.64
+    }
+   }
+  ],
+  "body": [
+   {
+    "kind": "box",
+    "center": [
+     0.0,
+     -20.0
+    ],
+    "size": [
+     32.0,
+     100.0
+    ],
+    "height": 44.0,
+    "corner_radius": 1.0
+   },
+   {
+    "kind": "box",
+    "center": [
+     0.0,
+     -20.0
+    ],
+    "size": [
+     44.0,
+     100.0
+    ],
+    "height": 30.0,
+    "corner_radius": 1.0
+   },
+   {
+    "kind": "box",
+    "center": [
+     0.0,
+     0.0
+    ],
+    "size": [
+     90.0,
+     30.0
+    ],
+    "height": 30.0,
+    "corner_radius": 1.0
+   },
+   {
+    "kind": "box",
+    "center": [
+     0.0,
+     27.0
+    ],
+    "size": [
+     30.0,
+     24.0
+    ],
+    "height": 24.0,
+    "corner_radius": 1.0
+   }
+  ]
+ }
+}

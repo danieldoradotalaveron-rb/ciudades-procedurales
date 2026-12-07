@@ -1,0 +1,18 @@
+{
+ "_sources": [
+  "https://en.wikipedia.org/wiki/Hawthorne_Bridge (consulted 2026-10-25)"
+ ],
+ "_notes": "Data: length 421 m, deck width about 22 m, clearance 15 m closed. Convention: one continuous truss of 14 panels with a 16 m depth stands for the lift-span structure (the towers and approach spans are not modelled).",
+ "_expected": {
+  "width_m": 421.0,
+  "height_m": 31.0
+ },
+ "bridge_type": "truss",
+ "length_m": 421.0,
+ "deck_width_m": 22.0,
+ "deck_height_m": 15.0,
+ "deck_thickness_m": 1.2,
+ "truss_depth_m": 16.0,
+ "panel_count": 14,
+ "material": "bridge_steel"
+}

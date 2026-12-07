@@ -1,0 +1,146 @@
+{
+  "_description": "A low pall of smoke drifting over distant ruins, crossed by a slow drone and a flock rising.",
+  "_plane": "bg",
+  "_notes": "Almost all atmosphere and events: ground detail is a few huge rubble hills so the haze has something to bury.",
+  "details": [
+    {
+      "generator": "rubble_heap",
+      "preset": {
+        "choice": [
+          "collapsed_masonry_mound",
+          "scattered_street_debris"
+        ]
+      },
+      "count": [
+        10,
+        22
+      ],
+      "on": "any",
+      "scale": [
+        12.0,
+        28.0
+      ],
+      "spacing_m": {
+        "range": [
+          80,
+          140
+        ]
+      }
+    },
+    {
+      "generator": "wrecked_vehicle",
+      "preset": "bus_burnt_out",
+      "count": [
+        2,
+        6
+      ],
+      "on": "road",
+      "scale": [
+        6.0,
+        10.0
+      ],
+      "spacing_m": {
+        "range": [
+          90,
+          140
+        ]
+      },
+      "chance": 0.5
+    }
+  ],
+  "events": [
+    {
+      "recipe": "drone_sweep",
+      "t_frac": [
+        0.2,
+        0.7
+      ]
+    },
+    {
+      "recipe": "birds_takeoff",
+      "t_frac": [
+        0.1,
+        0.5
+      ],
+      "chance": 0.7
+    },
+    {
+      "recipe": "smoke_column_born",
+      "t_frac": [
+        0.5,
+        0.9
+      ],
+      "chance": 0.5
+    }
+  ],
+  "pair_atmosphere": {
+    "choice": [
+      "oil_pall",
+      "light_shafts_smoke"
+    ]
+  },
+  "pair_look": {
+    "choice": [
+      "ashen-noon",
+      "bruised-violet"
+    ]
+  },
+  "layers": {
+    "paper_drift": {
+      "count": {
+        "range": [
+          60,
+          120
+        ],
+        "int": true
+      },
+      "wind_deg": {
+        "range": [
+          0,
+          60
+        ]
+      },
+      "wind_mps": {
+        "range": [
+          2.5,
+          5.0
+        ]
+      },
+      "bands": [
+        {
+          "depth_m": [
+            30,
+            150
+          ],
+          "share": 1
+        },
+        {
+          "depth_m": [
+            150,
+            450
+          ],
+          "share": 2
+        }
+      ],
+      "height_m": [
+        8,
+        60
+      ],
+      "size_m": [
+        0.25,
+        0.5
+      ],
+      "gust": {
+        "amp_m": 6.0,
+        "cycles": 2,
+        "lift_m": 2.0
+      },
+      "intensity": {
+        "range": [
+          0.25,
+          0.45
+        ]
+      }
+    }
+  }
+}

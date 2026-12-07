@@ -1,0 +1,201 @@
+{
+  "stage": "load",
+  "total_vram_mb": 16303.0,
+  "models": {
+    "qwen3.5:4b": {
+      "baseline_vram_mb": 789.0,
+      "cold_load_ms": {
+        "n": 5,
+        "min": 3029.6,
+        "p50": 5330.4,
+        "p95": 5839.2,
+        "max": 5839.2,
+        "mean": 5015.64
+      },
+      "load_peak_mb": {
+        "n": 5,
+        "min": 4797.0,
+        "p50": 4797.0,
+        "p95": 4808.0,
+        "max": 4808.0,
+        "mean": 4800.8
+      },
+      "resident_mb": {
+        "n": 5,
+        "min": 4797.0,
+        "p50": 4797.0,
+        "p95": 4808.0,
+        "max": 4808.0,
+        "mean": 4800.8
+      },
+      "unload_recovery_ms": {
+        "n": 5,
+        "min": 200.4,
+        "p50": 229.0,
+        "p95": 307.0,
+        "max": 307.0,
+        "mean": 246.06
+      },
+      "vram_after_unload_mb": {
+        "n": 5,
+        "min": 789.0,
+        "p50": 789.0,
+        "p95": 800.0,
+        "max": 800.0,
+        "mean": 792.8
+      },
+      "warm_latency_ms": {
+        "n": 20,
+        "min": 201.022,
+        "p50": 227.355,
+        "p95": 256.941,
+        "max": 4361.152,
+        "mean": 428.602
+      },
+      "warm_failures": 0,
+      "peak_vram_mb": 4808.0,
+      "raw": {
+        "cold_load_ms": [
+          5839.2,
+          5253.7,
+          3029.6,
+          5625.3,
+          5330.4
+        ],
+        "load_peak_mb": [
+          4797.0,
+          4808.0,
+          4805.0,
+          4797.0,
+          4797.0
+        ],
+        "resident_mb": [
+          4797.0,
+          4808.0,
+          4805.0,
+          4797.0,
+          4797.0
+        ],
+        "unload_recovery_ms": [
+          229.0,
+          200.4,
+          213.7,
+          307.0,
+          280.2
+        ],
+        "vram_after_unload_mb": [
+          789.0,
+          800.0,
+          797.0,
+          789.0,
+          789.0
+        ]
+      }
+    },
+    "qwen3.5:9b": {
+      "baseline_vram_mb": 789.0,
+      "cold_load_ms": {
+        "n": 5,
+        "min": 4436.4,
+        "p50": 5016.8,
+        "p95": 6287.1,
+        "max": 6287.1,
+        "mean": 5241.52
+      },
+      "load_peak_mb": {
+        "n": 5,
+        "min": 7411.0,
+        "p50": 7411.0,
+        "p95": 7415.0,
+        "max": 7415.0,
+        "mean": 7411.8
+      },
+      "resident_mb": {
+        "n": 5,
+        "min": 7411.0,
+        "p50": 7411.0,
+        "p95": 7415.0,
+        "max": 7415.0,
+        "mean": 7411.8
+      },
+      "unload_recovery_ms": {
+        "n": 5,
+        "min": 213.7,
+        "p50": 226.1,
+        "p95": 311.5,
+        "max": 311.5,
+        "mean": 242.06
+      },
+      "vram_after_unload_mb": {
+        "n": 5,
+        "min": 789.0,
+        "p50": 789.0,
+        "p95": 793.0,
+        "max": 793.0,
+        "mean": 789.8
+      },
+      "warm_latency_ms": {
+        "n": 20,
+        "min": 231.047,
+        "p50": 271.35,
+        "p95": 343.879,
+        "max": 6156.233,
+        "mean": 565.94
+      },
+      "warm_failures": 0,
+      "peak_vram_mb": 7415.0,
+      "raw": {
+        "cold_load_ms": [
+          6287.1,
+          5016.8,
+          5756.5,
+          4710.8,
+          4436.4
+        ],
+        "load_peak_mb": [
+          7411.0,
+          7411.0,
+          7415.0,
+          7411.0,
+          7411.0
+        ],
+        "resident_mb": [
+          7411.0,
+          7411.0,
+          7415.0,
+          7411.0,
+          7411.0
+        ],
+        "unload_recovery_ms": [
+          213.7,
+          226.1,
+          311.5,
+          222.7,
+          236.3
+        ],
+        "vram_after_unload_mb": [
+          789.0,
+          789.0,
+          793.0,
+          789.0,
+          789.0
+        ]
+      }
+    }
+  },
+  "machine": {
+    "gpu": 16303.0,
+    "ollama": {
+      "OLLAMA_HOST": "127.0.0.1:11434",
+      "OLLAMA_NO_CLOUD": "1",
+      "OLLAMA_MAX_LOADED_MODELS": "1",
+      "OLLAMA_NUM_PARALLEL": "1",
+      "OLLAMA_MAX_QUEUE": "16",
+      "OLLAMA_CONTEXT_LENGTH": "8192",
+      "OLLAMA_FLASH_ATTENTION": "1",
+      "OLLAMA_KV_CACHE_TYPE": "q8_0",
+      "OLLAMA_KEEP_ALIVE": "60s"
+    },
+    "date": "2026-10-25 20:30"
+  }
+}

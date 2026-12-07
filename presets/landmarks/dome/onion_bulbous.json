@@ -1,0 +1,22 @@
+{
+ "_sources": [
+  "Generic production convention, no single survey; consulted 2026-10-25"
+ ],
+ "_notes": "Bulbous (onion) dome on a short circular drum with a finial. Bulge 0.35 and proportions are production conventions; no external source consulted.",
+ "_expected": {
+  "width_m": 14.0,
+  "height_m": 28.0
+ },
+ "base_shape": "circular",
+ "base_size_m": 7.0,
+ "base_height_m": 10.0,
+ "drum_radius_m": 5.0,
+ "drum_height_m": 4.0,
+ "dome_profile": "onion",
+ "dome_height_m": 10.0,
+ "onion_bulge": 0.35,
+ "lantern_radius_m": 0.0,
+ "lantern_height_m": 0.0,
+ "finial_height_m": 4.0,
+ "material": "dome_tile"
+}

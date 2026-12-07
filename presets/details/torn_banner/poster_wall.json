@@ -1,0 +1,24 @@
+{
+  "_sources": [
+    "convention: a broken wall 4 m high, paper/cloth posters peeling from the top edge"
+  ],
+  "_notes": "Convention. Narrow strips and heavy tearing: the posters are mostly gone.",
+  "_expected": {
+    "size_m": [
+      7.0,
+      0.4,
+      4.2
+    ]
+  },
+  "seed": 5,
+  "params": {
+    "mount": "wall",
+    "width_m": 7.0,
+    "height_m": 4.0,
+    "drop_m": 2.2,
+    "strips": 12,
+    "tear": 0.8,
+    "sway_deg": 6,
+    "billow_m": 0.06
+  }
+}

@@ -1,0 +1,49 @@
+[capability]
+name = "intent_parse"
+description = "Read a user's natural-language request for a looping animation of a half-destroyed city and name WHICH pieces of the library it asks for. The code turns the answer into an intent document and validates it; the model only proposes."
+system_prompt = "You read a request for a short looping animation (a half-destroyed city, crowds, melancholic mood) and report which library pieces it names. The user message is JSON: {prompt, vocabulary}. The vocabulary lists the ONLY allowed ids. Reply with a JSON object {landmark, traits, props, events, behaviours, water, terms, must_not, place}. landmark: one id from vocabulary.landmarks or null (the single main structure the camera looks at). traits: free adjectives of that structure (brutalist, gothic, small...). props: list of {kind, id, preset?} with kind in detail|people|kit|layer and id from the matching vocabulary list. events: ids from vocabulary.events. behaviours: from vocabulary.behaviours. water: none|shore|partial|flooded. terms: ids from vocabulary.terms for every mood, light, weather, rhythm, state or style word the request uses. must_not: nouns the request says must not appear. place: a real place name written in the request, or null. Use only what the request says; never invent. No prose."
+requires_vision = false
+reasoning_effort = "low"
+context_selector = "input"
+semantic_validator = "intent_items_valid"
+
+[schemas]
+input = '''
+{"type":"object","required":["prompt","vocabulary"],"additionalProperties":false,"properties":{"prompt":{"type":"string","minLength":3,"maxLength":1200},"vocabulary":{"type":"object"}}}
+'''
+output = '''
+{"type":"object","required":["landmark","props","events","terms"],"additionalProperties":false,"properties":{"landmark":{"type":["string","null"]},"traits":{"type":"array","items":{"type":"string"}},"props":{"type":"array","items":{"type":"object","required":["kind","id"],"properties":{"kind":{"type":"string"},"id":{"type":"string"},"preset":{"type":["string","null"]}}}},"events":{"type":"array","items":{"type":"string"}},"behaviours":{"type":"array","items":{"type":"string"}},"water":{"type":"string"},"terms":{"type":"array","items":{"type":"string"}},"must_not":{"type":"array","items":{"type":"string"}},"place":{"type":["string","null"]}}}
+'''
+
+[policy]
+max_retries = 2
+allow_remote_fallback = false
+
+[budget]
+max_input_tokens = 6000
+max_output_tokens = 1024
+max_total_tokens = 12000
+max_cost_eur = 0.0
+max_seconds = 120.0
+
+# Order = router order: the first candidate answers, retries walk down the list.
+[[models]]
+model = "qwen3.5:9b"
+backend = "ollama"
+remote = false
+vision = true
+reasoning_effort = "none"
+
+[[models]]
+model = "qwen3.5:4b"
+backend = "ollama"
+remote = false
+vision = true
+reasoning_effort = "none"
+
+[[models]]
+model = "gpt-oss:20b"
+backend = "ollama"
+remote = false
+vision = false
+reasoning_effort = "low"

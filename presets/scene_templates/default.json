@@ -1,0 +1,358 @@
+{
+  "_description": "Generic starting point written by `cli new`. Place-independent: origin, camera, keys, text and the event times are filled in per scene; look, region and delivery come from `extends`. Relief is a DEM whose source chain `cli new` takes from presets/dem_sources.json by the geocoded region, the terrain grid is derived from geo.far_m, the camera is placed by bearing and distance and aims at the origin or at a landmark.",
+  "_new_scene": {
+    "camera_bearing_deg": 200.0,
+    "camera_distance_m": 900.0,
+    "default_times_s": [
+      2.5,
+      8.6,
+      12.4
+    ],
+    "events_at_key": {
+      "explosion": 1
+    },
+    "text_pending": [
+      "TITLE PENDING.",
+      "SECOND LINE PENDING",
+      "THIRD LINE PENDING",
+      "FOURTH LINE PENDING."
+    ],
+    "camera_look_z_m": 40.0,
+    "landmark_min_score": 0.25,
+    "osm_hero_classes": [
+      "building",
+      "historic",
+      "tourism",
+      "man_made",
+      "amenity"
+    ]
+  },
+  "version": 2,
+  "extends": [
+    "looks/collapse-noir-pixel",
+    "deliver/ig_story_reel"
+  ],
+  "seed": 1,
+  "place": {
+    "name": "",
+    "comment": "Local frame origin = the point the camera looks at. DEM relief; sea from the OSM coastline at fetch time.",
+    "origin": {
+      "lat": 0.0,
+      "lon": 0.0
+    },
+    "relief": {
+      "type": "dem",
+      "res_m": 10.0
+    },
+    "heights": {
+      "enabled": true
+    },
+    "osm": {
+      "landmarks": []
+    }
+  },
+  "keys": [
+    {
+      "id": "k1",
+      "t_s": 2.5,
+      "image": "keys/k1.png"
+    },
+    {
+      "id": "k2",
+      "t_s": 8.6,
+      "image": "keys/k2.png"
+    },
+    {
+      "id": "k3",
+      "t_s": 12.4,
+      "image": "keys/k3.png"
+    }
+  ],
+  "timeline": [
+    {
+      "id": "flash_0",
+      "type": "flash",
+      "t_s": 0.55,
+      "dur_s": 0.28,
+      "amp": 0.42
+    },
+    {
+      "id": "flare",
+      "type": "flare",
+      "t_s": 3.0,
+      "rise_s": 1.4,
+      "end_s": 7.4,
+      "launch": [
+        40.0,
+        -80.0,
+        7.5
+      ]
+    },
+    {
+      "id": "blast_1",
+      "type": "explosion",
+      "t_s": 8.6,
+      "at": {
+        "xy": [
+          0.0,
+          0.0
+        ]
+      },
+      "flash": {
+        "dur_s": 0.55,
+        "amp": 0.7
+      },
+      "light": {
+        "decay_s": 0.16,
+        "end_after_s": 0.8
+      }
+    }
+  ],
+  "layers": [
+    "fires",
+    "dieselpunk",
+    "hero_pass",
+    "weather",
+    "horizon"
+  ],
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "frames": 450,
+    "supersample": 2,
+    "volumetric_scale": 0.5,
+    "hero_frame": 449,
+    "pixel_scale": 2,
+    "loop_blend_frames": 42,
+    "loops": 3,
+    "instagram": {
+      "enabled": true,
+      "crf": 13,
+      "preset": "slow",
+      "tune": "film",
+      "deblock": "-1,-1",
+      "maxrate": "16M",
+      "bufsize": "24M",
+      "gop": 15,
+      "profile": "high",
+      "level": "4.2",
+      "audio_bitrate": "256k",
+      "chroma_qp_offset": -2,
+      "black_floor": 10,
+      "black_toe": 36,
+      "chroma_gain_dark": 0.12,
+      "chroma_dark_luma": 40,
+      "chroma_gain_accent": 0.1,
+      "chroma_bleed_mix": 0.45,
+      "green_min": 170,
+      "white_min": 205,
+      "white_spread": 36,
+      "dilate_margin": 16,
+      "dilate_dest_max": 90,
+      "dilate_flat_tol": 8,
+      "unsharp_amount": 0.5,
+      "unsharp_radius": 1,
+      "unsharp_threshold": 2,
+      "unsharp_clamp": 14,
+      "luma_floor": 8,
+      "grain_lsb": 1.0,
+      "grain_dark": 0.2,
+      "grain_flat": 1.5,
+      "reel_crf": 12,
+      "reel_maxrate": "20M",
+      "reel_bufsize": "30M",
+      "reel_unsharp": 0.15,
+      "cover_quality": 95,
+      "preview_frame": 300
+    }
+  },
+  "camera": {
+    "height_m": 140.0,
+    "yaw_offset_deg": 0.0,
+    "vfov_deg": 32.0,
+    "dolly_m": 0.0,
+    "lateral_m": 0.0,
+    "lift_m": 0.0,
+    "ease": "smoothstep",
+    "near": 2.0,
+    "far": 14000.0,
+    "loop_radius_m": 22.0,
+    "drama": {
+      "enabled": true,
+      "dolly_m": 7.0,
+      "crane_m": 15.0,
+      "lateral_m": 30.0,
+      "yaw_deg": 1.5,
+      "pitch_deg": 0.3,
+      "roll_deg": 0.6,
+      "shake": {
+        "pos_m": 0.15,
+        "ang_deg": 0.08
+      },
+      "kicks": [
+        {
+          "name": "explosion",
+          "t_s": {
+            "event": "blast_1"
+          },
+          "pos_m": 0.9,
+          "ang_deg": 0.6,
+          "decay_s": 0.8,
+          "hz": 5.5
+        }
+      ]
+    },
+    "look_at": {
+      "xy": [
+        0.0,
+        0.0
+      ],
+      "z_m": 40.0
+    },
+    "from": {
+      "bearing_deg": 200.0,
+      "distance_m": 900.0
+    }
+  },
+  "geo": {
+    "wedge_target": "origin",
+    "half_angle_deg": 19.0,
+    "far_m": 9500.0,
+    "detail_m": 4200.0
+  },
+  "atmosphere": {
+    "haze_density": 0.000105,
+    "haze_height_falloff": 0.0035,
+    "haze_color": [
+      0.04,
+      0.036,
+      0.05
+    ],
+    "sky_zenith": [
+      0.004,
+      0.0045,
+      0.011
+    ],
+    "sky_horizon": [
+      0.046,
+      0.031,
+      0.027
+    ],
+    "ash_density": 0.35,
+    "ember_density": 1.2
+  },
+  "fires": {
+    "global_intensity": 0.86,
+    "large": [
+      {
+        "name": "event fire",
+        "at": {
+          "event": "blast_1"
+        },
+        "radius": 48,
+        "height": 75,
+        "intensity": 1.25,
+        "speed": 0.5,
+        "grow_start_s": {
+          "event": "blast_1"
+        },
+        "grow_end_s": {
+          "event": "blast_1",
+          "plus_s": 0.5
+        },
+        "plume": "plain",
+        "plume_strength": 1.1,
+        "event": "explosion",
+        "decay_start_s": 12.0,
+        "decay_end_s": 14.6
+      }
+    ],
+    "medium_count": 14,
+    "small_count": 46,
+    "exclude_zones": []
+  },
+  "smoke": {
+    "density": 1.0,
+    "wind": [
+      -0.5,
+      0.85
+    ],
+    "wind_speed": 1.6,
+    "profile_start_s": 6.4,
+    "profile_peak_s": 8.0,
+    "profile_end_s": 9.8,
+    "profile_strength": 0.85
+  },
+  "horizon": {
+    "enabled": true,
+    "fresh_t0_s": 10.2,
+    "light_mult": 1.0,
+    "sky_mult": 1.0,
+    "base_z_m": 190.0,
+    "glow_mult": 3.0
+  },
+  "ground": {
+    "dressing": false,
+    "trample_radius_m": 6.0,
+    "trample_strength": 1.0,
+    "fog_density": 0.022
+  },
+  "text": {
+    "font_display": "assets/fonts/ArchivoNarrow-Bold.ttf",
+    "font_body": "assets/fonts/ArchivoNarrow-SemiBold.ttf",
+    "font_light": "assets/fonts/ArchivoNarrow-Regular.ttf",
+    "color": [
+      0.93,
+      0.9,
+      0.84
+    ],
+    "scrim": {
+      "opacity": 0.3,
+      "feather_px": 60,
+      "pad_px": [
+        44,
+        30
+      ],
+      "radius_px": 40
+    },
+    "margin_x": 84,
+    "block_top": 1194,
+    "safe_top": 250,
+    "safe_bottom": 1600,
+    "out_s": 14.35,
+    "out_fade_s": 0.55,
+    "bake": false,
+    "line1": {
+      "text": "",
+      "size": 84,
+      "in_s": 1.5,
+      "fade_s": 0.8
+    },
+    "line2": {
+      "text": "",
+      "size": 48,
+      "in_s": 6.2,
+      "fade_s": 0.8
+    },
+    "line3": {
+      "text": "",
+      "size": 48,
+      "in_s": 9.3,
+      "fade_s": 0.8
+    },
+    "line4": {
+      "text": "",
+      "size": 48,
+      "in_s": 9.8,
+      "fade_s": 0.8
+    },
+    "languages": {
+      "mode": "per_loop",
+      "loop_order": [
+        "en"
+      ]
+    }
+  },
+  "landmarks": []
+}

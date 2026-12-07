@@ -1,0 +1,208 @@
+{
+  "$schema": "region.schema.json",
+  "schema_version": 1,
+  "id": "new_york",
+  "label": "New York (Manhattan grid)",
+  "locale": "en-US",
+  "_sources": [
+    "nyc_zoning_resolution",
+    "production_convention"
+  ],
+  "architecture": {
+    "_sources": [
+      "nyc_zoning_resolution",
+      "production_convention"
+    ],
+    "block_styles": [
+      "orthogonal_grid_block",
+      "street_wall",
+      "setback_tower"
+    ],
+    "preferred_block_style": "orthogonal_grid_block",
+    "roof_styles": [
+      "flat_roof",
+      "water_tank_roof",
+      "setback_terrace"
+    ],
+    "preferred_roof_style": "flat_roof",
+    "roof_pitch_deg": 0.0,
+    "facade_materials": [
+      "red_brick",
+      "limestone",
+      "cast_iron",
+      "glass_curtain_wall"
+    ],
+    "floor_height_m": 3.4
+  },
+  "building_heights": {
+    "_sources": [
+      "nyc_zoning_resolution",
+      "production_convention"
+    ],
+    "description": "Fallback priors only; measured footprints and heights take precedence. Heights are art-direction priors for a dense orthogonal grid with setback towers.",
+    "typical_height_m_by_osm_use": {
+      "_sources": [
+        "production_convention"
+      ],
+      "apartments": 30.0,
+      "residential": 24.0,
+      "house": 10.0,
+      "commercial": 40.0,
+      "retail": 8.0,
+      "office": 80.0,
+      "civic": 25.0,
+      "school": 16.0,
+      "industrial": 14.0,
+      "default": 28.0
+    }
+  },
+  "streets": {
+    "_sources": [
+      "osm_highway",
+      "production_convention"
+    ],
+    "description": "Whole-corridor fallback widths (curb to curb plus sidewalks) for a regular orthogonal grid, not legal lane-width claims.",
+    "width_m_by_highway_class": {
+      "_sources": [
+        "production_convention"
+      ],
+      "motorway": 35.0,
+      "trunk": 28.0,
+      "primary": 30.0,
+      "secondary": 22.0,
+      "tertiary": 18.0,
+      "residential": 16.0,
+      "living_street": 10.0,
+      "service": 5.0,
+      "footway": 3.5
+    }
+  },
+  "vegetation": {
+    "_sources": [
+      "nyc_parks_common_trees",
+      "production_convention"
+    ],
+    "street_tree_species": [
+      "Platanus x acerifolia",
+      "Gleditsia triacanthos",
+      "Pyrus calleryana",
+      "Quercus palustris"
+    ],
+    "tree_frame": {
+      "_sources": [
+        "nyc_street_design_manual",
+        "nyc_parks_tree_standards"
+      ],
+      "shape": "rectangular",
+      "outer_size_m": [
+        3.05,
+        1.52
+      ],
+      "opening_size_m": [
+        3.05,
+        1.52
+      ],
+      "material": "steel"
+    }
+  },
+  "furniture": {
+    "_sources": [
+      "nyc_street_design_manual",
+      "production_convention"
+    ],
+    "landscape_units": [
+      "avenue",
+      "cross_street",
+      "plaza"
+    ],
+    "preferred_unit": "none",
+    "elements": [
+      "bench",
+      "bollard",
+      "litter_bin",
+      "bicycle_rack",
+      "bus_shelter",
+      "hydrant",
+      "tree_guard"
+    ],
+    "finish": "dark_painted_steel"
+  },
+  "signage": {
+    "_sources": [
+      "production_convention"
+    ],
+    "language": "en",
+    "locale": "en-US",
+    "wayfinding_system": "WalkNYC",
+    "primary_typeface": "Helvetica Neue",
+    "display_typeface": "Helvetica Neue",
+    "zone_typeface": "Helvetica Neue",
+    "fallback_typeface": "Inter",
+    "typeface_license_note": "Helvetica Neue is commercial; Inter (SIL OFL) is the engine fallback. Typeface choice is a production convention."
+  },
+  "lighting": {
+    "_sources": [
+      "nyc_dot_led_3000k",
+      "production_convention"
+    ],
+    "technology": "LED",
+    "colour_temperature_k": 3000,
+    "allowed_colour_temperature_k": [
+      3000,
+      4000
+    ],
+    "exceptional_max_colour_temperature_k": 4000,
+    "minimum_cri_ra": 70,
+    "light_colour": "neutral_warm_white"
+  },
+  "source_catalog": {
+    "nyc_street_design_manual": {
+      "title": "NYC Street Design Manual: Tree Bed and Tree Guards",
+      "url": "https://www.nycstreetdesign.info/furniture/tree-guards",
+      "publisher": "NYC DOT",
+      "retrieved": "2026-10-25",
+      "note": "Tree guard 10 ft x 5 ft max x 18 in min height; tree bed typically 5 x 10 ft. Also https://nycstreetdesign.info/landscape/tree-bed"
+    },
+    "nyc_parks_tree_standards": {
+      "title": "Tree Planting Standards",
+      "url": "https://www.nycgovparks.org/permits/trees/standards.pdf",
+      "publisher": "NYC Parks",
+      "retrieved": "2026-10-25",
+      "note": "Optimal tree pit 4 x 10 or 5 x 10 ft."
+    },
+    "nyc_parks_common_trees": {
+      "title": "Meet the Top Five Most Common Street Trees in New York City",
+      "url": "https://php1-84.nycgovparks.org/learn/trees-and-plants/top-five-most-common-street-trees-in-nyc",
+      "publisher": "NYC Parks",
+      "retrieved": "2026-10-25",
+      "note": "London planetree is the most common street tree; honeylocust is most common in Manhattan."
+    },
+    "nyc_zoning_resolution": {
+      "title": "New York City Zoning Resolution (height and setback district rules)",
+      "url": "https://zr.planning.nyc.gov/",
+      "publisher": "NYC Department of City Planning",
+      "retrieved": "2026-10-25",
+      "note": "District-specific height caps; no single city-wide height, so use-based heights are priors."
+    },
+    "nyc_dot_led_3000k": {
+      "title": "NYC Street Design Manual: photometric standards (3000 K luminaires)",
+      "url": "https://www.nycstreetdesign.info/lighting/photometric-standards",
+      "publisher": "NYC DOT",
+      "retrieved": "2026-10-25",
+      "note": "DOT specifies 3000 K; about 140,000 legacy 4000 K fixtures remain per Jan 2025 Council testimony: https://citymeetings.nyc/city-council/2025-01-21-1000-am-committee-on-transportation-and-infrastructure/chapter/discussion-of-intro-145-street-lighting-color-temperature-limits"
+    },
+    "production_convention": {
+      "title": "PAC regional-profile production convention",
+      "url": null,
+      "publisher": "paris-after-collapse",
+      "note": "Clearly identified procedural defaults, derived from cited constraints and intended only for missing data."
+    },
+    "osm_highway": {
+      "title": "OpenStreetMap highway key",
+      "url": "https://wiki.openstreetmap.org/wiki/Key:highway",
+      "publisher": "OpenStreetMap contributors",
+      "license": "CC BY-SA 2.0",
+      "retrieved": "2026-10-25"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+ "_description": "An industrial water tower on braced legs.",
+ "_tags": [
+  "industrial",
+  "water"
+ ],
+ "params": {
+  "rule": "industrial",
+  "height_m": 30,
+  "base_size_m": 10,
+  "tank_height_m": 9,
+  "roof_height_m": 8,
+  "legs": 4
+ }
+}

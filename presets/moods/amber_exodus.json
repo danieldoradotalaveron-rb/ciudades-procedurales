@@ -1,0 +1,30 @@
+{
+  "_description": "Amber dusk through pale dust over a half-ruined street, a facade giving way and the dust rolling out.",
+  "_notes": "Lateral drift sells the parallax of the rubble; wide skylines. A mood binds one choice of look, atmosphere, damage, camera, plane recipes and events; `cli mood <slug> amber_exodus` writes it into a scene as one merge patch.",
+  "_palette": "Ochre dust, bruised amber light, cold shadows. The amber is the colour of dust, not of comfort.",
+  "look": "amber-dusk",
+  "atmosphere": "dust_dawn",
+  "damage": "half_ruined",
+  "camera": "lateral_drift",
+  "planes": {
+    "extreme_foreground": "xfg_rubble_and_glass",
+    "foreground": "fg_street_after",
+    "midground": "mid_collapsed_block",
+    "background": "bg_broken_skyline",
+    "far": "far_horizon_glow"
+  },
+  "events": [
+    {
+      "recipe": "facade_collapse",
+      "t_frac": 0.22
+    },
+    {
+      "recipe": "dust_wave",
+      "t_frac": 0.3
+    },
+    {
+      "recipe": "aftershock",
+      "t_frac": 0.7
+    }
+  ]
+}

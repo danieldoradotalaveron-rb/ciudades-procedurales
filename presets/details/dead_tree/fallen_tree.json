@@ -1,0 +1,35 @@
+{
+  "_sources": [
+    "convention: windthrown or burnt tree lying on the ground with its root plate upturned (root plate about 4x trunk radius across)"
+  ],
+  "_notes": "Convention. Lying trunk of 8-11 m, partly charred, branch stubs under and beside it.",
+  "_expected": {
+    "size_m": [
+      9.8,
+      4.4,
+      2.3
+    ]
+  },
+  "seed": 6,
+  "params": {
+    "form": "fallen",
+    "height_m": {
+      "range": [
+        8,
+        11
+      ]
+    },
+    "trunk_radius_m": {
+      "range": [
+        0.28,
+        0.4
+      ]
+    },
+    "branch_levels": 2,
+    "branches": 6,
+    "charred": 0.3,
+    "broken_top": true,
+    "lean_deg": 3,
+    "roots": true
+  }
+}

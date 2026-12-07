@@ -1,0 +1,23 @@
+{
+  "_description": "A push towards the subject: heavier and heavier, ending on the thing that matters.",
+  "_notes": "Dolly 220 m towards the target and back (ease loop) with a tiny shake. Distance is clamped to 5 m minimum. DATA: patch for scene.json::camera.rig (src/core/camera_rigs.py). `_loop` says how the 15 s loop closes: 'loop' = ease loop (there and back), 'closed' = closed spline.",
+  "_suits": [
+    "subject filling the middle third",
+    "tower or dome with clear sky around it",
+    "crowd or mass near the target"
+  ],
+  "_warnings": [
+    "Do not push more than 60% of the starting distance (camera.from.distance_m): detail groups far from the target will be stepped past.",
+    "Check that nothing sits between the camera path and the target (rubble, vehicles)."
+  ],
+  "_loop": "loop",
+  "rig": {
+    "use": "dolly",
+    "dolly_m": 220,
+    "ease": "loop",
+    "shake": {
+      "pos_m": 0.12,
+      "ang_deg": 0.06
+    }
+  }
+}

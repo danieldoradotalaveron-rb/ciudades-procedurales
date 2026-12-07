@@ -1,0 +1,28 @@
+{
+  "_sources": [
+    "convention: tram overhead wire at ~5.5-6.5 m, masts every ~30 m, contact wire plus messenger wire a few tens of cm apart"
+  ],
+  "_notes": "Convention. Steel masts, two close wires per span, one span snapped and dragged to the road.",
+  "_expected": {
+    "size_m": [
+      90.9,
+      13.0,
+      6.5
+    ]
+  },
+  "seed": 5,
+  "params": {
+    "poles": 4,
+    "span_m": 30,
+    "pole_height_m": 6.5,
+    "pole_material": "metal_burnt",
+    "wires": 2,
+    "wire_spacing_m": 0.25,
+    "wire_radius_m": 0.008,
+    "sag_m": 0.35,
+    "cut_prob": 0.35,
+    "lean_deg": 8,
+    "tangles": 2,
+    "tangle_radius_m": 1.2
+  }
+}

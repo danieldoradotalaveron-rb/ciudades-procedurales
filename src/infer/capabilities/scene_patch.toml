@@ -1,0 +1,50 @@
+[capability]
+name = "scene_patch"
+description = "Turn a natural-language change request into a JSON Merge Patch for scene.json (validated by the same code as `cli plan-change`)."
+system_prompt = "You edit a scene description. The user message is JSON with a natural-language change request, and the scene sections that matter, as they are now (context). Reply with a JSON object {\"patch\": P} where P is an RFC 7386 JSON Merge Patch for the scene: nested objects merge key by key, a value of null deletes a key, and any other value (numbers, strings, arrays) replaces what was there, so an array you change must be resent whole. Include only the keys the request changes, at the same paths and with the same shapes as in the context, and use the exact numbers the request gives. Do not invent keys. No prose."
+requires_vision = false
+reasoning_effort = "low"
+context_selector = "input"
+semantic_validator = "scene_patch_valid"
+
+[schemas]
+input = '''
+{"type":"object","required":["request","scene","context"],"additionalProperties":false,"properties":{"request":{"type":"string","minLength":4,"maxLength":600},"scene":{"type":"string","pattern":"^scenes/[A-Za-z0-9_-]+/scene\\.json$"},"context":{"type":"object"}}}
+'''
+output = '''
+{"type":"object","required":["patch"],"additionalProperties":false,"properties":{"patch":{"type":"object"}}}
+'''
+
+[policy]
+affects_scene = true
+max_retries = 2
+allow_remote_fallback = false
+
+[budget]
+max_input_tokens = 6000
+max_output_tokens = 4096
+max_total_tokens = 24000
+max_cost_eur = 0.0
+max_seconds = 240.0
+
+# Order = router order: the first candidate answers, retries walk down the list. See evals/README.md.
+[[models]]
+model = "qwen3.5:9b"
+backend = "ollama"
+remote = false
+vision = true
+reasoning_effort = "none"
+
+[[models]]
+model = "qwen3.5:4b"
+backend = "ollama"
+remote = false
+vision = true
+reasoning_effort = "none"
+
+[[models]]
+model = "gpt-oss:20b"
+backend = "ollama"
+remote = false
+vision = false
+reasoning_effort = "low"

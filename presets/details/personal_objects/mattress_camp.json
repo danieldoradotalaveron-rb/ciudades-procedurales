@@ -1,0 +1,36 @@
+{
+  "_sources": [
+    "convention: single mattress about 190 x 90 cm, 15-25 cm thick; improvised camps put 4-10 of them within ~6 m"
+  ],
+  "_notes": "Convention. Mattresses with bundles and the odd pram/suitcase; some stand on edge.",
+  "_expected": {
+    "size_m": [
+      9.6,
+      6.4,
+      2.0
+    ]
+  },
+  "seed": 6,
+  "params": {
+    "layout": "camp",
+    "kinds": [
+      "mattress",
+      "mattress",
+      "mattress",
+      "bundle",
+      "suitcase",
+      "pram"
+    ],
+    "count": {
+      "range": [
+        9,
+        12
+      ],
+      "int": true
+    },
+    "spread_m": 5.0,
+    "min_dist_m": 1.5,
+    "topple_prob": 0.15,
+    "output": "mesh"
+  }
+}

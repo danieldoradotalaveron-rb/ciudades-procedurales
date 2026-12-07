@@ -1,0 +1,47 @@
+{
+  "_description": "The camera low in the street canyon, creeping between the facades while the ruin looms above.",
+  "_notes": "Closed spline at 20-23 m height (above the street, between the facades), 520-600 m from the target, with a gentle sway in bearing; aim_z 30 keeps the eye on the base of the subject, so the skyline rises over the top of the frame. DATA: patch for scene.json::camera.rig (src/core/camera_rigs.py). `_loop` says how the 15 s loop closes: 'loop' = ease loop (there and back), 'closed' = closed spline.",
+  "_suits": [
+    "tall subject with lots of sky",
+    "street-level silhouettes with a foreground band",
+    "crowd or exodus scenes"
+  ],
+  "_warnings": [
+    "Heights below ~15 m put the lens inside OSM buildings in a dense district (seen: a blank wall for most of the loop at 7-10 m); at 20-23 m it ran through the street canyon on the test scene. Always check frames 0, 225 and 449.",
+    "Needs foreground content (fg_* and xfg_* planes) and ground detail; empty ground looks like a plain.",
+    "Occlusion by real buildings in front of the lens is possible: check with `cli frame --stage blocking` at frames 0, 225 and 449.",
+    "Bearings absolute for camera.from 200 degrees."
+  ],
+  "_loop": "closed",
+  "rig": {
+    "use": "spline",
+    "closed": true,
+    "keys": [
+      {
+        "t": 0.0,
+        "bearing_deg": 196,
+        "distance_m": 600,
+        "height_m": 20,
+        "aim_z_m": 30
+      },
+      {
+        "t": 0.33,
+        "bearing_deg": 201,
+        "distance_m": 560,
+        "height_m": 23,
+        "aim_z_m": 30
+      },
+      {
+        "t": 0.66,
+        "bearing_deg": 206,
+        "distance_m": 520,
+        "height_m": 20,
+        "aim_z_m": 30
+      }
+    ],
+    "shake": {
+      "pos_m": 0.05,
+      "ang_deg": 0.04
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "_sources": [
+    "convention: mature street tree 8-12 m, trunk diameter 40-70 cm; fire chars the trunk base-up"
+  ],
+  "_notes": "Convention. A burnt tree: the trunk is charred over most of its length, the crown snapped off, a few stubs of branches remain.",
+  "_expected": {
+    "size_m": [
+      2.5,
+      2.4,
+      6.1
+    ]
+  },
+  "seed": 2,
+  "params": {
+    "form": "upright",
+    "height_m": {
+      "range": [
+        8,
+        10
+      ]
+    },
+    "trunk_radius_m": {
+      "range": [
+        0.25,
+        0.35
+      ]
+    },
+    "branch_levels": 1,
+    "branches": 5,
+    "charred": 0.85,
+    "broken_top": true,
+    "lean_deg": 3,
+    "roots": true
+  }
+}

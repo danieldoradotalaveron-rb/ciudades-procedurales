@@ -1,0 +1,117 @@
+{
+  "_description": "A burnt-out avenue: scorched buses and cars, black trunks, soot and a car that still catches fire.",
+  "_plane": "fg",
+  "_notes": "Everything here is dark and scorched, which keeps colour for the fires. The fire event is timed late so the viewer sees the calm first.",
+  "details": [
+    {
+      "generator": "wrecked_vehicle",
+      "preset": {
+        "choice": [
+          "bus_burnt_out",
+          "van_burnt_out"
+        ]
+      },
+      "count": [
+        2,
+        6
+      ],
+      "on": "road",
+      "scale": [
+        1.0,
+        1.1
+      ],
+      "spacing_m": {
+        "range": [
+          16,
+          26
+        ]
+      }
+    },
+    {
+      "generator": "dead_tree",
+      "preset": {
+        "choice": [
+          "charred_trunk",
+          "bare_broken_tree",
+          "fallen_tree"
+        ]
+      },
+      "count": [
+        5,
+        12
+      ],
+      "on": "any",
+      "scale": [
+        1.0,
+        1.6
+      ],
+      "spacing_m": {
+        "range": [
+          10,
+          16
+        ]
+      }
+    },
+    {
+      "generator": "stain_puddle",
+      "preset": {
+        "choice": [
+          "soot_patch",
+          "ash_drift"
+        ]
+      },
+      "count": [
+        6,
+        12
+      ],
+      "on": "any",
+      "scale": [
+        1.5,
+        3.0
+      ]
+    },
+    {
+      "generator": "fallen_cables",
+      "preset": "tram_catenary",
+      "count": [
+        1,
+        2
+      ],
+      "on": "road",
+      "scale": [
+        1.0,
+        1.0
+      ],
+      "chance": 0.5
+    }
+  ],
+  "events": [
+    {
+      "recipe": "car_fire_burst",
+      "t_frac": [
+        0.45,
+        0.85
+      ]
+    },
+    {
+      "recipe": "cable_spark",
+      "t_frac": [
+        0.1,
+        0.5
+      ],
+      "chance": 0.5
+    }
+  ],
+  "pair_atmosphere": {
+    "choice": [
+      "light_shafts_smoke",
+      "reddish_haze"
+    ]
+  },
+  "pair_look": {
+    "choice": [
+      "amber-dusk",
+      "collapse-noir-pixel"
+    ]
+  }
+}

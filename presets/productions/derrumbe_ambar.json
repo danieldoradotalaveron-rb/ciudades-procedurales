@@ -1,0 +1,70 @@
+{
+  "_description": "Amber dusk, pale dust: a facade gives way next to the hero at the second key and the dust rolls out over the street while the exodus goes on.",
+  "_notes": "The collapse is a registered event type (building_collapse) placed by the hero, plus a tremor on the hero itself. Needs OSM buildings within 150 m of the hero.",
+  "_suits": [
+    "a hero surrounded by dense blocks",
+    "silhouettes whose k2 opens a gap or shows a dust column"
+  ],
+  "_keys": "hero + mass + a dust plume at k2",
+  "mood": "amber_exodus",
+  "layers": [
+    "fires",
+    "horizon",
+    "weather",
+    {
+      "use": "details"
+    },
+    {
+      "use": "people"
+    },
+    {
+      "use": "dust_motes"
+    },
+    "drones"
+  ],
+  "effects": [
+    {
+      "id": "prod_tremor",
+      "use": "tremor",
+      "target": {
+        "landmark": "$hero"
+      },
+      "window": {
+        "t_s": "$k2",
+        "dur_s": 2.5
+      },
+      "envelope": "decay",
+      "params": {
+        "amp_m": 0.3,
+        "hz": 6
+      },
+      "seed": 11
+    },
+    {
+      "id": "prod_collapse",
+      "use": "collapse",
+      "target": {
+        "buildings": {
+          "near": {
+            "landmark": "$hero"
+          },
+          "radius_m": 150,
+          "max": 2
+        }
+      },
+      "window": {
+        "t_s": "$k2",
+        "dur_s": 4.0
+      },
+      "envelope": "ramp_hold",
+      "params": {},
+      "seed": 12
+    }
+  ],
+  "pixel_art": {
+    "style": {
+      "kind": "pixel"
+    }
+  },
+  "sound": "rumble of the collapse at k2 plus the travelling delay, exodus footsteps, dust hiss"
+}

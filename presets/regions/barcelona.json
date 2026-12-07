@@ -1,0 +1,146 @@
+{
+  "$schema": "region.schema.json",
+  "schema_version": 1,
+  "id": "barcelona",
+  "label": "Barcelona",
+  "locale": "ca-ES",
+  "_sources": ["eixample_cerda_geometry", "production_convention"],
+  "architecture": {
+    "_sources": ["eixample_cerda_geometry", "eixample_courtyards", "production_convention"],
+    "block_styles": ["ensanche", "closed_perimeter", "courtyard", "open_block"],
+    "preferred_block_style": "ensanche",
+    "roof_styles": ["flat_terrace", "pitched_tile"],
+    "preferred_roof_style": "flat_terrace",
+    "roof_pitch_deg": 22.0,
+    "facade_materials": ["buff_stucco", "warm_stone", "ochre_render"],
+    "floor_height_m": 3.4,
+    "block_geometry": {
+      "_sources": ["eixample_cerda_geometry", "production_convention"],
+      "style": "ensanche",
+      "grid_pitch_m": 133.3,
+      "block_side_m": 113.3,
+      "street_width_m": 20.0,
+      "chamfer_length_m": 20.0,
+      "chamfer_angle_deg": 45.0,
+      "parcel_frontage_m": [8.0, 20.0],
+      "courtyard": {
+        "_sources": ["eixample_courtyards", "production_convention"],
+        "inset_m": 16.0,
+        "built_fraction_ground": 0.7
+      },
+      "floors": {
+        "_sources": ["production_convention"],
+        "min": 4,
+        "max": 7,
+        "typical": 6,
+        "ground_floor_height_m": 4.2
+      }
+    }
+  },
+  "building_heights": {
+    "_sources": ["production_convention"],
+    "description": "Fallback priors only; measured Catastro, Overture or OSM values take precedence. Eixample typical: ground floor plus entresol plus four or five floors.",
+    "typical_height_m_by_osm_use": {
+      "_sources": ["production_convention"],
+      "apartments": 24.0,
+      "residential": 24.0,
+      "house": 8.0,
+      "commercial": 20.0,
+      "retail": 7.0,
+      "office": 24.0,
+      "civic": 20.0,
+      "school": 14.0,
+      "industrial": 10.0,
+      "default": 22.0
+    }
+  },
+  "streets": {
+    "_sources": ["eixample_cerda_geometry", "osm_highway", "production_convention"],
+    "description": "Whole-corridor fallback widths (facade to facade). 20 m is the Eixample grid street; wide avenues (Gran Via, Passeig de Gracia, Diagonal) are 50-60 m and should come from measured data.",
+    "width_m_by_highway_class": {
+      "_sources": ["eixample_cerda_geometry", "production_convention"],
+      "motorway": 40.0,
+      "trunk": 50.0,
+      "primary": 30.0,
+      "secondary": 20.0,
+      "tertiary": 20.0,
+      "residential": 20.0,
+      "living_street": 8.0,
+      "service": 5.0,
+      "cycleway": 3.0,
+      "footway": 3.0
+    }
+  },
+  "vegetation": {
+    "_sources": ["production_convention"],
+    "street_tree_species": [
+      "Platanus x hispanica",
+      "Celtis australis",
+      "Tipuana tipu",
+      "Sophora japonica"
+    ],
+    "tree_frame": {
+      "_sources": ["production_convention"],
+      "shape": "square",
+      "outer_size_m": [1.2, 1.2],
+      "opening_size_m": [0.9, 0.9],
+      "material": "cast_iron"
+    }
+  },
+  "furniture": {
+    "_sources": ["production_convention"],
+    "landscape_units": ["eixample", "ciutat_vella", "front_maritim"],
+    "preferred_unit": "eixample",
+    "elements": ["bench", "bollard", "litter_bin", "bicycle_rack", "bus_shelter", "drinking_fountain"],
+    "finish": "dark_cast_metal"
+  },
+  "signage": {
+    "_sources": ["production_convention"],
+    "language": "ca",
+    "locale": "ca-ES",
+    "wayfinding_system": "none_documented",
+    "primary_typeface": "DM Sans",
+    "display_typeface": "DM Sans",
+    "zone_typeface": "DM Sans",
+    "fallback_typeface": "DM Sans",
+    "typeface_license_note": "No municipal typeface was verified; DM Sans (open licence) is the engine fallback. Street names are bilingual in practice, Catalan first."
+  },
+  "lighting": {
+    "_sources": ["production_convention"],
+    "technology": "LED",
+    "colour_temperature_k": 2700,
+    "allowed_colour_temperature_k": [2100, 3000],
+    "exceptional_max_colour_temperature_k": 4000,
+    "minimum_cri_ra": 70,
+    "light_colour": "warm_white"
+  },
+  "source_catalog": {
+    "eixample_cerda_geometry": {
+      "title": "Behind Four Walls: Barcelona's Lost Utopia (Eixample: 113.3 m block sides, ~20 m streets, 45 degree chamfers, wide avenues)",
+      "url": "https://failedarchitecture.com/behind-four-walls-barcelonas-lost-utopia/",
+      "publisher": "Failed Architecture",
+      "retrieved": "2026-10-25",
+      "note": "Secondary source. 113.3 m sides (12,370 m2) and 20 m streets confirmed by search; the 45 degree chamfer is well supported; a 20 m chamfer edge is NOT confirmed (one source gives 15 m), so chamfer_length_m is a production choice."
+    },
+    "eixample_courtyards": {
+      "title": "The Eixample (Cerda planned ~28% built cover; interior courtyards later filled in)",
+      "url": "https://geographyfieldwork.com/Eixample.htm",
+      "publisher": "geographyfieldwork.com",
+      "retrieved": "2026-10-25",
+      "note": "Qualitative basis for courtyard infill; the 70% ground built fraction and inset are production values."
+    },
+    "osm_highway": {
+      "title": "OpenStreetMap highway key",
+      "url": "https://wiki.openstreetmap.org/wiki/Key:highway",
+      "publisher": "OpenStreetMap contributors",
+      "license": "CC BY-SA 2.0",
+      "retrieved": "2026-10-25"
+    },
+    "production_convention": {
+      "title": "PAC regional-profile production convention",
+      "url": null,
+      "publisher": "paris-after-collapse",
+      "note": "Clearly identified procedural defaults, derived from cited constraints and intended only for missing data. Tree species, lighting and furniture are art-direction priors, not surveyed data."
+    }
+  }
+}

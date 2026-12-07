@@ -1,0 +1,12 @@
+{
+  "_comment": "Which rehearsal scenes test each production recipe (at least two cities per recipe, overfitting rule). Scenes come from scripts/producto/ensayo_plan.json.",
+  "recipes": {
+    "vigilia_gris": ["ensayo-florencia", "ensayo-porto"],
+    "derrumbe_ambar": ["ensayo-barcelona", "ensayo-florencia"],
+    "apagon_azul": ["ensayo-barcelona", "ensayo-porto"],
+    "lluvia_gris": ["ensayo-porto", "ensayo-florencia"],
+    "ceniza": ["ensayo-barcelona", "ensayo-florencia"],
+    "niebla_salada": ["ensayo-porto", "ensayo-barcelona"],
+    "techo_de_aceite": ["ensayo-barcelona", "ensayo-porto"]
+  }
+}

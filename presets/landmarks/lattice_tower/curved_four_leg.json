@@ -1,0 +1,33 @@
+{
+ "_sources": [
+  "Generic production convention, no single survey; consulted 2026-10-25"
+ ],
+ "_notes": "No external source: all values are production conventions for a tall four-legged tower with strongly curved legs, two platforms and a short top antenna. Widths are the side of the square through the leg centrelines. bar_thickness_m is the bar diameter.",
+ "_expected": {
+  "width_m": 123.2,
+  "height_m": 299.5
+ },
+ "legs": 4,
+ "base_width_m": 120.0,
+ "top_width_m": 14.0,
+ "height_m": 300.0,
+ "curvature": 0.6,
+ "platforms": [
+  {
+   "height_m": 60.0,
+   "side_m": 70.0
+  },
+  {
+   "height_m": 120.0,
+   "side_m": 40.0
+  }
+ ],
+ "pattern": "x",
+ "panels": 4,
+ "bar_thickness_m": 3.2,
+ "antenna": {
+  "height_m": 24.0,
+  "radius_m": 1.6
+ },
+ "material": "lattice_steel"
+}

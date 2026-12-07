@@ -1,0 +1,52 @@
+{
+ "id": "supertall_twin_skybridge",
+ "name": "Twin supertall towers (Petronas Towers)",
+ "units": "metres; Z up, ground at z = 0, origin near the plan centre; +Y is the long axis",
+ "_sources": [
+  "https://en.wikipedia.org/wiki/Petronas_Towers (consulted 2026-10-25)"
+ ],
+ "_notes": "Data: height 451.9 m, roof 405.5 m, spire 46.4 m, skybridge 58.4 m long. Convention: centre distance 103 m = skybridge length plus about 45 m of tower width; octagonal section standing in for the 8-point star plan; no skybridge or podium (not expressible between two towers by this generator).",
+ "_expected": {
+  "width_m": 149.0,
+  "height_m": 451.7
+ },
+ "silhouette": {
+  "tower_count": 2,
+  "max_height_m": 451.9
+ },
+ "spire_cluster": {
+  "material": "glass",
+  "towers": [
+   {
+    "x": -51.5,
+    "y": 0.0,
+    "height": 451.9,
+    "base_radius": 23.0,
+    "tip_radius": 6.0,
+    "section": 8,
+    "shaft_fraction": 0.55,
+    "taper_exponent": 0.6,
+    "finial": {
+     "kind": "spike",
+     "length": 46.4,
+     "radius": 2.0
+    }
+   },
+   {
+    "x": 51.5,
+    "y": 0.0,
+    "height": 451.9,
+    "base_radius": 23.0,
+    "tip_radius": 6.0,
+    "section": 8,
+    "shaft_fraction": 0.55,
+    "taper_exponent": 0.6,
+    "finial": {
+     "kind": "spike",
+     "length": 46.4,
+     "radius": 2.0
+    }
+   }
+  ]
+ }
+}

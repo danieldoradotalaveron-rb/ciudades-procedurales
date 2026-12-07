@@ -1,0 +1,20 @@
+{
+  "camera": {
+    "from": {
+      "bearing_deg": 182.0,
+      "distance_m": 565
+    },
+    "height_m": 77,
+    "look_at": {
+      "z_m": 95.63
+    },
+    "yaw_offset_deg": 0.09,
+    "drama": {
+      "dolly_m": 26.8,
+      "crane_m": 0.3,
+      "lateral_m": 21.8,
+      "yaw_deg": 1.12,
+      "pitch_deg": -0.68
+    }
+  }
+}

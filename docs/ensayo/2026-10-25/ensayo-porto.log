@@ -1,0 +1,195 @@
+# 2026-10-25 20:41:43 ensayo-porto
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli new ensayo-porto --keys data/silhouettes/pack_v1/images/city_029_bridge_town__kf01.png,data/silhouettes/pack_v1/images/city_029_bridge_town__kf02.png,data/silhouettes/pack_v1/images/city_029_bridge_town__kf03.png --brief Porto after the collapse: the iron bridge over the river between the two banks, steady rain on wet wreckage, a queue waiting in the wet, the hills of the old town behind. --place Ponte Luís I, Porto, Portugal --mood rain_wake
+# 2026-10-25 20:45:24 ensayo-porto
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli new ensayo-porto --keys data/silhouettes/pack_v1/images/city_029_bridge_town__kf01.png,data/silhouettes/pack_v1/images/city_029_bridge_town__kf02.png,data/silhouettes/pack_v1/images/city_029_bridge_town__kf03.png --brief Porto after the collapse: the iron bridge over the river between the two banks, steady rain on wet wreckage, a queue waiting in the wet, the hills of the old town behind. --place Ponte Luís I, Porto, Portugal --mood rain_wake
+[new] ~/projects/pac-p-p1/scenes/ensayo-porto already exists; a new version of a scene is made with `cli version`
+
+[exit 2, 0.3 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli fetch ensayo-porto
+[osm] buildings: querying https://overpass-api.de/api/interpreter (attempt 1)
+[osm] buildings: 23949 elements cached -> ~/projects/pac-p-p1/scenes/ensayo-porto/data/buildings.json
+[osm] roads: querying https://overpass-api.de/api/interpreter (attempt 1)
+[osm] roads: 1478 elements cached -> ~/projects/pac-p-p1/scenes/ensayo-porto/data/roads.json
+[osm] land: querying https://overpass-api.de/api/interpreter (attempt 1)
+[osm] land: 985 elements cached -> ~/projects/pac-p-p1/scenes/ensayo-porto/data/land.json
+[osm] landmarks: querying https://overpass-api.de/api/interpreter (attempt 1)
+[osm] landmarks: 0 elements cached -> ~/projects/pac-p-p1/scenes/ensayo-porto/data/landmarks.json
+[osm] coast_square: querying https://overpass-api.de/api/interpreter (attempt 1)
+[osm] coast_square: 25 elements cached -> ~/projects/pac-p-p1/scenes/ensayo-porto/data/coast_square.json
+[osm] coast: 25 coastline ways -> 1 sea polygons
+[heights] 23861 footprints, 21812 imputed, 2s -> ~/projects/pac-p-p1/scenes/ensayo-porto/data/heights.json
+[osm] buildings: 23949 features
+[osm] roads: 1478 features
+[osm] land: 986 features
+[osm] landmarks: 0 features
+[fetch] osm fetched {'buildings': 23949, 'roads': 1478, 'land': 986, 'landmarks': 0}; dem fetched Copernicus GLO-30 AWS Open Data
+{"scene": "ensayo-porto", "cache_home": "~/.cache/pac", "ok": true, "osm": {"status": "fetched", "path": "~/projects/pac-p-p1/scenes/ensayo-porto/data/features_local.json", "features": {"buildings": 23949, "roads": 1478, "land": 986, "landmarks": 0}, "seconds": 203.24}, "dem": {"status": "fetched", "source": "Copernicus GLO-30 AWS Open Data", "license": "Copernicus DEM free licence (attribution required)", "path": "~/projects/pac-p-p1/scenes/ensayo-porto/cache/dem_f4311fb03f4d.npz", "sources": ["copernicus-glo-30", "copernicus-glo-90"], "seconds": 18.61}}
+
+[exit 0, 222.1 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli layout ensayo-porto --write
+[fire] 4982 candidate road points
+[fire] 5 large, 14 medium, 46 small fires
+[layout] ensayo-porto: applied (0 skipped); stages to redo: render,post,loops,audio,encode
+
+[stderr]
+[layout] arena: street_fallback (no open space in frame): 'Avenida de Diogo Leite', 176 m in frame x 6 m wide
+[layout] arena 1126 m2 in frame, length 232 m, scale 0.35
+[layout] bridge 'Ponte Luiz I (tabuleiro superior)' (250 m in frame)
+[layout] armour on 'Avenida de Diogo Leite', 168 m in the lower half
+[layout] convoy on 'Rua de Santa Catarina'
+[layout] marches on 'Rua da Alegria', 'Rua de Costa Cabral', 'Rua de Santos Pousada', 'Rua de Anselmo Braamcamp'
+[layout] the explosion at t=8.6 s was behind a building at [0.0, 0.0]: solved with the placement solver (column seen over the roofs): [12.2, 155.8]
+[layout] rave: the request resolves only without fitting its screen window
+[layout] rave.centre written as the point solved here (judged at 2.5s, 8.6s, 12.4s): a request with fire terms cannot be resolved by the engine at load time
+[layout] visible at key times, fires: 2.5s: 5/5, 8.6s: 4/5, 12.4s: 5/5
+[layout] visible at key times, press: 2.5s: 5/6, 8.6s: 1/6, 12.4s: 3/6
+
+[exit 0, 80.6 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli validate ensayo-porto
+[scene] ensayo-porto: OK
+
+[exit 0, 0.4 s]
+# 2026-10-25 20:53:22 ensayo-porto
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli frame ensayo-porto --stage viewport --frames 75,258,372,0,225 --no-text
+[scene] building city ...
+[city] built 10618 detailed buildings, 139 burning
+[scene] building ground / roads / water ...
+[ground] coarse 601614 verts, dense 760320 verts (2.5 m over 660x1200 m)
+[scene] building landmarks ...
+[scene]   buildings     518862 verts
+[scene]   chimneys           0 verts
+[scene]   far           600552 verts
+[scene]   glass             39 verts
+[scene]   terrain      1361934 verts
+[scene]   roads          47946 verts
+[scene]   water          11766 verts
+[scene]   parks          19635 verts
+[scene]   bridges          705 verts
+[scene]   landmark_stone_arch_roman_six_high      3744 verts
+[fire] 4982 candidate road points
+[fire] 5 large, 14 medium, 46 small fires
+[ctx] ready in 13.6s  (1080x1920)
+[frame] scenes/ensayo-porto/previews/frames/viewport_f0075.png  0.24s
+[frame] scenes/ensayo-porto/previews/frames/viewport_f0258.png  0.14s
+[frame] scenes/ensayo-porto/previews/frames/viewport_f0372.png  0.16s
+[frame] scenes/ensayo-porto/previews/frames/viewport_f0000.png  0.07s
+[frame] scenes/ensayo-porto/previews/frames/viewport_f0225.png  0.09s
+
+[exit 0, 15.1 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli run ensayo-porto --until evaluate --frames 75,258,372,0,225
+[fire] 4982 candidate road points
+[fire] 5 large, 14 medium, 46 small fires
+[fire] 4982 candidate road points
+[fire] 5 large, 14 medium, 46 small fires
+[ctx] ready in 1.8s  (1080x1920)
+[ctx] ready in 1.8s  (1080x1920)
+[playblast] 450 frames: render 46.4s, encode 1.7s -> scenes/ensayo-porto/previews/playblast.mp4
+[fire] 4982 candidate road points
+[fire] 5 large, 14 medium, 46 small fires
+[fire] 4982 candidate road points
+[fire] 5 large, 14 medium, 46 small fires
+[fire] 4982 candidate road points
+[fire] 4982 candidate road points
+[fire] 5 large, 14 medium, 46 small fires
+[fire] 5 large, 14 medium, 46 small fires
+[ctx] ready in 2.1s  (1080x1920)
+[ctx] ready in 2.1s  (1080x1920)
+[ctx] ready in 2.1s  (1080x1920)
+[ctx] ready in 2.0s  (1080x1920)
+[render] frame  225 done in 0.71s
+[render] frame   75 done in 0.74s
+[render] frame  258 done in 0.79s
+[render] frame    0 done in 0.95s
+[render] frame  372 done in 0.34s
+[render] 5 rendered, 0 cached, 4.1s -> ~/projects/pac-p-p1/scenes/ensayo-porto/renders/aov/709f82ecad6e818e
+[post] 5/5
+[post] 5 composited, 0 cached, 3.9s -> ~/projects/pac-p-p1/scenes/ensayo-porto/renders/post/b9e3a5602ff89642
+{"stage": "validate", "status": "done", "seconds": 0.24, "detail": "[scene] ensayo-porto: OK"}
+{"stage": "fetch", "status": "cached", "seconds": 0.3, "detail": "osm cached, dem cached"}
+{"stage": "fit", "status": "done", "seconds": 29.02, "detail": "key-fit: mean IoU 0.656 -> 0.657 in 197 evaluations; the best solution changes nothing"}
+{"stage": "playblast", "status": "done", "seconds": 66.67, "detail": "evaluations/playblast_69354111cb.json", "findings": 0, "blocking": 0}
+{"stage": "render", "status": "done", "seconds": 4.09, "detail": "5 frames"}
+{"stage": "post", "status": "done", "seconds": 3.95, "detail": "5 frames"}
+{"stage": "evaluate", "status": "failed", "seconds": 13.62, "detail": "7 blocking finding(s) (alta): keys: k1: la silueta no se lee en su frame (IoU 0.52 < 0.6) -> render:75 post loops encode; keys: k1: el texto tapa la silueta (89.5 % > 5 %) -> render:75 post loops encode; keys: k2: la silueta no se lee en su frame (IoU 0.51 < 0.6) -> render:258 post loops encode; keys: k2: el texto tapa la silueta (98.8 % > 5 %) -> render:258 post loops encode", "findings": 7, "blocking": 7}
+{"run": "ensayo-porto", "until": "evaluate", "ok": false, "stopped_at": "evaluate", "seconds": 117.89}
+[run] stopped at evaluate: 7 blocking finding(s) (alta): keys: k1: la silueta no se lee en su frame (IoU 0.52 < 0.6) -> render:75 post loops encode; keys: k1: el texto tapa la silueta (89.5 % > 5 %) -> render:75 post loops encode; keys: k2: la silueta no se lee en su frame (IoU 0.51 < 0.6) -> render:258 post loops encode; keys: k2: el texto tapa la silueta (98.8 % > 5 %) -> render:258 post loops encode
+[run] suggested plan-change: {"text": {"block_top": 522}}
+[run] plan: redo loops,encode: 1350 frames, ~262 s
+
+[stderr]
+[fire] 4982 candidate road points
+[fire] 5 large, 14 medium, 46 small fires
+[ctx] ready in 1.7s  (270x480)
+
+[exit 1, 118.4 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli frame ensayo-porto --stage blocking --frames 75,258,372,0,225 --no-text
+[fire] 4982 candidate road points
+[fire] 5 large, 14 medium, 46 small fires
+[ctx] ready in 1.7s  (1080x1920)
+[frame] scenes/ensayo-porto/previews/frames/blocking_f0075.png  0.52s
+[frame] scenes/ensayo-porto/previews/frames/blocking_f0258.png  0.36s
+[frame] scenes/ensayo-porto/previews/frames/blocking_f0372.png  0.41s
+[frame] scenes/ensayo-porto/previews/frames/blocking_f0000.png  0.32s
+[frame] scenes/ensayo-porto/previews/frames/blocking_f0225.png  0.32s
+
+[exit 0, 4.3 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli render ensayo-porto --frames 75,258,372,0,225
+[render] 0 rendered, 5 cached, 0.1s -> ~/projects/pac-p-p1/scenes/ensayo-porto/renders/aov/709f82ecad6e818e
+
+[exit 0, 0.4 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli post ensayo-porto --frames 75,258,372,0,225
+[post] 0 composited, 5 cached, 0.0s -> ~/projects/pac-p-p1/scenes/ensayo-porto/renders/post/b9e3a5602ff89642
+
+[exit 0, 0.3 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli evaluate ensayo-porto --json
+
+[stderr]
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "~/projects/pac-p-p1/src/cli.py", line 119, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "~/projects/pac-p-p1/src/cli.py", line 76, in main
+    return mod.run(a)
+           ^^^^^^^^^^
+  File "~/projects/pac-p-p1/src/agent/commands/evaluate.py", line 46, in run
+    print(json.dumps({k: res[k] for k in ("path", "summary", "findings", "sheets")}, ensure_ascii=False)
+                         ~~~^^^
+KeyError: 'sheets'
+
+[exit 1, 2.5 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli frame ensayo-porto --stage final --frames 75,258,372,0,225
+[fire] 4982 candidate road points
+[fire] 5 large, 14 medium, 46 small fires
+[ctx] ready in 1.8s  (1080x1920)
+[frame] scenes/ensayo-porto/previews/frames/final_f0075.png  1.78s
+[frame] scenes/ensayo-porto/previews/frames/final_f0258.png  1.35s
+[frame] scenes/ensayo-porto/previews/frames/final_f0372.png  1.19s
+[frame] scenes/ensayo-porto/previews/frames/final_f0000.png  1.34s
+[frame] scenes/ensayo-porto/previews/frames/final_f0225.png  1.16s
+
+[exit 0, 9.4 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli run ensayo-porto --until deliver
+{"stage": "validate", "status": "done", "seconds": 0.27, "detail": "[scene] ensayo-porto: OK"}
+{"stage": "fetch", "status": "cached", "seconds": 0.28, "detail": "osm cached, dem cached"}
+{"stage": "fit", "status": "cached", "seconds": 0.0, "detail": "key: inputs unchanged since the last fit"}
+{"stage": "playblast", "status": "cached", "seconds": 0.04, "detail": "evaluations/playblast_69354111cb.json", "findings": 0, "blocking": 0}
+{"stage": "render", "status": "refused", "seconds": 0.02, "detail": "render needs 445 frames; more than 30 is a full render and the rule is up to 30 frames in coordination. Pass --frames (at most 30) or --allow-full if the user approved it", "frames": 445}
+{"run": "ensayo-porto", "until": "deliver", "ok": false, "stopped_at": "render", "seconds": 0.61}
+[run] stopped at render: render needs 445 frames; more than 30 is a full render and the rule is up to 30 frames in coordination. Pass --frames (at most 30) or --allow-full if the user approved it
+
+[exit 2, 0.8 s]

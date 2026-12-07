@@ -1,0 +1,19 @@
+{
+ "_sources": [
+  "https://en.wikipedia.org/wiki/Brooklyn_Bridge (consulted 2026-10-25)"
+ ],
+ "_notes": "Data: main span 486.3 m, deck 38.7 m above high water, towers about 84.8 m (82.9 m in the infobox), deck width 25.9 m. Convention: towers at +-0.3 L so L = 810 m (real 1833.7 m with approaches); the diagonal stay cables are not modelled; sag 44 m puts the cable on the deck at midspan.",
+ "_expected": {
+  "width_m": 810.0,
+  "height_m": 84.8
+ },
+ "bridge_type": "suspension",
+ "length_m": 810.0,
+ "deck_width_m": 25.9,
+ "deck_height_m": 38.7,
+ "deck_thickness_m": 2.5,
+ "tower_height_m": 46.1,
+ "cable_sag_m": 44.0,
+ "hanger_spacing_m": 9.0,
+ "material": "bridge_stone"
+}

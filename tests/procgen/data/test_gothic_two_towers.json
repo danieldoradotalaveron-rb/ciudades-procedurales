@@ -1,0 +1,99 @@
+{
+ "id": "test_gothic_two_towers",
+ "description": "Test preset: two-tower Gothic cathedral with nave and transept.",
+ "silhouette": {
+  "tower_count": 2,
+  "max_height_m": 69.0
+ },
+ "spire_cluster": {
+  "material": "stone",
+  "towers": [
+   {
+    "x": -9.0,
+    "y": -30.0,
+    "height": 69.0,
+    "base_radius": 4.5,
+    "tip_radius": 0.9,
+    "section": 4,
+    "finial": {
+     "kind": "spike",
+     "length": 14.0,
+     "radius": 0.9
+    },
+    "shaft_fraction": 0.5,
+    "taper_exponent": 1.0,
+    "rotation_deg": 45.0
+   },
+   {
+    "x": 9.0,
+    "y": -30.0,
+    "height": 69.0,
+    "base_radius": 4.5,
+    "tip_radius": 0.9,
+    "section": 4,
+    "finial": {
+     "kind": "spike",
+     "length": 14.0,
+     "radius": 0.9
+    },
+    "shaft_fraction": 0.5,
+    "taper_exponent": 1.0,
+    "rotation_deg": 45.0
+   }
+  ],
+  "body": [
+   {
+    "kind": "box",
+    "center": [
+     0.0,
+     0.0
+    ],
+    "size": [
+     24.0,
+     70.0
+    ],
+    "height": 30.0,
+    "corner_radius": 1.0
+   },
+   {
+    "kind": "box",
+    "center": [
+     0.0,
+     5.0
+    ],
+    "size": [
+     50.0,
+     16.0
+    ],
+    "height": 28.0,
+    "corner_radius": 1.0
+   },
+   {
+    "kind": "extrude",
+    "footprint": [
+     [
+      -8.0,
+      35.0
+     ],
+     [
+      8.0,
+      35.0
+     ],
+     [
+      10.0,
+      44.0
+     ],
+     [
+      0.0,
+      50.0
+     ],
+     [
+      -10.0,
+      44.0
+     ]
+    ],
+    "height": 22.0
+   }
+  ]
+ }
+}

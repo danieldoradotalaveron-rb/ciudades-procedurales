@@ -1,0 +1,34 @@
+{
+  "_sources": [
+    "Convention: storey height ~3.2 m, window opening ~1.8 m high, sill ~0.9 m (common masonry facades)"
+  ],
+  "_notes": "One fallen slab lying nearly flat with its window openings visible.",
+  "_expected": {
+    "size_m": [
+      7.15,
+      6.93,
+      2.62
+    ]
+  },
+  "seed": 1,
+  "params": {
+    "layout": "single",
+    "width_m": [
+      6.0,
+      7.0
+    ],
+    "floors": [
+      2,
+      2
+    ],
+    "bay_m": 3.2,
+    "thickness_m": 0.45,
+    "lean_deg": [
+      70,
+      80
+    ],
+    "cornice": true,
+    "glass": 0.3,
+    "chunks": 6
+  }
+}

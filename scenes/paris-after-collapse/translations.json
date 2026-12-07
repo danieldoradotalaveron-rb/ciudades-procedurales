@@ -1,0 +1,69 @@
+{
+  "_comment": "Exact on-screen statement in nine languages. Four lines each. 'order' is the cycle used by MultilingualTextLayer (English first and last so the loop closes).",
+  "order": ["en", "es", "fr", "de", "ru", "ja", "zh", "hi", "ar"],
+  "names": {
+    "en": "English",
+    "es": "Spanish",
+    "fr": "French",
+    "de": "German",
+    "ru": "Russian",
+    "ja": "Japanese",
+    "zh": "Chinese (Simplified)",
+    "hi": "Hindi",
+    "ar": "Arabic"
+  },
+  "en": [
+    "SOCIETY IS COLLAPSING.",
+    "THE GHOSTS OF AUTHORITARIANISM",
+    "ARE WAITING TO RULE",
+    "THROUGH THEIR HEIRS."
+  ],
+  "es": [
+    "LA SOCIEDAD SE DERRUMBA.",
+    "LOS FANTASMAS DEL AUTORITARISMO",
+    "ESPERAN PARA GOBERNAR",
+    "A TRAV\u00c9S DE SUS HEREDEROS."
+  ],
+  "fr": [
+    "LA SOCI\u00c9T\u00c9 S\u2019EFFONDRE.",
+    "LES FANT\u00d4MES DE L\u2019AUTORITARISME",
+    "ATTENDENT DE R\u00c9GNER",
+    "\u00c0 TRAVERS LEURS H\u00c9RITIERS."
+  ],
+  "de": [
+    "DIE GESELLSCHAFT BRICHT ZUSAMMEN.",
+    "DIE GEISTER DES AUTORITARISMUS",
+    "WARTEN DARAUF ZU HERRSCHEN",
+    "DURCH IHRE ERBEN."
+  ],
+  "ru": [
+    "\u041e\u0411\u0429\u0415\u0421\u0422\u0412\u041e \u0420\u0423\u0428\u0418\u0422\u0421\u042f.",
+    "\u041f\u0420\u0418\u0417\u0420\u0410\u041a\u0418 \u0410\u0412\u0422\u041e\u0420\u0418\u0422\u0410\u0420\u0418\u0417\u041c\u0410",
+    "\u0416\u0414\u0423\u0422, \u0427\u0422\u041e\u0411\u042b \u041f\u0420\u0410\u0412\u0418\u0422\u042c",
+    "\u0427\u0415\u0420\u0415\u0417 \u0421\u0412\u041e\u0418\u0425 \u041d\u0410\u0421\u041b\u0415\u0414\u041d\u0418\u041a\u041e\u0412."
+  ],
+  "ja": [
+    "\u793e\u4f1a\u306f\u5d29\u58ca\u3057\u3064\u3064\u3042\u308b\u3002",
+    "\u6a29\u5a01\u4e3b\u7fa9\u306e\u4ea1\u970a\u304c",
+    "\u305d\u306e\u5f8c\u7d99\u8005\u3092\u901a\u3058\u3066",
+    "\u652f\u914d\u3092\u5f85\u3063\u3066\u3044\u308b\u3002"
+  ],
+  "zh": [
+    "\u793e\u4f1a\u6b63\u5728\u5d29\u584c\u3002",
+    "\u5a01\u6743\u4e3b\u4e49\u7684\u5e7d\u7075",
+    "\u6b63\u7b49\u5f85\u7740",
+    "\u901a\u8fc7\u4ed6\u4eec\u7684\u7ee7\u627f\u4eba\u6765\u7edf\u6cbb\u3002"
+  ],
+  "hi": [
+    "\u0938\u092e\u093e\u091c \u0922\u0939 \u0930\u0939\u093e \u0939\u0948\u0964",
+    "\u0938\u0924\u094d\u0924\u093e\u0935\u093e\u0926 \u0915\u0947 \u092d\u0942\u0924",
+    "\u0905\u092a\u0928\u0947 \u0909\u0924\u094d\u0924\u0930\u093e\u0927\u093f\u0915\u093e\u0930\u093f\u092f\u094b\u0902 \u0915\u0947 \u091c\u093c\u0930\u093f\u092f\u0947",
+    "\u0936\u093e\u0938\u0928 \u0915\u0930\u0928\u0947 \u0915\u0940 \u092a\u094d\u0930\u0924\u0940\u0915\u094d\u0937\u093e \u092e\u0947\u0902 \u0939\u0948\u0902\u0964"
+  ],
+  "ar": [
+    "\u0627\u0644\u0645\u062c\u062a\u0645\u0639 \u064a\u0646\u0647\u0627\u0631.",
+    "\u0623\u0634\u0628\u0627\u062d \u0627\u0644\u0627\u0633\u062a\u0628\u062f\u0627\u062f",
+    "\u062a\u0646\u062a\u0638\u0631 \u0623\u0646 \u062a\u062d\u0643\u0645",
+    "\u0639\u0628\u0631 \u0648\u0631\u062b\u062a\u0647\u0627."
+  ]
+}

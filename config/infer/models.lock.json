@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "runtime": {
+    "name": "ollama",
+    "version": "0.40.11",
+    "host": "127.0.0.1:11434"
+  },
+  "gpu": {
+    "name": "NVIDIA GeForce RTX 5070 Ti",
+    "driver": "595.99.02",
+    "memory_total_mb": 16303
+  },
+  "models": {
+    "gpt_oss_20b": {
+      "runtime": "ollama",
+      "model": "gpt-oss:20b",
+      "id": "e103573196b6",
+      "digest": "sha256:8ecb5d4ad6172c63f9cbf1a07a04e525985a8a11a6e516da02b674c4010de716",
+      "manifest_sha256": "sha256:a0b38d0b19f7c5dd3589e5e6598edfed41c81969d73f9e4774011c1328e9dad8",
+      "artifact_size_bytes": 13793442478,
+      "family": "gpt-oss",
+      "parameters": "20.9B",
+      "quantization": "MXFP4",
+      "multimodal": false,
+      "context": 8192,
+      "approved": false,
+      "approved_for": [],
+      "default_reasoning_effort": "low",
+      "preview_shared": false,
+      "measured_peak_vram_mb": 13600,
+      "measured_source": "b18 eval, whole GPU"
+    },
+    "qwen35_4b": {
+      "runtime": "ollama",
+      "model": "qwen3.5:4b",
+      "id": "788a4d94bc3f",
+      "digest": "sha256:a9d0a3e1d8c91732a3812becd31f8d4a8ff57414903f226306069f0437e2ac50",
+      "manifest_sha256": "sha256:e0b8c85c75aad2573ff49bec177ebb1013772fba665a53d64c04266439a2222d",
+      "artifact_size_bytes": 3324175315,
+      "family": "qwen35",
+      "parameters": "4.2B",
+      "quantization": "Q4_K_M",
+      "multimodal": true,
+      "context": 8192,
+      "approved": false,
+      "approved_for": [],
+      "default_reasoning_effort": "none",
+      "preview_shared": true,
+      "measured_peak_vram_mb": 4808,
+      "measured_source": "I8 light batch 2026-10-25, whole GPU (desktop 789 MiB included)"
+    },
+    "qwen35_9b": {
+      "runtime": "ollama",
+      "model": "qwen3.5:9b",
+      "id": "08f9698c1116",
+      "digest": "sha256:02d45dc1cf451ba2475ac33b301c2dd8f985abe4c182ce04a1f2f5bf0260278d",
+      "manifest_sha256": "sha256:85879493124988ce76ff36a6ac583504cc8d893727db6a0c4f9992a079e6ca49",
+      "artifact_size_bytes": 6550826931,
+      "family": "qwen35",
+      "parameters": "9.0B",
+      "quantization": "Q4_K_M",
+      "multimodal": true,
+      "context": 8192,
+      "approved": false,
+      "approved_for": [],
+      "default_reasoning_effort": "none",
+      "preview_shared": false,
+      "measured_peak_vram_mb": 7415,
+      "measured_source": "I8 light batch 2026-10-25, whole GPU (desktop 789 MiB included)"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "_sources": [
+    "convention: street banner frames 5-8 m wide, banner 2-3 m high, hung from a bar about 5 m up"
+  ],
+  "_notes": "Convention. Cloth torn into vertical strips of varying length hanging from a bar between two posts.",
+  "_expected": {
+    "size_m": [
+      8.0,
+      1.3,
+      5.1
+    ]
+  },
+  "seed": 3,
+  "params": {
+    "mount": "frame",
+    "width_m": {
+      "range": [
+        5.5,
+        7.0
+      ]
+    },
+    "height_m": 5.0,
+    "drop_m": {
+      "range": [
+        2.4,
+        3.2
+      ]
+    },
+    "strips": {
+      "range": [
+        7,
+        10
+      ],
+      "int": true
+    },
+    "tear": 0.55,
+    "sway_deg": 14,
+    "billow_m": 0.18
+  }
+}

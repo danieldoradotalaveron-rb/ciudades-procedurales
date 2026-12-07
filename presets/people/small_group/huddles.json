@@ -1,0 +1,31 @@
+{
+ "_sources": [
+  "Authored convention for a muted, melancholic tone; counts, spacings and amplitudes are plausible ranges, not measurements of any place."
+ ],
+ "_notes": "Tight huddles of 2-4 sharing warmth. Ranges are resolved with the seed; every place-specific value comes from the region passed to build().",
+ "seed": 100,
+ "params": {
+  "groups": {
+   "range": [
+    2,
+    4
+   ],
+   "int": true
+  },
+  "group_size": [
+   2,
+   4
+  ],
+  "radius_m": {
+   "range": [
+    1.0,
+    1.6
+   ]
+  },
+  "palette": "ash",
+  "accessories": {
+   "blanket": 0.5,
+   "scarf": 0.3
+  }
+ }
+}

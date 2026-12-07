@@ -1,0 +1,86 @@
+{
+ "id": "gothic_cathedral_notre_dame",
+ "name": "Gothic cathedral with flat twin towers and a crossing spire (Notre-Dame de Paris)",
+ "units": "metres; Z up, ground at z = 0, origin near the plan centre; +Y is the long axis",
+ "_sources": [
+  "https://www.notredamedeparis.fr/en/?p=3424 (consulted 2026-10-25)",
+  "https://en.wikipedia.org/wiki/Notre-Dame_de_Paris (consulted 2026-10-25)"
+ ],
+ "_notes": "Data: facade towers 69 m, crossing spire about 96 m, length 127-128 m (sources differ by 1 m), width 48 m, vault height 33 m. Convention: 14 m square towers, 40 m nave block at 35 m (roof ridge is 35 m or 43 m depending on source), transept as a 48 m box, spire section.",
+ "_expected": {
+  "width_m": 128.1,
+  "height_m": 95.5
+ },
+ "silhouette": {
+  "tower_count": 3,
+  "max_height_m": 96.0
+ },
+ "spire_cluster": {
+  "material": "cathedral_stone",
+  "towers": [
+   {
+    "x": -11.0,
+    "y": -57.0,
+    "height": 69.0,
+    "base_radius": 7.0,
+    "tip_radius": 7.0,
+    "section": 4,
+    "shaft_fraction": 1.0,
+    "taper_exponent": 1.0
+   },
+   {
+    "x": 11.0,
+    "y": -57.0,
+    "height": 69.0,
+    "base_radius": 7.0,
+    "tip_radius": 7.0,
+    "section": 4,
+    "shaft_fraction": 1.0,
+    "taper_exponent": 1.0
+   },
+   {
+    "x": 0.0,
+    "y": 8.0,
+    "height": 96.0,
+    "base_radius": 3.0,
+    "tip_radius": 0.9,
+    "section": 8,
+    "shaft_fraction": 0.2,
+    "taper_exponent": 1.0,
+    "finial": {
+     "kind": "spike",
+     "length": 26.0,
+     "radius": 0.9
+    }
+   }
+  ],
+  "body": [
+   {
+    "kind": "box",
+    "center": [
+     0,
+     0
+    ],
+    "size": [
+     40.0,
+     128.0
+    ],
+    "height": 35.0,
+    "corner_radius": 1.0
+   },
+   {
+    "kind": "box",
+    "center": [
+     0,
+     8.0
+    ],
+    "size": [
+     48.0,
+     14.0
+    ],
+    "height": 35.0,
+    "corner_radius": 1.0
+   }
+  ]
+ }
+}

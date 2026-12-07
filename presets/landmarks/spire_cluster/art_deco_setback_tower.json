@@ -1,0 +1,78 @@
+{
+ "id": "art_deco_setback_tower",
+ "name": "Setback art-deco tower with a mast (Empire State Building)",
+ "units": "metres; Z up, ground at z = 0, origin near the plan centre; +Y is the long axis",
+ "_sources": [
+  "https://en.wikipedia.org/wiki/Empire_State_Building (consulted 2026-10-25)"
+ ],
+ "_notes": "Data: roof 381 m, total with antenna 443.2 m (mast 62.2 m), base block 129.2 x 57.0 m, five-story base, 18 m setback above the fifth story. Convention: heights of the intermediate blocks and the tower section (32 m) are production choices; the setbacks are three boxes plus a tapered shaft.",
+ "_expected": {
+  "width_m": 129.2,
+  "height_m": 443.0
+ },
+ "silhouette": {
+  "tower_count": 1,
+  "max_height_m": 443.2
+ },
+ "spire_cluster": {
+  "material": "limestone",
+  "towers": [
+   {
+    "x": 0.0,
+    "y": 0.0,
+    "height": 443.2,
+    "base_radius": 16.0,
+    "tip_radius": 6.0,
+    "section": 4,
+    "shaft_fraction": 0.7,
+    "taper_exponent": 0.8,
+    "finial": {
+     "kind": "spike",
+     "length": 62.2,
+     "radius": 2.0
+    }
+   }
+  ],
+  "body": [
+   {
+    "kind": "box",
+    "center": [
+     0,
+     0
+    ],
+    "size": [
+     129.2,
+     57.0
+    ],
+    "height": 25.0,
+    "corner_radius": 2.0
+   },
+   {
+    "kind": "box",
+    "center": [
+     0,
+     0
+    ],
+    "size": [
+     93.0,
+     21.0
+    ],
+    "height": 90.0,
+    "corner_radius": 1.0
+   },
+   {
+    "kind": "box",
+    "center": [
+     0,
+     0
+    ],
+    "size": [
+     40.0,
+     24.0
+    ],
+    "height": 150.0,
+    "corner_radius": 1.0
+   }
+  ]
+ }
+}

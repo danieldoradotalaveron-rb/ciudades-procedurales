@@ -1,0 +1,11 @@
+{
+  "_description": "Half the street is still a street; the other half is stumps and broken concrete where the upper floors used to be.",
+  "_notes": "Clearly ruined but still a city. Strong variation in roof line, good for crane and descent moves that reveal the broken skyline. DATA for scene.json::city_style.damage (src/architecture/city_style.py building_damage): collapsed_share (0..1, low broken stump), lost_floors_share (0..1, top floors missing; collapsed_share + lost_floors_share must stay <= 1), max_lost_floors (>=1), gutted_share (0..1, blown facades). Decided per building from the scene seed.",
+  "_severity": 5,
+  "damage": {
+    "collapsed_share": 0.18,
+    "lost_floors_share": 0.3,
+    "max_lost_floors": 4,
+    "gutted_share": 0.4
+  }
+}

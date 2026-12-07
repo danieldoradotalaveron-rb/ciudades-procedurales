@@ -1,0 +1,23 @@
+{
+  "_description": "A very slow half-turn round the subject: the ruins slide past as if nothing wanted to leave.",
+  "_notes": "Arcs 14 degrees clockwise and back (ease loop), keeping the target framed; linear arc without loop would not close the loop. DATA: patch for scene.json::camera.rig (src/core/camera_rigs.py). `_loop` says how the 15 s loop closes: 'loop' = ease loop (there and back), 'closed' = closed spline.",
+  "_suits": [
+    "single hero landmark",
+    "symmetric silhouettes",
+    "masses around a central void"
+  ],
+  "_warnings": [
+    "The arc must stay inside geo.half_angle_deg (the downloaded OSM wedge): arc_deg must be below about 0.75 * half_angle_deg (14 for the usual 19). A larger orbit leaves the data and shows empty ground.",
+    "Positive arc turns clockwise seen from above."
+  ],
+  "_loop": "loop",
+  "rig": {
+    "use": "orbit",
+    "arc_deg": 14,
+    "ease": "loop",
+    "shake": {
+      "pos_m": 0.06,
+      "ang_deg": 0.03
+    }
+  }
+}

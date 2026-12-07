@@ -1,0 +1,25 @@
+{
+  "_sources": [
+    "convention: windblown ash gathered along a kerb"
+  ],
+  "_notes": "Convention. Many small overlapping blobs in a long strip is obtained by a large spread of small blobs.",
+  "_expected": {
+    "size_m": [
+      7.6,
+      6.8,
+      0.0
+    ]
+  },
+  "seed": 2,
+  "params": {
+    "kind": "soot",
+    "radius_m": 1.6,
+    "blobs": 14,
+    "spread_m": 3.6,
+    "irregularity": 0.6,
+    "lobes": 7,
+    "height_m": 0.02,
+    "rim": false,
+    "rim_frac": 0.1
+  }
+}

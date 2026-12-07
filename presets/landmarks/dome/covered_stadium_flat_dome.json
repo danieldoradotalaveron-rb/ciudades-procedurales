@@ -1,0 +1,21 @@
+{
+ "_sources": [
+  "https://en.wikipedia.org/wiki/Astrodome (consulted 2026-10-25)"
+ ],
+ "_notes": "Data: dome about 220 m across, ceiling about 63 m above the playing surface. Convention: 108 m radius drum wall 30 m high with a 33 m low hemispheric cap (so the cap is an ellipsoid, not a sphere); no ring of seating, no openings.",
+ "_expected": {
+  "width_m": 216.0,
+  "height_m": 62.6
+ },
+ "base_shape": "circular",
+ "base_size_m": 108.0,
+ "base_height_m": 30.0,
+ "drum_radius_m": 108.0,
+ "drum_height_m": 0.0,
+ "dome_profile": "hemisphere",
+ "dome_height_m": 33.0,
+ "lantern_radius_m": 0.0,
+ "lantern_height_m": 0.0,
+ "finial_height_m": 0.0,
+ "material": "concrete"
+}

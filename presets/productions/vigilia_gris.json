@@ -1,0 +1,35 @@
+{
+  "_description": "Grey dawn vigil: the city almost intact, fog, a crowd gathered, birds, a siren far away. Quiet.",
+  "_notes": "The gentlest start: no fires in the foreground, no military layers, no effects. Fog and mono grading carry the mood; the people and the birds give the only motion.",
+  "_suits": [
+    "a dome, a cathedral or any hero that reads against a pale sky",
+    "silhouettes with a low crowd mass"
+  ],
+  "_keys": "hero + low mass of people + empty sky",
+  "mood": "grey_vigil",
+  "layers": [
+    "horizon",
+    "weather",
+    {
+      "use": "details"
+    },
+    {
+      "use": "people"
+    },
+    {
+      "use": "bird_flock"
+    },
+    {
+      "use": "paper_drift"
+    }
+  ],
+  "effects": [],
+  "pixel_art": {
+    "style": {
+      "kind": "mono",
+      "levels": 6,
+      "keep_fire": true
+    }
+  },
+  "sound": "wind bed, distant siren, birds taking off; no music pulse"
+}

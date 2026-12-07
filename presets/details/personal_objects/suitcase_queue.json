@@ -1,0 +1,33 @@
+{
+  "_sources": [
+    "convention: typical hard/soft suitcase 45-80 x 20-32 x 32-60 cm; queue pitch about 1 m"
+  ],
+  "_notes": "Dimensions are everyday-object conventions, not measured. A queue of abandoned suitcases along a gently wavy line; a few have toppled.",
+  "_expected": {
+    "size_m": [
+      11.6,
+      1.8,
+      0.9
+    ]
+  },
+  "seed": 4,
+  "params": {
+    "layout": "queue",
+    "kinds": [
+      "suitcase",
+      "suitcase",
+      "suitcase",
+      "bundle"
+    ],
+    "count": {
+      "range": [
+        11,
+        14
+      ],
+      "int": true
+    },
+    "spread_m": 11.0,
+    "topple_prob": 0.2,
+    "output": "mesh"
+  }
+}

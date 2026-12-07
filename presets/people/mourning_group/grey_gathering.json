@@ -1,0 +1,26 @@
+{
+ "_sources": [
+  "Authored convention for a muted, melancholic tone; counts, spacings and amplitudes are plausible ranges, not measurements of any place."
+ ],
+ "_notes": "A wide loose ring in rain colours, umbrellas up. Ranges are resolved with the seed; every place-specific value comes from the region passed to build().",
+ "seed": 102,
+ "params": {
+  "groups": 1,
+  "group_size": [
+   10,
+   16
+  ],
+  "radius_m": {
+   "range": [
+    3.5,
+    4.5
+   ]
+  },
+  "palette": "rain",
+  "accessories": {
+   "umbrella": 0.6,
+   "hat": 0.3,
+   "flower": 0.2
+  }
+ }
+}

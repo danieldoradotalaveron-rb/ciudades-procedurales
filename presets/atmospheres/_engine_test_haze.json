@@ -1,0 +1,4 @@
+{
+  "_description": "Engine test atmosphere (A11): a low fog key and denser haze. Agent C writes the real library.",
+  "atmosphere": {"haze_density": 0.00018, "low_fog_test": 0.3}
+}

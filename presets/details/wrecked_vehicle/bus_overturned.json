@@ -1,0 +1,24 @@
+{
+  "_sources": [
+    "Typical dimensions: compact car ~4.5 x 1.8 x 1.5 m; city bus ~12 x 2.5 x 3 m; panel van ~5.5 x 2.0 x 2.2 m"
+  ],
+  "_notes": "Bus on its side. Real vehicle dimensions.",
+  "_expected": {
+    "size_m": [
+      12.08,
+      3.32,
+      3.05
+    ]
+  },
+  "seed": 1,
+  "params": {
+    "kind": "bus",
+    "state": "overturned",
+    "roll_deg": {
+      "range": [
+        80,
+        100
+      ]
+    }
+  }
+}

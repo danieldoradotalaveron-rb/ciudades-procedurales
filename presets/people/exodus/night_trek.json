@@ -1,0 +1,28 @@
+{
+ "_sources": [
+  "Authored convention for a muted, melancholic tone; counts, spacings and amplitudes are plausible ranges, not measurements of any place."
+ ],
+ "_notes": "A sparse column at night, some lanterns. Ranges are resolved with the seed; every place-specific value comes from the region passed to build().",
+ "seed": 102,
+ "params": {
+  "count": {
+   "range": [
+    20,
+    36
+   ],
+   "int": true
+  },
+  "palette": "soot",
+  "spacing_m": {
+   "range": [
+    1.5,
+    2.5
+   ]
+  },
+  "accessories": {
+   "lantern": 0.25,
+   "backpack": 0.5,
+   "blanket": 0.3
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "_sources": [
+  "Authored convention for a muted, melancholic tone; counts, spacings and amplitudes are plausible ranges, not measurements of any place."
+ ],
+ "_notes": "A few watchmen with torches at long spacing. Ranges are resolved with the seed; every place-specific value comes from the region passed to build().",
+ "seed": 102,
+ "params": {
+  "count": {
+   "range": [
+    2,
+    4
+   ],
+   "int": true
+  },
+  "spacing_m": {
+   "range": [
+    10,
+    16
+   ]
+  },
+  "width_m": 4.0,
+  "palette": "ember_dim",
+  "behaviour_mix": {
+   "walk": 4,
+   "wait": 2
+  },
+  "accessories": {
+   "torch": 0.9,
+   "hat": 0.5
+  }
+ }
+}

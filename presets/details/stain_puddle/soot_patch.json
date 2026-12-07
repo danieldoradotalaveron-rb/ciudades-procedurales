@@ -1,0 +1,30 @@
+{
+  "_sources": [
+    "convention: fallout and soot patches downwind of a fire, a few metres across, millimetres thick"
+  ],
+  "_notes": "Convention. A flat decal-like mesh of 1-2 cm so it still catches the ground lighting.",
+  "_expected": {
+    "size_m": [
+      7.3,
+      7.1,
+      0.0
+    ]
+  },
+  "seed": 5,
+  "params": {
+    "kind": "soot",
+    "radius_m": {
+      "range": [
+        2.6,
+        3.2
+      ]
+    },
+    "blobs": 4,
+    "spread_m": 2.0,
+    "irregularity": 0.55,
+    "lobes": 6,
+    "height_m": 0.014,
+    "rim": false,
+    "rim_frac": 0.1
+  }
+}

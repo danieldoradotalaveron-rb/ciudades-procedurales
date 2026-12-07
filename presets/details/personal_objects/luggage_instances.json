@@ -1,0 +1,27 @@
+{
+  "_sources": [
+    "convention: same object sizes as suitcase_queue"
+  ],
+  "_notes": "Instance output for the instancer: variant = kind_index*16 + 8*toppled + shape (kinds in the order suitcase, mattress, cart, pram, bundle).",
+  "_expected": {
+    "size_m": [
+      14.9,
+      18.6,
+      0.0
+    ]
+  },
+  "seed": 1,
+  "params": {
+    "layout": "scatter",
+    "kinds": [
+      "suitcase",
+      "bundle",
+      "cart"
+    ],
+    "count": 40,
+    "spread_m": 10.0,
+    "min_dist_m": 1.0,
+    "topple_prob": 0.25,
+    "output": "instances"
+  }
+}

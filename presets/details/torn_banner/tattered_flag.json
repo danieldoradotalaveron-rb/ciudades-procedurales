@@ -1,0 +1,24 @@
+{
+  "_sources": [
+    "convention: flagpole 8 m, flag 3 x 2 m shredded into strips that hang down"
+  ],
+  "_notes": "Convention. The flag is a set of horizontal strips from the pole, drooping under their own weight.",
+  "_expected": {
+    "size_m": [
+      2.7,
+      0.2,
+      8.0
+    ]
+  },
+  "seed": 8,
+  "params": {
+    "mount": "pole",
+    "width_m": 3.0,
+    "height_m": 8.0,
+    "drop_m": 2.0,
+    "strips": 7,
+    "tear": 0.6,
+    "sway_deg": 35,
+    "billow_m": 0.12
+  }
+}

@@ -1,0 +1,357 @@
+{
+ "_doc": "Concept words (multilingual) -> landmark preset families (directories of presets/landmarks). Used by `cli catalog --for` only when the TF-IDF ranking has no match; `prefer_ids` are name fragments that rank first inside the families. Add words freely; no place names.",
+ "concepts": {
+  "tower": {
+   "labels": [
+    "tower",
+    "towers",
+    "torre",
+    "torres",
+    "tour",
+    "tours",
+    "turm",
+    "turme",
+    "torn",
+    "toren",
+    "tårn",
+    "wieza",
+    "kule",
+    "башня",
+    "башни",
+    "tháp",
+    "menara",
+    "塔",
+    "タワー",
+    "타워",
+    "burj",
+    "minar"
+   ],
+   "families": [
+    "lattice_tower",
+    "spire_cluster"
+   ],
+   "prefer_ids": []
+  },
+  "skyscraper": {
+   "labels": [
+    "skyscraper",
+    "skyscrapers",
+    "rascacielos",
+    "gratte-ciel",
+    "wolkenkratzer",
+    "grattacielo",
+    "arranha-ceu",
+    "arranha-ceus",
+    "небоскреб",
+    "摩天楼",
+    "摩天大楼",
+    "고층"
+   ],
+   "families": [
+    "spire_cluster"
+   ],
+   "prefer_ids": [
+    "supertall_single_stepped",
+    "supertall_trio_riverside"
+   ]
+  },
+  "dome": {
+   "labels": [
+    "dome",
+    "domes",
+    "domed",
+    "cupola",
+    "cupolas",
+    "cupula",
+    "cupulas",
+    "coupole",
+    "kuppel",
+    "cúpula",
+    "cúpulas",
+    "купол",
+    "gombad",
+    "qubba",
+    "kubbe",
+    "kubah",
+    "ドーム",
+    "圆顶",
+    "돔"
+   ],
+   "families": [
+    "dome"
+   ],
+   "prefer_ids": []
+  },
+  "mosque": {
+   "labels": [
+    "mosque",
+    "mosques",
+    "mezquita",
+    "mezquitas",
+    "mosquee",
+    "moschee",
+    "moschea",
+    "mesquita",
+    "masjid",
+    "camii",
+    "мечеть",
+    "jami",
+    "モスク",
+    "清真寺",
+    "모스크",
+    "minaret",
+    "minarets",
+    "minarete",
+    "minaretes",
+    "minaret"
+   ],
+   "families": [
+    "dome",
+    "spire_cluster"
+   ],
+   "prefer_ids": [
+    "byzantine_dome_on_square",
+    "onion_bulbous"
+   ]
+  },
+  "stupa": {
+   "labels": [
+    "stupa",
+    "stupas",
+    "estupa",
+    "chorten",
+    "dagoba",
+    "pagode",
+    "pagoda",
+    "pagodas",
+    "tope",
+    "ストゥーパ",
+    "佛塔",
+    "스투파",
+    "stupa"
+   ],
+   "families": [
+    "dome",
+    "spire_cluster"
+   ],
+   "prefer_ids": [
+    "rotunda_hemisphere_oculus",
+    "low_dome_cubic",
+    "supertall_single_stepped"
+   ]
+  },
+  "bridge": {
+   "labels": [
+    "bridge",
+    "bridges",
+    "puente",
+    "puentes",
+    "pont",
+    "ponts",
+    "brucke",
+    "brucken",
+    "brücke",
+    "ponte",
+    "pontes",
+    "brug",
+    "мост",
+    "cau",
+    "jembatan",
+    "橋",
+    "桥",
+    "다리",
+    "viaduct",
+    "viaducto",
+    "viaduto"
+   ],
+   "families": [
+    "bridge"
+   ],
+   "prefer_ids": []
+  },
+  "spire": {
+   "labels": [
+    "spire",
+    "spires",
+    "steeple",
+    "aguja",
+    "agujas",
+    "flecha",
+    "fleche",
+    "flèche",
+    "spitze",
+    "guglia",
+    "torre-sineira",
+    "шпиль",
+    "尖塔",
+    "첨탑"
+   ],
+   "families": [
+    "spire_cluster"
+   ],
+   "prefer_ids": []
+  },
+  "cathedral": {
+   "labels": [
+    "cathedral",
+    "cathedrals",
+    "catedral",
+    "catedrales",
+    "cathedrale",
+    "cathédrale",
+    "kathedrale",
+    "cattedrale",
+    "church",
+    "churches",
+    "iglesia",
+    "iglesias",
+    "eglise",
+    "église",
+    "kirche",
+    "chiesa",
+    "igreja",
+    "basilica",
+    "basilique",
+    "basilika",
+    "собор",
+    "церковь",
+    "大聖堂",
+    "教堂",
+    "성당"
+   ],
+   "families": [
+    "spire_cluster",
+    "dome"
+   ],
+   "prefer_ids": [
+    "gothic_cathedral_notre_dame",
+    "basilica_pointed_lantern_cross"
+   ]
+  },
+  "temple": {
+   "labels": [
+    "temple",
+    "temples",
+    "templo",
+    "templos",
+    "tempel",
+    "tempio",
+    "shrine",
+    "santuario",
+    "shinto",
+    "храм",
+    "寺",
+    "神社",
+    "사원",
+    "wat",
+    "mandir"
+   ],
+   "families": [
+    "dome",
+    "spire_cluster"
+   ],
+   "prefer_ids": []
+  },
+  "obelisk": {
+   "labels": [
+    "obelisk",
+    "obelisks",
+    "obelisco",
+    "obeliscos",
+    "obelisque",
+    "obelisk",
+    "обелиск",
+    "オベリスク",
+    "方尖碑"
+   ],
+   "families": [
+    "fountain"
+   ],
+   "prefer_ids": [
+    "obelisk_basin",
+    "quattro_fiumi_obelisk_on_rock"
+   ]
+  },
+  "statue": {
+   "labels": [
+    "statue",
+    "statues",
+    "estatua",
+    "estatuas",
+    "statua",
+    "statue",
+    "standbild",
+    "monument",
+    "monuments",
+    "monumento",
+    "monumentos",
+    "memorial",
+    "sculpture",
+    "escultura",
+    "статуя",
+    "памятник",
+    "像",
+    "銅像",
+    "雕像",
+    "동상"
+   ],
+   "families": [
+    "fountain",
+    "lattice_tower"
+   ],
+   "prefer_ids": [
+    "obelisk_basin",
+    "wide_basin_central_jet",
+    "wide_base_antenna"
+   ]
+  },
+  "fountain": {
+   "labels": [
+    "fountain",
+    "fountains",
+    "fuente",
+    "fuentes",
+    "fontaine",
+    "brunnen",
+    "fontana",
+    "fonte",
+    "fontein",
+    "фонтан",
+    "噴水",
+    "喷泉",
+    "분수"
+   ],
+   "families": [
+    "fountain"
+   ],
+   "prefer_ids": []
+  },
+  "stadium": {
+   "labels": [
+    "stadium",
+    "stadiums",
+    "estadio",
+    "estadios",
+    "stade",
+    "stadion",
+    "stadio",
+    "estadio",
+    "arena",
+    "coliseum",
+    "colosseum",
+    "стадион",
+    "スタジアム",
+    "体育场",
+    "경기장"
+   ],
+   "families": [
+    "spire_cluster",
+    "dome"
+   ],
+   "prefer_ids": [
+    "stadium_floodlit_oval",
+    "covered_stadium_flat_dome"
+   ]
+  }
+ }
+}

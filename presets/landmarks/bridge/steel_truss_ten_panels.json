@@ -1,0 +1,18 @@
+{
+ "_sources": [
+  "Generic production convention, no single survey; consulted 2026-10-25"
+ ],
+ "_notes": "Dimensions are production conventions for a through-truss steel bridge, not measured data.",
+ "_expected": {
+  "width_m": 160.0,
+  "height_m": 17.0
+ },
+ "bridge_type": "truss",
+ "length_m": 160.0,
+ "deck_width_m": 9.0,
+ "deck_height_m": 8.0,
+ "deck_thickness_m": 1.0,
+ "truss_depth_m": 9.0,
+ "panel_count": 10,
+ "material": "bridge_steel"
+}

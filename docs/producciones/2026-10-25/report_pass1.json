@@ -1,0 +1,166 @@
+[
+ {
+  "recipe": "vigilia_gris",
+  "scene": "ensayo-florencia",
+  "frames": [
+   258
+  ],
+  "applied": false,
+  "errors": [
+   "resolve: landmark 'hero': no OSM way named 'Cattedrale di Santa Maria del Fiore' in the scene's features"
+  ]
+ },
+ {
+  "recipe": "vigilia_gris",
+  "scene": "ensayo-porto",
+  "frames": [
+   258
+  ],
+  "applied": true,
+  "errors": [],
+  "exit": 1,
+  "seconds": 41.9,
+  "traceback": true
+ },
+ {
+  "recipe": "derrumbe_ambar",
+  "scene": "ensayo-barcelona",
+  "frames": [
+   258
+  ],
+  "applied": true,
+  "errors": [],
+  "exit": 0,
+  "seconds": 42.7,
+  "traceback": false
+ },
+ {
+  "recipe": "derrumbe_ambar",
+  "scene": "ensayo-florencia",
+  "frames": [
+   258
+  ],
+  "applied": false,
+  "errors": [
+   "resolve: landmark 'hero': no OSM way named 'Cattedrale di Santa Maria del Fiore' in the scene's features"
+  ]
+ },
+ {
+  "recipe": "apagon_azul",
+  "scene": "ensayo-barcelona",
+  "frames": [
+   258
+  ],
+  "applied": true,
+  "errors": [],
+  "exit": 0,
+  "seconds": 67.7,
+  "traceback": false
+ },
+ {
+  "recipe": "apagon_azul",
+  "scene": "ensayo-porto",
+  "frames": [
+   258
+  ],
+  "applied": true,
+  "errors": [],
+  "exit": 0,
+  "seconds": 121.0,
+  "traceback": false
+ },
+ {
+  "recipe": "lluvia_gris",
+  "scene": "ensayo-porto",
+  "frames": [
+   258
+  ],
+  "applied": true,
+  "errors": [],
+  "exit": 0,
+  "seconds": 45.8,
+  "traceback": false
+ },
+ {
+  "recipe": "lluvia_gris",
+  "scene": "ensayo-florencia",
+  "frames": [
+   258
+  ],
+  "applied": false,
+  "errors": [
+   "resolve: landmark 'hero': no OSM way named 'Cattedrale di Santa Maria del Fiore' in the scene's features"
+  ]
+ },
+ {
+  "recipe": "ceniza",
+  "scene": "ensayo-barcelona",
+  "frames": [
+   258
+  ],
+  "applied": true,
+  "errors": [],
+  "exit": 0,
+  "seconds": 36.8,
+  "traceback": false
+ },
+ {
+  "recipe": "ceniza",
+  "scene": "ensayo-florencia",
+  "frames": [
+   258
+  ],
+  "applied": false,
+  "errors": [
+   "resolve: landmark 'hero': no OSM way named 'Cattedrale di Santa Maria del Fiore' in the scene's features"
+  ]
+ },
+ {
+  "recipe": "niebla_salada",
+  "scene": "ensayo-porto",
+  "frames": [
+   258
+  ],
+  "applied": true,
+  "errors": [],
+  "exit": 1,
+  "seconds": 44.9,
+  "traceback": true
+ },
+ {
+  "recipe": "niebla_salada",
+  "scene": "ensayo-barcelona",
+  "frames": [
+   258
+  ],
+  "applied": true,
+  "errors": [],
+  "exit": 1,
+  "seconds": 70.9,
+  "traceback": true
+ },
+ {
+  "recipe": "techo_de_aceite",
+  "scene": "ensayo-barcelona",
+  "frames": [
+   258
+  ],
+  "applied": true,
+  "errors": [],
+  "exit": 0,
+  "seconds": 40.6,
+  "traceback": false
+ },
+ {
+  "recipe": "techo_de_aceite",
+  "scene": "ensayo-porto",
+  "frames": [
+   258
+  ],
+  "applied": true,
+  "errors": [],
+  "exit": 0,
+  "seconds": 146.9,
+  "traceback": false
+ }
+]

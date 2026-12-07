@@ -1,0 +1,22 @@
+{
+ "_sources": [
+  "https://en.wikipedia.org/wiki/Taj_Mahal (consulted 2026-10-25)"
+ ],
+ "_notes": "Data: total height 73 m, main block about 57.3 m on a side, finial 9.6 m, plinth 95.5 m x 6 m. Convention: the chamfered corners, iwans, minarets and subsidiary domes are not modelled; onion bulge 0.2, drum and dome heights split the remaining height.",
+ "_expected": {
+  "width_m": 57.3,
+  "height_m": 72.2
+ },
+ "base_shape": "square",
+ "base_size_m": 57.3,
+ "base_height_m": 38.0,
+ "drum_radius_m": 11.0,
+ "drum_height_m": 9.0,
+ "dome_profile": "onion",
+ "onion_bulge": 0.2,
+ "dome_height_m": 16.4,
+ "lantern_radius_m": 0.0,
+ "lantern_height_m": 0.0,
+ "finial_height_m": 9.6,
+ "material": "dome_marble"
+}

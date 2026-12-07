@@ -1,0 +1,13 @@
+{
+ "_description": "A steel girder viaduct of five spans.",
+ "_tags": [
+  "girder",
+  "viaduct"
+ ],
+ "params": {
+  "rule": "girder",
+  "spans": 5,
+  "span_m": 26,
+  "height_m": 16
+ }
+}

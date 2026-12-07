@@ -1,0 +1,24 @@
+{
+  "_description": "A slow sinking towards the subject, as if the camera were losing altitude over the ruins.",
+  "_notes": "Descends 70 m while closing 90 m on the target, then (ease loop) rises back so the 15 s loop is exact. For a one-way descent set ease to smoothstep: the seam is then closed by output.loop_blend_frames. DATA: patch for scene.json::camera.rig (src/core/camera_rigs.py). `_loop` says how the 15 s loop closes: 'loop' = ease loop (there and back), 'closed' = closed spline.",
+  "_suits": [
+    "tall central landmark",
+    "spire or tower with open sky above",
+    "skyline with a clear gap at the bottom"
+  ],
+  "_warnings": [
+    "The final height is base height - dz_m: keep camera.height_m above ~80 or the lens ends inside roofs.",
+    "Shake stays under 0.2 m so it reads as breath, not as a handheld shot."
+  ],
+  "_loop": "loop",
+  "rig": {
+    "use": "descend",
+    "dz_m": -70,
+    "dolly_m": 90,
+    "ease": "loop",
+    "shake": {
+      "pos_m": 0.1,
+      "ang_deg": 0.05
+    }
+  }
+}

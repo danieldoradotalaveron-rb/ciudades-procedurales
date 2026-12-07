@@ -1,0 +1,14 @@
+{
+ "_description": "A slim medieval watch tower.",
+ "_tags": [
+  "medieval",
+  "slim"
+ ],
+ "params": {
+  "height_m": 42,
+  "base_size_m": 5.5,
+  "top_size_m": 4.6,
+  "roof_height_m": 8,
+  "battlements": 8
+ }
+}

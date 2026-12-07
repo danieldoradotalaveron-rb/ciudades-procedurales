@@ -1,0 +1,43 @@
+{
+  "_sources": [
+    "convention: distribution lines, wooden poles 8-10 m, 30-40 m spans, 3 conductors on a cross-arm about 0.5 m apart, conductor diameter ~2.4 cm"
+  ],
+  "_notes": "Conventions of overhead distribution lines, not a survey. Poles lean, some spans have been cut and trail on the ground.",
+  "_expected": {
+    "size_m": [
+      69.6,
+      19.0,
+      8.5
+    ]
+  },
+  "seed": 3,
+  "params": {
+    "poles": 3,
+    "span_m": {
+      "range": [
+        30,
+        38
+      ]
+    },
+    "pole_height_m": {
+      "range": [
+        8,
+        10
+      ]
+    },
+    "pole_material": "wood",
+    "wires": 3,
+    "wire_spacing_m": 0.5,
+    "wire_radius_m": 0.012,
+    "sag_m": {
+      "range": [
+        0.6,
+        1.2
+      ]
+    },
+    "cut_prob": 0.6,
+    "lean_deg": 28,
+    "tangles": 3,
+    "tangle_radius_m": 1.6
+  }
+}

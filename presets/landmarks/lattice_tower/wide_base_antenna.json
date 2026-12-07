@@ -1,0 +1,29 @@
+{
+ "_sources": [
+  "Generic production convention, no single survey; consulted 2026-10-25"
+ ],
+ "_notes": "No external source: production convention for a wide-based four-legged lattice tower, mildly curved, with one platform and a long antenna spire. Widths are the side of the square through the leg centrelines. bar_thickness_m is the bar diameter.",
+ "_expected": {
+  "width_m": 61.9,
+  "height_m": 199.9
+ },
+ "legs": 4,
+ "base_width_m": 60.0,
+ "top_width_m": 8.0,
+ "height_m": 200.0,
+ "curvature": 0.2,
+ "platforms": [
+  {
+   "height_m": 70.0,
+   "side_m": 34.0
+  }
+ ],
+ "pattern": "k",
+ "panels": 5,
+ "bar_thickness_m": 2.0,
+ "antenna": {
+  "height_m": 50.0,
+  "radius_m": 1.0
+ },
+ "material": "lattice_steel"
+}

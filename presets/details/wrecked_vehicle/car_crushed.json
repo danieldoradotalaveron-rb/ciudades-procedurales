@@ -1,0 +1,20 @@
+{
+  "_sources": [
+    "Typical dimensions: compact car ~4.5 x 1.8 x 1.5 m; city bus ~12 x 2.5 x 3 m; panel van ~5.5 x 2.0 x 2.2 m"
+  ],
+  "_notes": "Car with the cabin crushed under a slab. Real vehicle dimensions.",
+  "_expected": {
+    "size_m": [
+      4.5,
+      2.38,
+      1.67
+    ]
+  },
+  "seed": 1,
+  "params": {
+    "kind": "car",
+    "state": "crushed",
+    "crush": 0.55,
+    "slab": true
+  }
+}

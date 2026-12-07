@@ -1,0 +1,198 @@
+{
+  "$schema": "region.schema.json",
+  "schema_version": 1,
+  "id": "tokyo",
+  "label": "Tokyo (dense low and mid-rise fabric)",
+  "locale": "ja-JP",
+  "_sources": [
+    "tokyo_road_structure_ordinance",
+    "production_convention"
+  ],
+  "architecture": {
+    "_sources": [
+      "production_convention"
+    ],
+    "block_styles": [
+      "dense_small_lot",
+      "mid_rise_mixed_use",
+      "irregular_lane_block"
+    ],
+    "preferred_block_style": "dense_small_lot",
+    "roof_styles": [
+      "flat_roof",
+      "low_pitched_metal",
+      "rooftop_equipment"
+    ],
+    "preferred_roof_style": "flat_roof",
+    "roof_pitch_deg": 10.0,
+    "facade_materials": [
+      "concrete",
+      "tile_cladding",
+      "metal_panel",
+      "glass"
+    ],
+    "floor_height_m": 3.0
+  },
+  "building_heights": {
+    "_sources": [
+      "production_convention"
+    ],
+    "description": "Fallback priors only; measured footprints and heights take precedence. Heights are art-direction priors for a very dense fabric of narrow lots and slender mid-rise buildings.",
+    "typical_height_m_by_osm_use": {
+      "_sources": [
+        "production_convention"
+      ],
+      "apartments": 24.0,
+      "residential": 12.0,
+      "house": 7.0,
+      "commercial": 20.0,
+      "retail": 10.0,
+      "office": 45.0,
+      "civic": 18.0,
+      "school": 13.0,
+      "industrial": 12.0,
+      "default": 14.0
+    }
+  },
+  "streets": {
+    "_sources": [
+      "mlit_road_structure",
+      "tokyo_road_structure_ordinance",
+      "osm_highway",
+      "production_convention"
+    ],
+    "description": "Whole-corridor fallback widths for a fabric with many narrow lanes; not legal lane-width claims.",
+    "width_m_by_highway_class": {
+      "_sources": [
+        "production_convention"
+      ],
+      "motorway": 30.0,
+      "trunk": 25.0,
+      "primary": 22.0,
+      "secondary": 16.0,
+      "tertiary": 10.0,
+      "residential": 6.0,
+      "living_street": 4.0,
+      "service": 3.5,
+      "footway": 2.5
+    }
+  },
+  "vegetation": {
+    "_sources": [
+      "tokyo_roadside_trees",
+      "production_convention"
+    ],
+    "street_tree_species": [
+      "Ginkgo biloba",
+      "Zelkova serrata",
+      "Liriodendron tulipifera",
+      "Prunus x yedoensis"
+    ],
+    "tree_frame": {
+      "_sources": [
+        "production_convention"
+      ],
+      "shape": "square",
+      "outer_size_m": [
+        1.2,
+        1.2
+      ],
+      "opening_size_m": [
+        0.9,
+        0.9
+      ],
+      "material": "steel"
+    }
+  },
+  "furniture": {
+    "_sources": [
+      "production_convention"
+    ],
+    "landscape_units": [
+      "arterial",
+      "commercial_street",
+      "residential_lane"
+    ],
+    "preferred_unit": "none",
+    "elements": [
+      "bollard",
+      "litter_bin",
+      "bicycle_rack",
+      "bus_shelter",
+      "vending_machine",
+      "guardrail"
+    ],
+    "finish": "galvanised_steel"
+  },
+  "signage": {
+    "_sources": [
+      "production_convention"
+    ],
+    "language": "ja",
+    "locale": "ja-JP",
+    "wayfinding_system": "Japanese road and pedestrian signage",
+    "primary_typeface": "Noto Sans JP",
+    "display_typeface": "Noto Sans JP",
+    "zone_typeface": "Noto Sans JP",
+    "fallback_typeface": "IBM Plex Sans JP",
+    "typeface_license_note": "Noto Sans JP and IBM Plex Sans JP are SIL OFL; a specific municipal wayfinding typeface was not verified."
+  },
+  "lighting": {
+    "_sources": [
+      "jis_z_9111_2022",
+      "production_convention"
+    ],
+    "technology": "LED",
+    "colour_temperature_k": 4000,
+    "allowed_colour_temperature_k": [
+      3000,
+      5000
+    ],
+    "exceptional_max_colour_temperature_k": 5000,
+    "minimum_cri_ra": 70,
+    "light_colour": "neutral_white"
+  },
+  "source_catalog": {
+    "tokyo_roadside_trees": {
+      "title": "Greening of Roads (roadside trees on metropolitan roads)",
+      "url": "https://www.kensetsu.metro.tokyo.lg.jp/english/jigyo/park/02.html",
+      "publisher": "Tokyo Metropolitan Government Bureau of Construction",
+      "retrieved": "2026-10-25",
+      "note": "Names ginkgo and tulip trees as representative roadside trees; 1,369 km of 2,238 km of metropolitan roads have roadside trees (April 2017)."
+    },
+    "mlit_road_structure": {
+      "title": "Roads in Japan: Road Structure Ordinance standards",
+      "url": "https://www.mlit.go.jp/road/road_e/r1_standard_3.html",
+      "publisher": "Ministry of Land, Infrastructure, Transport and Tourism",
+      "retrieved": "2026-10-25",
+      "note": "Sidewalk width above 3.5 m for high pedestrian volume, above 2 m otherwise."
+    },
+    "tokyo_road_structure_ordinance": {
+      "title": "Ordinance on Technical Standards for Road Structures on Metropolitan Roads (Ordinance No. 147, 2012)",
+      "url": "https://www.seisakukikaku.metro.tokyo.lg.jp/documents/d/seisakukikaku/2025-03-18-155200-042",
+      "publisher": "Tokyo Metropolitan Government",
+      "retrieved": "2026-10-25",
+      "note": "Search excerpt did not show width tables; used only as context for street-width priors."
+    },
+    "jis_z_9111_2022": {
+      "title": "JIS Z 9111:2022 Recommendation for roads lighting",
+      "url": "https://webdesk.jsa.or.jp/preview/pre_jis_z_09111_000_000_2022_e_ed10_ch.pdf",
+      "publisher": "Japanese Standards Association",
+      "retrieved": "2026-10-25",
+      "note": "Only the cover page was read; colour-temperature values are NOT taken from it."
+    },
+    "production_convention": {
+      "title": "PAC regional-profile production convention",
+      "url": null,
+      "publisher": "paris-after-collapse",
+      "note": "Clearly identified procedural defaults, derived from cited constraints and intended only for missing data."
+    },
+    "osm_highway": {
+      "title": "OpenStreetMap highway key",
+      "url": "https://wiki.openstreetmap.org/wiki/Key:highway",
+      "publisher": "OpenStreetMap contributors",
+      "license": "CC BY-SA 2.0",
+      "retrieved": "2026-10-25"
+    }
+  }
+}

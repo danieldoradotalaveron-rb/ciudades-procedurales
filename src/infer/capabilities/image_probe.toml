@@ -1,0 +1,41 @@
+[capability]
+name = "image_probe"
+description = "Vision plumbing check: report the orientation and the dominant tone of one image. Computable from the pixels, so a wrong answer is detectable; not used by any stage."
+system_prompt = "You are shown one image. Reply with a JSON object {orientation, mostly}. orientation: portrait if taller than wide, landscape if wider than tall, square otherwise. mostly: black if the image is mostly black, white if mostly white, mixed otherwise. No prose."
+requires_vision = true
+images_key = "images"
+context_selector = "input"
+semantic_validator = "image_probe_matches"
+
+[schemas]
+input = '''
+{"type":"object","required":["images"],"additionalProperties":false,"properties":{"images":{"type":"array","minItems":1,"maxItems":1,"items":{"type":"string","minLength":1}}}}
+'''
+output = '''
+{"type":"object","required":["orientation","mostly"],"additionalProperties":false,"properties":{"orientation":{"type":"string","enum":["portrait","landscape","square"]},"mostly":{"type":"string","enum":["black","white","mixed"]}}}
+'''
+
+[policy]
+max_retries = 2
+allow_remote_fallback = false
+
+[budget]
+max_input_tokens = 2048
+max_output_tokens = 128
+max_total_tokens = 2304
+max_cost_eur = 0.0
+max_seconds = 30.0
+
+[[models]]
+model = "qwen3.5:4b"
+backend = "ollama"
+remote = false
+vision = true
+reasoning_effort = "none"
+
+[[models]]
+model = "qwen3.5:9b"
+backend = "ollama"
+remote = false
+vision = true
+reasoning_effort = "none"

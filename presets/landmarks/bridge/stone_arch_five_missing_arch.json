@@ -1,0 +1,30 @@
+{
+ "_sources": [
+  "Generic production convention, no single survey; consulted 2026-10-25",
+  "Derived from preset stone_arch_five with a damage block; generic collapse conventions, no single event"
+ ],
+ "_notes": "Broken variant of stone_arch_five: the middle arch and the deck above it are gone, the slab lies fallen into the water, the neighbouring deck droops. Piers keep min z at -pier_depth_m (documented bridge exception to min z == 0); size is unchanged.",
+ "_expected": {
+  "width_m": 120.0,
+  "height_m": 9.0
+ },
+ "bridge_type": "arch",
+ "length_m": 120.0,
+ "deck_width_m": 12.0,
+ "deck_height_m": 9.0,
+ "deck_thickness_m": 1.2,
+ "arch_count": 5,
+ "arch_rise_m": 4.0,
+ "pier_thickness_m": 3.0,
+ "material": "bridge_stone",
+ "damage": {
+  "gaps": [
+   {
+    "at": 0.5,
+    "width_m": 21.0
+   }
+  ],
+  "deck_tilt_deg": 10.0,
+  "collapsed_span": true
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "_sources": [
+  "Generic composition; no single source (consulted 2026-10-25)."
+ ],
+ "_notes": "Convention only: a low wide basin with a square plinth, an obelisk rotated 45 degrees and four corner dolphins as capsules. Dimensions are plausible production values.",
+ "_expected": {
+  "width_m": 12.0,
+  "height_m": 8.5
+ },
+ "material": "fountain_granite",
+ "reference_size_m": [
+  1,
+  1,
+  1
+ ],
+ "sculpture_size_m": [
+  1,
+  1,
+  1
+ ],
+ "basin": {
+  "diameter_m": 12.0,
+  "height_m": 0.7,
+  "rim_m": 0.3,
+  "floor_thickness_m": 0.2,
+  "pedestal_diameter_m": 3.0
+ },
+ "bodies": [
+  {
+   "shape": "rounded_box",
+   "size": [
+    1.2,
+    1.2,
+    0.9
+   ],
+   "position": [
+    0,
+    0,
+    1.4
+   ],
+   "yaw_deg": 45,
+   "round_m": 0.1
+  },
+  {
+   "shape": "rounded_box",
+   "size": [
+    0.6,
+    0.6,
+    3.4
+   ],
+   "position": [
+    0,
+    0,
+    4.8
+   ],
+   "yaw_deg": 45,
+   "round_m": 0.05
+  },
+  {
+   "shape": "capsule",
+   "size": [
+    0.12
+   ],
+   "start": [
+    0,
+    0,
+    8.0
+   ],
+   "end": [
+    0,
+    0,
+    8.4
+   ],
+   "position": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "shape": "capsule",
+   "size": [
+    0.35
+   ],
+   "position": [
+    1.6,
+    1.6,
+    0.9
+   ],
+   "start": [
+    0,
+    0,
+    0
+   ],
+   "end": [
+    0.5,
+    0.5,
+    1.6
+   ],
+   "mirror_x": true
+  },
+  {
+   "shape": "capsule",
+   "size": [
+    0.35
+   ],
+   "position": [
+    1.6,
+    -1.6,
+    0.9
+   ],
+   "start": [
+    0,
+    0,
+    0
+   ],
+   "end": [
+    0.5,
+    -0.5,
+    1.6
+   ],
+   "mirror_x": true
+  }
+ ]
+}

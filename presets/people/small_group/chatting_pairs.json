@@ -1,0 +1,35 @@
+{
+ "_sources": [
+  "Authored convention for a muted, melancholic tone; counts, spacings and amplitudes are plausible ranges, not measurements of any place."
+ ],
+ "_notes": "Loose pairs and trios talking, more space between members. Ranges are resolved with the seed; every place-specific value comes from the region passed to build().",
+ "seed": 101,
+ "params": {
+  "groups": {
+   "range": [
+    3,
+    6
+   ],
+   "int": true
+  },
+  "group_size": [
+   2,
+   3
+  ],
+  "radius_m": {
+   "range": [
+    1.5,
+    2.2
+   ]
+  },
+  "palette": "faded_blue",
+  "behaviour_mix": {
+   "wait": 2,
+   "wander": 2
+  },
+  "accessories": {
+   "bag": 0.4,
+   "hat": 0.2
+  }
+ }
+}

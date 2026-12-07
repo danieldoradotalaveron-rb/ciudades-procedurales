@@ -1,0 +1,37 @@
+{
+ "_sources": [
+  "Authored convention for a muted, melancholic tone; counts, spacings and amplitudes are plausible ranges, not measurements of any place."
+ ],
+ "_notes": "Guards holding posts with little motion. Ranges are resolved with the seed; every place-specific value comes from the region passed to build().",
+ "seed": 101,
+ "params": {
+  "count": {
+   "range": [
+    3,
+    6
+   ],
+   "int": true
+  },
+  "spacing_m": {
+   "range": [
+    4,
+    8
+   ]
+  },
+  "behaviour_mix": {
+   "stand": 3,
+   "wait": 3,
+   "walk": 1
+  },
+  "amp_m": [
+   1.0,
+   3.0
+  ],
+  "palette": "soot",
+  "accessories": {
+   "vest": 0.7,
+   "helmet": 0.7,
+   "torch": 0.5
+  }
+ }
+}

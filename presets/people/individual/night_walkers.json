@@ -1,0 +1,36 @@
+{
+ "_sources": [
+  "Authored convention for a muted, melancholic tone; counts, spacings and amplitudes are plausible ranges, not measurements of any place."
+ ],
+ "_notes": "Few walkers at night, some with a lantern; low-contrast clothing. Ranges are resolved with the seed; every place-specific value comes from the region passed to build().",
+ "seed": 102,
+ "params": {
+  "count": {
+   "range": [
+    2,
+    5
+   ],
+   "int": true
+  },
+  "spacing_m": {
+   "range": [
+    5,
+    9
+   ]
+  },
+  "palette": "soot",
+  "behaviour_mix": {
+   "walk": 3,
+   "wait": 1
+  },
+  "amp_m": [
+   3.0,
+   8.0
+  ],
+  "accessories": {
+   "lantern": 0.4,
+   "hat": 0.4,
+   "umbrella": 0.2
+  }
+ }
+}

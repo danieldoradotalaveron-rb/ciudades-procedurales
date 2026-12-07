@@ -1,0 +1,8 @@
+[new] exit=2 0.3s gpu=0.0s peak=5504MiB calls=0
+[fetch] exit=0 222.1s gpu=18.3s peak=9247MiB calls=91
+[layout] exit=0 80.6s gpu=12.2s peak=2456MiB calls=0
+[validate] exit=0 0.4s gpu=0.0s peak=2049MiB calls=0
+[new] exit=0 24.4s gpu=1.1s peak=4098MiB calls=0
+[fetch] exit=0 186.5s gpu=13.2s peak=2912MiB calls=0
+[layout] exit=0 39.9s gpu=6.7s peak=2151MiB calls=0
+[validate] exit=0 0.5s gpu=0.0s peak=2140MiB calls=0

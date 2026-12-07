@@ -1,0 +1,52 @@
+{
+  "_description": "A slow closed circuit with a swell in the middle: the camera sways, sinks a little and returns to where it began.",
+  "_notes": "Catmull-Rom spline, 4 keys, closed: the last key flows into the first at t = 1 so the loop is exact. Keys are absolute (bearing from north, distance and height over the terrain at the camera), written for a camera.from of 200 degrees / 900 m / 140 m height; shift the bearings to your base bearing and keep +/-8 degrees. DATA: patch for scene.json::camera.rig (src/core/camera_rigs.py). `_loop` says how the 15 s loop closes: 'loop' = ease loop (there and back), 'closed' = closed spline.",
+  "_suits": [
+    "single landmark",
+    "central mass",
+    "any silhouette with the subject near the centre"
+  ],
+  "_warnings": [
+    "Keys are not relative to camera.from: set bearing_deg near it or the first frame jumps from the base pose.",
+    "Bearings must stay inside geo.half_angle_deg of the wedge centre (about +/-15 degrees around 200 for the usual 19)."
+  ],
+  "_loop": "closed",
+  "rig": {
+    "use": "spline",
+    "closed": true,
+    "keys": [
+      {
+        "t": 0.0,
+        "bearing_deg": 200,
+        "distance_m": 900,
+        "height_m": 140,
+        "aim_z_m": 40
+      },
+      {
+        "t": 0.25,
+        "bearing_deg": 207,
+        "distance_m": 820,
+        "height_m": 115,
+        "aim_z_m": 40
+      },
+      {
+        "t": 0.5,
+        "bearing_deg": 200,
+        "distance_m": 740,
+        "height_m": 90,
+        "aim_z_m": 42
+      },
+      {
+        "t": 0.75,
+        "bearing_deg": 193,
+        "distance_m": 820,
+        "height_m": 115,
+        "aim_z_m": 40
+      }
+    ],
+    "shake": {
+      "pos_m": 0.1,
+      "ang_deg": 0.05
+    }
+  }
+}

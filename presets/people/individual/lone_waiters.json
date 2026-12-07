@@ -1,0 +1,32 @@
+{
+ "_sources": [
+  "Authored convention for a muted, melancholic tone; counts, spacings and amplitudes are plausible ranges, not measurements of any place."
+ ],
+ "_notes": "People standing or pacing apart, each in their own space. Ranges are resolved with the seed; every place-specific value comes from the region passed to build().",
+ "seed": 100,
+ "params": {
+  "count": {
+   "range": [
+    4,
+    8
+   ],
+   "int": true
+  },
+  "spacing_m": {
+   "range": [
+    3,
+    5
+   ]
+  },
+  "palette": "ash",
+  "behaviour_mix": {
+   "wait": 4,
+   "wander": 1
+  },
+  "accessories": {
+   "bag": 0.3,
+   "hat": 0.2,
+   "scarf": 0.2
+  }
+ }
+}

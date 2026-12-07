@@ -1,0 +1,11 @@
+{
+  "_description": "Nothing is left standing above the second floor: grey ground, chimneys of smoke and the horizon very far away.",
+  "_notes": "Near total destruction (collapsed + lost floors = 0.95). Only for silhouettes that are mostly sky or ground; the OSM city turns into a rubble field. DATA for scene.json::city_style.damage (src/architecture/city_style.py building_damage): collapsed_share (0..1, low broken stump), lost_floors_share (0..1, top floors missing; collapsed_share + lost_floors_share must stay <= 1), max_lost_floors (>=1), gutted_share (0..1, blown facades). Decided per building from the scene seed.",
+  "_severity": 8,
+  "damage": {
+    "collapsed_share": 0.8,
+    "lost_floors_share": 0.15,
+    "max_lost_floors": 6,
+    "gutted_share": 0.7
+  }
+}

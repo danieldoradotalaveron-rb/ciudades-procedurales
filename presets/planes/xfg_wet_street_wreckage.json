@@ -1,0 +1,87 @@
+{
+  "_description": "Rain puddles, oil sheen and toppled bollards on the near road, as if the rain had just stopped.",
+  "_plane": "xfg",
+  "_notes": "Puddles are flat reflectors; keep them on roads. The few lying bollards give a leading line towards the focus.",
+  "details": [
+    {
+      "generator": "stain_puddle",
+      "preset": {
+        "choice": [
+          "rain_puddle",
+          "oil_sheen"
+        ]
+      },
+      "count": [
+        6,
+        12
+      ],
+      "on": "road",
+      "scale": [
+        1.5,
+        3.0
+      ],
+      "spacing_m": {
+        "range": [
+          2,
+          4
+        ]
+      }
+    },
+    {
+      "generator": "street_furniture_down",
+      "preset": {
+        "choice": [
+          "bollards_row",
+          "stone_bollards_broken",
+          "sign_post_fallen"
+        ]
+      },
+      "count": [
+        1,
+        3
+      ],
+      "on": "road",
+      "scale": [
+        0.9,
+        1.2
+      ],
+      "spacing_m": {
+        "range": [
+          10,
+          16
+        ]
+      }
+    },
+    {
+      "generator": "rubble_heap",
+      "preset": "scattered_street_debris",
+      "count": [
+        2,
+        5
+      ],
+      "on": "open",
+      "scale": [
+        0.6,
+        1.1
+      ],
+      "spacing_m": {
+        "range": [
+          4,
+          6
+        ]
+      }
+    }
+  ],
+  "pair_atmosphere": {
+    "choice": [
+      "rain_over_smoke",
+      "oil_pall"
+    ]
+  },
+  "pair_look": {
+    "choice": [
+      "storm",
+      "blue-night"
+    ]
+  }
+}

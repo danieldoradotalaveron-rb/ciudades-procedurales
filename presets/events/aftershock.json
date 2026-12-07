@@ -1,0 +1,108 @@
+{
+  "_description": "A tremor: the camera shudders and a pulse of dust glints in the light.",
+  "_notes": "Camera kick works today in camera.drama.kicks (see kicks()). Waits for A14: the falling-dust particles and the sub-bass rumble.",
+  "type": "flash",
+  "params": {
+    "dur_s": [
+      1.2,
+      2.2
+    ]
+  },
+  "envelope": {
+    "attack_s": [
+      0.03,
+      0.08
+    ],
+    "decay_s": [
+      0.8,
+      1.6
+    ],
+    "peak": [
+      0.3,
+      0.6
+    ],
+    "shape": "exp",
+    "flicker": [
+      0.0,
+      0.15
+    ]
+  },
+  "camera_kick": {
+    "pos_m": [
+      0.5,
+      1.0
+    ],
+    "ang_deg": [
+      0.3,
+      0.7
+    ],
+    "decay_s": [
+      0.7,
+      1.2
+    ],
+    "hz": [
+      6.0,
+      9.0
+    ]
+  },
+  "sound": {
+    "description": "Low sub-bass swell with creaking of beams and small debris pattering.",
+    "layers": [
+      "sub_rumble",
+      "creak",
+      "debris_patter"
+    ],
+    "gain_db": [
+      -10.0,
+      -5.0
+    ],
+    "delay_s": [
+      0.0,
+      0.0
+    ]
+  },
+  "footprint": {
+    "radius_m": [
+      0.0,
+      0.0
+    ],
+    "height_m": [
+      0.0,
+      0.0
+    ],
+    "screen": "full",
+    "light": "neutral"
+  },
+  "place": {
+    "band": "mid",
+    "on": "any",
+    "distance_m": [
+      100,
+      600
+    ],
+    "see_height_m": 10.0,
+    "visible": false,
+    "text": false
+  },
+  "events": [
+    {
+      "name": "tremor",
+      "type": "flash",
+      "offset_s": 0.0,
+      "fields": {
+        "dur_s": [
+          0.2,
+          0.4
+        ],
+        "amp": [
+          0.03,
+          0.07
+        ]
+      }
+    }
+  ],
+  "pending": [
+    "fx: falling dust particles (needs a registered type)",
+    "sound: sub rumble"
+  ]
+}

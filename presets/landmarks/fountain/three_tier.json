@@ -1,0 +1,96 @@
+{
+ "_sources": [
+  "Generic composition; no single source (consulted 2026-10-25)."
+ ],
+ "_notes": "Convention only: a round basin carrying three stacked bowls of decreasing radius, topped by a finial sphere and four spouting heads at the lowest bowl. Dimensions are plausible production values, not a survey.",
+ "_expected": {
+  "width_m": 16.0,
+  "height_m": 7.8
+ },
+ "material": "fountain_stone",
+ "reference_size_m": [
+  1,
+  1,
+  1
+ ],
+ "sculpture_size_m": [
+  1,
+  1,
+  1
+ ],
+ "basin": {
+  "diameter_m": 16.0,
+  "height_m": 0.9,
+  "rim_m": 0.4,
+  "floor_thickness_m": 0.2,
+  "pedestal_diameter_m": 2.4
+ },
+ "tiers": [
+  {
+   "radius_m": 4.2,
+   "height_m": 2.2
+  },
+  {
+   "radius_m": 2.7,
+   "height_m": 2.0
+  },
+  {
+   "radius_m": 1.5,
+   "height_m": 1.8
+  }
+ ],
+ "bodies": [
+  {
+   "shape": "sphere",
+   "size": [
+    0.5
+   ],
+   "position": [
+    0,
+    0,
+    7.3
+   ]
+  },
+  {
+   "shape": "ellipsoid",
+   "size": [
+    0.35,
+    0.35,
+    0.9
+   ],
+   "position": [
+    3.2,
+    0,
+    3.5
+   ],
+   "yaw_deg": 0,
+   "mirror_x": true
+  },
+  {
+   "shape": "ellipsoid",
+   "size": [
+    0.35,
+    0.35,
+    0.9
+   ],
+   "position": [
+    0,
+    3.2,
+    3.5
+   ]
+  },
+  {
+   "shape": "ellipsoid",
+   "size": [
+    0.35,
+    0.35,
+    0.9
+   ],
+   "position": [
+    0,
+    -3.2,
+    3.5
+   ]
+  }
+ ]
+}

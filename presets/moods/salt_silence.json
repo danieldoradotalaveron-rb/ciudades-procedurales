@@ -1,0 +1,26 @@
+{
+  "_description": "Pale salt mist over a levelled plain: a long walk away, dead trees and a slow turn round the one thing still standing.",
+  "_notes": "Orbit arc must stay inside geo.half_angle_deg; works best with a hero landmark that survives. A mood binds one choice of look, atmosphere, damage, camera, plane recipes and events; `cli mood <slug> salt_silence` writes it into a scene as one merge patch.",
+  "_palette": "Pale grey-white, almost no colour, soft horizon. Quiet in the way after an event is quiet.",
+  "look": "mist",
+  "atmosphere": "salt_mist",
+  "damage": "levelled",
+  "camera": "slow_orbit",
+  "planes": {
+    "extreme_foreground": "xfg_scattered_belongings",
+    "foreground": "fg_exodus_road",
+    "midground": "mid_vigil_square",
+    "background": "bg_dead_grove",
+    "far": "far_birds_and_siren"
+  },
+  "events": [
+    {
+      "recipe": "birds_takeoff",
+      "t_frac": 0.25
+    },
+    {
+      "recipe": "distant_siren",
+      "t_frac": 0.7
+    }
+  ]
+}

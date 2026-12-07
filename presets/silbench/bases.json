@@ -1,0 +1,4 @@
+{
+  "_description": "Scenes with local OSM data the bench builds on (scenes/<slug>/data is linked, never copied or written). The bench picks one per sequence by a hash of its id. Create more with `cli new` + `cli fetch`.",
+  "bases": ["smoke-barcelona", "smoke-lisbon", "smoke-new-york", "smoke-tokyo"]
+}

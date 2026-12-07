@@ -1,0 +1,23 @@
+{
+  "_description": "A sideways drift that lets the foreground slide against the skyline, parallax as a form of grief.",
+  "_notes": "Slides 60 m to the side (keeping the aim) and back with ease loop; foreground details move much more than the background, which sells depth. DATA: patch for scene.json::camera.rig (src/core/camera_rigs.py). `_loop` says how the 15 s loop closes: 'loop' = ease loop (there and back), 'closed' = closed spline.",
+  "_suits": [
+    "wide skyline",
+    "layered silhouettes with foreground rubble",
+    "long horizontal masses"
+  ],
+  "_warnings": [
+    "Lateral motion exposes the sides of the wedge at 60 m only if geo.half_angle_deg is under ~10.",
+    "Foreground (xfg) details sliding fast can look nervous: keep lateral under 80 m."
+  ],
+  "_loop": "loop",
+  "rig": {
+    "use": "move",
+    "lateral_m": 60,
+    "ease": "loop",
+    "shake": {
+      "pos_m": 0.08,
+      "ang_deg": 0.04
+    }
+  }
+}

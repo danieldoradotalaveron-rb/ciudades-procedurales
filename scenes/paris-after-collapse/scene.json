@@ -1,0 +1,853 @@
+{
+  "seed": 1830,
+  "place": {
+    "name": "Paris, Champ de Mars",
+    "comment": "Local frame origin: centre of the Eiffel Tower base. Relief: smooth model of the hills seen from the Montparnasse axis, river corridor carved from the OSM water polygons (quays ~4.5 m above the water, the channel below it). detail_region is aligned to the coarse terrain grid so its cells butt against the dense ground mesh.",
+    "origin": {"lat": 48.85837, "lon": 2.29448},
+    "relief": {
+      "type": "analytic",
+      "base_m": 5.0,
+      "bumps": [
+        {"name": "Trocadero / Chaillot", "x": -650.0, "y": 560.0, "sigma_m": 520.0, "h_m": 33.0},
+        {"name": "Passy", "x": -1700.0, "y": 500.0, "sigma_m": 700.0, "h_m": 26.0},
+        {"name": "Montparnasse / Vaugirard ridge", "x": 1700.0, "y": -1900.0, "sigma_m": 1150.0, "h_m": 24.0},
+        {"name": "7e towards Invalides", "x": 2600.0, "y": -300.0, "sigma_m": 1200.0, "h_m": 10.0},
+        {"name": "Montmartre (far right, barely in frame)", "x": 1800.0, "y": 4200.0, "sigma_m": 900.0, "h_m": 30.0}
+      ],
+      "river": {
+        "corridor_m": 200.0,
+        "flatten": 0.9,
+        "bank_m": 4.5,
+        "channel_dip_m": 9.0,
+        "channel_m": 30.0,
+        "grid": {"x0": -8000.0, "y0": -2400.0, "w_m": 11200.0, "h_m": 10800.0, "res_m": 10.0}
+      }
+    },
+    "terrain_grid": {"x0": -8000.0, "y0": -2200.0, "x1": 3000.0, "y1": 8000.0, "step_m": 60.0},
+    "detail_region": [-440.0, -640.0, 760.0, 500.0],
+    "surface_parks": ["Champ de Mars"],
+    "osm": {
+      "landmarks": [
+        "way(5013364);",
+        "way[\"name\"=\"Palais de Chaillot\"](48.85,2.27,48.87,2.30);",
+        "way[\"name\"=\"École Militaire\"](48.84,2.29,48.86,2.32);",
+        "way[\"name\"=\"Tour Montparnasse\"](48.83,2.31,48.85,2.33);",
+        "way[\"name\"~\"Pont d'Iéna\"](48.855,2.285,48.865,2.300);"
+      ]
+    }
+  },
+  "timeline": [
+    {"id": "flash_0", "type": "flash", "t_s": 0.55, "dur_s": 0.28, "amp": 0.42,
+     "comment": "far detonation: cool light under the cloud deck"},
+    {"id": "flare", "type": "flare", "t_s": 3.0, "rise_s": 1.4, "end_s": 7.4, "launch": [37.0, -100.0, 7.5],
+     "comment": "red parachute flare from the Champ de Mars"},
+    {"id": "wave", "type": "blackout_wave", "t_s": 5.6, "dur_s": 1.4, "end_s": 7.0, "from_m": 3200.0,
+     "return_s": {"event": "blast_1"}, "residual": 0.35, "flicker": 0.1,
+     "comment": "street by street the windows go dark, closing in on the tower; a third come back with the blast"},
+    {"id": "tower_fail", "type": "landmark_lights_fail", "t_s": 7.0, "stutter_end_s": 7.55, "dark_end_s": 8.15,
+     "return_s": {"event": "blast_1"}, "residual": 0.5},
+    {"id": "blast_1", "type": "explosion", "t_s": 8.6, "at": {"xy": [-135, 465]},
+     "flash": {"dur_s": 0.55, "amp": 0.7}, "light": {"decay_s": 0.16, "end_after_s": 0.8},
+     "comment": "gas explosion on the right bank (Quai / Av. de New York)"},
+    {"id": "gas", "type": "teargas_volley", "times_s": [3.2, 7.8, 11.4]},
+    {"id": "charges", "type": "police_charges", "at": [[4.2, 0], [10.1, 1], [6.4, 2]]},
+    {"id": "molotovs", "type": "molotov_throws", "at": [[2.3, 0], [5.7, 1], [9.6, 0], [12.7, 2]]}
+  ],
+  "city_style": {
+    "comment": "Haussmann blocks: limestone, 4.6 m ground floor then 3.25 m, balcony bands on the 2nd and 5th floors, zinc mansards, 5-7 storeys.",
+    "facade": {"colour_a": [0.52, 0.47, 0.39], "colour_b": [0.64, 0.60, 0.52], "ground_floor_m": 4.6, "floor_m": 3.25,
+               "window_pitch_m": [2.55, 0.5], "band_floors": [2.0, 5.0], "band_every": 0},
+    "roof": {"style": "mansard", "max_m": 4.5, "height_frac": 0.22},
+    "heights": {"mode": "choice", "values": [17.5, 19.0, 20.5, 22.0, 23.5, 25.0], "p": [0.1, 0.18, 0.27, 0.25, 0.12, 0.08],
+                "jitter_m": 0.8},
+    "levels": {"floor_m": 3.2, "extra_m": 1.5}
+  },
+  "landmarks": [
+    {"id": "tower", "type": "eiffel", "at": {"xy": [0.0, 0.0]}, "role": "hero",
+     "replaces_osm": {"ids": [5013364], "names_contain": ["Eiffel"]}}
+  ],
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "frames": 450,
+    "supersample": 2,
+    "volumetric_scale": 0.5,
+    "hero_frame": 449,
+    "pixel_scale": 2,
+    "loop_blend_frames": 42,
+    "loops": 3,
+    "instagram": {
+      "comment": "Encode-time delivery for Reels and Stories (src/validation/ig_prep.py). Same 1080x1920 45 s file for both; Stories cut on the 15 s language seams. PNGs stay unprepped.",
+      "enabled": true,
+      "crf": 13,
+      "preset": "slow",
+      "tune": "film",
+      "deblock": "-1,-1",
+      "maxrate": "16M",
+      "bufsize": "24M",
+      "gop": 15,
+      "profile": "high",
+      "level": "4.2",
+      "audio_bitrate": "256k",
+      "chroma_qp_offset": -2,
+      "black_floor": 10,
+      "black_toe": 36,
+      "chroma_gain_dark": 0.12,
+      "chroma_dark_luma": 40,
+      "chroma_gain_accent": 0.10,
+      "chroma_bleed_mix": 0.45,
+      "green_min": 170,
+      "white_min": 205,
+      "white_spread": 36,
+      "dilate_margin": 16,
+      "dilate_dest_max": 90,
+      "dilate_flat_tol": 8,
+      "unsharp_amount": 0.5,
+      "unsharp_radius": 1,
+      "unsharp_threshold": 2,
+      "unsharp_clamp": 14,
+      "luma_floor": 8,
+      "grain_lsb": 1.0,
+      "grain_dark": 0.2,
+      "grain_flat": 1.5,
+      "reel_crf": 12,
+      "reel_maxrate": "20M",
+      "reel_bufsize": "30M",
+      "reel_unsharp": 0.15,
+      "cover_quality": 95,
+      "preview_frame": 300
+    }
+  },
+  "camera": {
+    "comment": "Elevated viewpoint ~1050 m SE of the tower (15e, Suffren / La Motte-Picquet), slightly west of the Montparnasse axis so Pont d'Iena shows through the lower arch. Long lens (30 deg vertical). camera.drama replaces the old closed circle (loop_radius_m, used only when drama is absent/disabled) with a loop-periodic 3D path: every move is a harmonic of 1/15 Hz (k 1..3), the handheld shake uses k 7..23, the two kicks are windowed inside the loop, and every term is zero at t = 0 so camera_state(cfg, 0) - the pose the camera-relative placements were authored against - is unchanged. The aim orbits a pivot on the tower (the pivot keeps its t = 0 screen position) and yaw_deg / pitch_deg / roll_deg drift on top. Amplitudes were scaled by the projection check (tower tip + feet, statue, rave, horizon sprites in frame; tower feet above the text block for the whole loop).",
+    "lat": 48.85101,
+    "lon": 2.30354,
+    "height_m": 200.0,
+    "look_at_lat": 48.85837,
+    "look_at_lon": 2.29448,
+    "pitch_deg": -7.2,
+    "yaw_offset_deg": 0.0,
+    "vfov_deg": 30.0,
+    "dolly_m": 0.0,
+    "lateral_m": 0.0,
+    "lift_m": 0.0,
+    "ease": "smoothstep",
+    "near": 2.0,
+    "far": 14000.0,
+    "loop_radius_m": 22.0,
+    "drama": {
+      "enabled": true,
+      "pivot": [0.0, 0.0, 150.0],
+      "dolly_m": 7.0,
+      "crane_m": 25.0,
+      "lateral_m": 45.0,
+      "yaw_deg": 2.1,
+      "pitch_deg": 0.3,
+      "roll_deg": 0.8,
+      "shake": {"pos_m": 0.15, "ang_deg": 0.08},
+      "kicks": [
+        {"name": "explosion", "t_s": {"event": "blast_1"}, "pos_m": 0.9, "ang_deg": 0.6, "decay_s": 0.8, "hz": 5.5},
+        {"name": "hero pass", "t_s": 13.57, "pos_m": 0.4, "ang_deg": 0.25, "decay_s": 0.5, "hz": 7.0}
+      ]
+    }
+  },
+  "geo": {
+    "wedge_target": "origin",
+    "half_angle_deg": 19.0,
+    "far_m": 9500.0,
+    "detail_m": 4200.0
+  },
+  "atmosphere": {
+    "haze_density": 0.000105,
+    "haze_height_falloff": 0.0035,
+    "haze_color": [
+      0.040,
+      0.036,
+      0.050
+    ],
+    "sky_zenith": [
+      0.004,
+      0.0045,
+      0.011
+    ],
+    "sky_horizon": [
+      0.046,
+      0.031,
+      0.027
+    ],
+    "ash_density": 0.35,
+    "ember_density": 1.2
+  },
+  "fires": {
+    "global_intensity": 0.86,
+    "large": [
+      {
+        "name": "Champ de Mars west edge / Quai Branly (LEFT signature column)",
+        "x": -53,
+        "y": -116,
+        "radius": 62,
+        "height": 55,
+        "intensity": 1.3,
+        "speed": 0.32,
+        "plume": "left_profile",
+        "plume_strength": 1.0
+      },
+      {
+        "name": "Passy / 16e beyond the river (RIGHT signature column)",
+        "x": -361,
+        "y": 786,
+        "radius": 80,
+        "height": 60,
+        "intensity": 1.1,
+        "speed": 0.28,
+        "plume": "right_profile",
+        "plume_strength": 1.0
+      },
+      {
+        "name": "Trocadero gardens (backlight behind the tower)",
+        "x": -391,
+        "y": 520,
+        "radius": 70,
+        "height": 50,
+        "intensity": 1.35,
+        "speed": 0.35,
+        "plume": "plain",
+        "plume_strength": 0.75
+      },
+      {
+        "name": "Burning stage / barricade on the Champ de Mars (near, lower right)",
+        "x": 310,
+        "y": -290,
+        "radius": 16,
+        "height": 22,
+        "intensity": 1.0,
+        "speed": 0.6,
+        "grow_start_s": 2.0,
+        "grow_end_s": 5.0,
+        "plume": "plain",
+        "plume_strength": 0.25,
+        "billboard_flames": true
+      },
+      {
+        "name": "Gas explosion, right bank (Quai / Av. de New York) at 8.6 s",
+        "at": {"event": "blast_1"},
+        "radius": 48,
+        "height": 75,
+        "intensity": 1.25,
+        "speed": 0.5,
+        "grow_start_s": {"event": "blast_1"},
+        "grow_end_s": {"event": "blast_1", "plus_s": 0.5},
+        "plume": "plain",
+        "plume_strength": 1.1,
+        "event": "explosion",
+        "decay_start_s": 12.0,
+        "decay_end_s": 14.6
+      }
+    ],
+    "medium_count": 14,
+    "small_count": 46,
+    "exclude_zones": [
+      [
+        -251,
+        255,
+        150
+      ]
+    ]
+  },
+  "smoke": {
+    "density": 1.0,
+    "wind": [
+      -0.5,
+      0.85
+    ],
+    "wind_speed": 1.6,
+    "profile_start_s": 6.4,
+    "profile_peak_s": 8.0,
+    "profile_end_s": 9.8,
+    "profile_strength": 0.85
+  },
+  "drones": {
+    "A": {
+      "depth": "far",
+      "start": [
+        900,
+        2600,
+        420
+      ],
+      "end": [
+        -500,
+        2900,
+        445
+      ],
+      "t0": 1.4,
+      "t1": 15.0,
+      "nav_light": true,
+      "searchlight": false,
+      "pts": [[1.4, 0.88, 0.19, 2700], [15.0, 0.58, 0.17, 2750]],
+      "size": 2.4,
+      "seed": 0.13
+    },
+    "B": {
+      "depth": "mid",
+      "start": [
+        420,
+        220,
+        210
+      ],
+      "end": [
+        -260,
+        60,
+        240
+      ],
+      "t0": 5.5,
+      "t1": 15.0,
+      "nav_light": true,
+      "searchlight": true,
+      "search_target_start": [
+        -120,
+        120,
+        0
+      ],
+      "search_target_bridge": [
+        -40,
+        300,
+        8
+      ],
+      "bridge_sweep_s": [
+        10.2,
+        11.6
+      ],
+      "pts": [[5.4, 0.82, 0.37, 2150], [9.6, 0.665, 0.345, 2250], [15.0, 0.62, 0.34, 2270]],
+      "size": 7.5,
+      "seed": 0.57,
+      "sound": true
+    },
+    "C": {
+      "depth": "near",
+      "start": [
+        -140,
+        -1150,
+        165
+      ],
+      "end": [
+        95,
+        -1010,
+        158
+      ],
+      "t0": 8.5,
+      "t1": 15.0,
+      "nav_light": true,
+      "searchlight": false,
+      "pts": [[8.4, 0.76, 0.6, 430], [15.0, 0.6, 0.63, 405]],
+      "size": 2.0,
+      "seed": 0.91,
+      "sound": true
+    },
+    "sweep": {
+      "comment": "Searchlight drone target: slow sweep over the Champ de Mars / Quai Branly, then across the crowd layer's bridge gap (Pont d'Iena) between bridge_cross_s.",
+      "centre": [-80.0, -40.0, 5.0],
+      "amp": [90.0, 60.0],
+      "rate": [0.35, 0.27],
+      "phase": [0.0, 0.0],
+      "bridge_cross_s": [10.2, 11.7],
+      "approach_s": 1.2,
+      "cross_m": 44.0,
+      "deck_z_m": 7.6
+    }
+  },
+  "crowds": {
+    "convoy": {"path": [[330.0, -660.0], [94.0, -433.0], [-120.0, -225.0]], "t0": 1.0, "t1": 13.5, "n": 6, "gap_m": 14.0},
+    "comment": "Group-based flow-field crowd on the Champ de Mars (src/crowds). The lower third is dark ground with distinct masses on it: near_groups / field_groups blue-noise group centres (camera side of the central police line at front_s_m / the occupied field beyond it), marches as spaced blocks (march_block_m + march_gap_m = period; walkers at period/15 s so the blocks advance one period per loop), a knot only at the point of contact with each wall (no_mans_land_m elsewhere), a loose ring round the statue, exclusion_zones [x, y, r] kept clear (statue, barricade fire, explosion, fire cores, press truck/barricades). The rave centre is read from rave.centre if present (else rave_default_centre); no agents within rave_clear_m, no torch / phone light within rave_light_clear_m. All motion is periodic over the 15 s loop.",
+    "density": 1.0,
+    "near_groups": 14,
+    "field_groups": 9,
+    "group_gap_m": 14.0,
+    "near_s0_m": 360.0,
+    "near_half_width_m": 102.0,
+    "front_s_m": 535.0,
+    "field_s1_m": 800.0,
+    "no_mans_land_m": 18.0,
+    "knot_scale": 1.0,
+    "march_scale": 1.0,
+    "march_block_m": 30.0,
+    "march_gap_m": 18.0,
+    "stream_scale": 1.0,
+    "runner_scale": 1.0,
+    "far_scale": 1.0,
+    "side_streets": 10,
+    "bridge_density": 0.3,
+    "torch_light_cell_m": 40.0,
+    "torch_light_min_torches": 12,
+    "torch_fraction": 0.2,
+    "phone_fraction": 0.12,
+    "projectiles_per_s": 25.0,
+    "falls_per_front": 12,
+    "statue_centre": [252.0, -356.0],
+    "statue_ring_agents": 110,
+    "statue_ring_r0_m": 33.0,
+    "statue_ring_r1_m": 45.0,
+    "rave_default_centre": [268.0, -336.0],
+    "rave_clear_m": 45.0,
+    "rave_light_clear_m": 70.0,
+    "exclusion_zones": [
+      [252.0, -356.0, 28.0],
+      [310.0, -290.0, 14.0],
+      [-135.0, 465.0, 48.0],
+      [-53.0, -116.0, 62.0],
+      [-361.0, 786.0, 80.0],
+      [-391.0, 520.0, 70.0],
+      [284.0, -298.0, 9.0],
+      [293.0, -265.0, 8.0],
+      [209.0, -243.0, 8.0],
+      [208.0, -380.0, 8.0]
+    ],
+    "bridge_gap_offset_m": 0.0,
+    "bridge_chain_extend_m": 0.0,
+    "comment_layout": "Where things are (src/crowds reads every place from here; a missing key means the feature is not built). arena: the open space's frame, origin at the Ecole Militaire end, u towards the tower point; s along u, l across (camera right). fronts: police lines in that frame (s_m defaults to front_s_m; facing u/-u/n/-n towards the protesters; front 0 is the main one). field_half_width_m: lateral extent of the field groups. streams / runner_corridors: [s, l] lines in the arena frame (from_ref / to_ref: s is an offset from that crowds key). marches: OSM streets chained by name, blocks on arc ranges (block_delta_m / gap_delta_m add to march_block_m / march_gap_m). bridge: the torch chains on the landmark way whose name contains osm_name_contains. far_masses: world-space LOD clusters.",
+    "arena": {"origin": [570.0, -700.0], "toward": [0.0, 0.0]},
+    "fronts": [
+      {"l_m": 0.0, "facing": "-u", "half_width_m": 52.0, "charge_s": 4.2, "gas_s": 3.2},
+      {"s_m": 482.0, "l_m": 88.0, "facing": "-n", "half_width_m": 22.0, "charge_s": 10.1, "gas_s": 7.8},
+      {"s_m": 487.0, "l_m": -92.0, "facing": "n", "half_width_m": 22.0, "charge_s": 6.4, "gas_s": 11.4}
+    ],
+    "field_half_width_m": 112.0,
+    "streams": [
+      {"from": [-10, -50.0], "from_ref": "near_s0_m", "to": [-24, -46.0], "to_ref": "front_s_m", "density": 0.5},
+      {"from": [-10, 48.0], "from_ref": "near_s0_m", "to": [-24, 44.0], "to_ref": "front_s_m", "density": 0.45},
+      {"from": [40, -62.0], "from_ref": "front_s_m", "to": [790.0, -66.0], "density": 0.4},
+      {"from": [40, 60.0], "from_ref": "front_s_m", "to": [790.0, 58.0], "density": 0.4}
+    ],
+    "runner_corridors": [
+      {"from": [455.0, 96.0], "to": [455.0, -96.0], "agents": 110},
+      {"from": [600.0, 100.0], "to": [700.0, -60.0], "agents": 80},
+      {"from": [760.0, -90.0], "to": [640.0, 60.0], "agents": 70}
+    ],
+    "marches": [
+      {"label": "Thomy Thierry", "osm_names": ["Allée Thomy Thierry"],
+       "comment": "the SW allee (left edge of the frame) marches towards the tower: lower stretch below front 2, upper stretch beyond it (front 2 sits across the allee; its no-man's-land cuts the column)",
+       "segments": [
+         {"label": "Thomy Thierry", "arc_m": [0.0, 460.0], "width_m": 8.0, "density": 0.8, "reverse": true, "torch_blocks": 0.4}
+       ]},
+      {"label": "Avenue Pierre Loti", "osm_names": ["Avenue Pierre Loti"],
+       "comment": "diagonal: camera side (marching up to the police / burning barricade) and field side",
+       "segments": [
+         {"label": "Avenue Pierre Loti (near)", "arc_m": [300.0, 500.0], "block_delta_m": -4, "width_m": 7.0, "density": 0.8, "reverse": true, "torch_blocks": 0.35},
+         {"label": "Avenue Pierre Loti (field)", "arc_m": [0.0, 240.0], "block_delta_m": -4, "width_m": 6.5, "density": 0.6, "reverse": true, "torch_blocks": 0.3}
+       ]},
+      {"label": "Avenue Anatole France", "osm_names": ["Avenue Anatole France"],
+       "segments": [
+         {"label": "Avenue Anatole France (near)", "arc_m": [300.0, 500.0], "gap_delta_m": 4, "width_m": 7.0, "density": 0.8, "reverse": true, "torch_blocks": 0.35},
+         {"label": "Avenue Anatole France (field)", "arc_m": [0.0, 240.0], "gap_delta_m": 4, "width_m": 6.5, "density": 0.6, "reverse": true, "torch_blocks": 0.3}
+       ]},
+      {"label": "Quai Jacques Chirac", "osm_names": ["Quai Jacques Chirac"],
+       "comment": "left bank quay west of the tower (LOD: far) - sparse blocks",
+       "segments": [
+         {"label": "Quai Jacques Chirac (LOD)", "arc_m": [0.0, 560.0], "block_m": 34.0, "gap_m": 24.0, "width_m": 10.0, "density": 0.14, "torch_blocks": 0.3, "scale": 1.4, "tint": 0.3}
+       ]}
+    ],
+    "bridge": {"osm_name_contains": "Iéna", "layer": "landmarks"},
+    "far_masses": [
+      {"comment": "Trocadero esplanade", "centre": [-640.0, 575.0], "radius_m": 75.0, "subclusters": 4, "agents": 460},
+      {"comment": "right-bank quays", "centre": [-520.0, 430.0], "radius_m": 55.0, "subclusters": 3, "agents": 260},
+      {"centre": [-110.0, 300.0], "radius_m": 40.0, "subclusters": 2, "agents": 150}
+    ]
+  },
+  "armour": {
+    "comment": "Dieselpunk armour column (src/armour): tanks on the far lane, armoured cars overtaking on the near lane of Avenue du General Margueritte (the transverse allee crossing the lower band of the frame at ~600 m). Vehicles are spaced speed*15 s apart so the column loops exactly.",
+    "enabled": true,
+    "road_names": [
+      "Avenue du Général Margueritte"
+    ],
+    "direction": -1,
+    "extend_before_m": 70.0,
+    "trim_before_m": 125.0,
+    "extend_after_m": 60.0,
+    "tank_speed_mps": 1.75,
+    "apc_speed_mps": 3.5,
+    "tank_lane_offset_m": -3.2,
+    "apc_lane_offset_m": 3.6,
+    "lane_clear_m": 7.5,
+    "debris_hit_s": 7.0,
+    "debris_path_fraction": 0.45,
+    "searchlight_centre_fraction": 0.52,
+    "searchlight_half_window_m": 45.0,
+    "fallback_path": [[225.7, -397.4], [334.8, -365.1], [376.1, -316.1]]
+  },
+  "dieselpunk": {
+    "comment": "Dieselpunk air layer (src/dieselpunk): EAST bombers / fighters and WEST gull-wings / flying wing crossing far behind the tower, a WEST surveillance airship holding over the Trocadero, faction banners on facades and poles. airship_spots = how many of the airship's two searchlights get a real spot slot (cap 4: drone B, airship, then the tank searchlights).",
+    "flights": [
+      "bomber_1",
+      "bomber_2",
+      "fighters",
+      "west_wing",
+      "flying_wing",
+      "airship"
+    ],
+    "scale": 1.0,
+    "airship_spots": 1,
+    "banners_east": 14,
+    "banners_west": 14,
+    "paths": {
+      "bomber_1": {
+        "kind": "east_bomber",
+        "faction": "east",
+        "seed": 0.21,
+        "rps": 14.0,
+        "pts": [[0.8, -0.26, 0.122, 1530], [9.4, 1.26, 0.112, 1560]],
+        "formation": [[0, 0, 0]],
+        "attitude": [0.01, 0.03],
+        "sound": {
+          "engines": 2,
+          "cyl": 9
+        }
+      },
+      "bomber_2": {
+        "kind": "east_bomber",
+        "faction": "east",
+        "seed": 0.58,
+        "rps": 13.0,
+        "pts": [[2.6, -0.24, 0.15, 1740], [12.0, 1.24, 0.138, 1760]],
+        "formation": [[0, 0, 0]],
+        "attitude": [-0.015, 0.03],
+        "sound": {
+          "engines": 2,
+          "cyl": 9
+        }
+      },
+      "fighters": {
+        "kind": "east_fighter",
+        "faction": "east",
+        "seed": 0.73,
+        "rps": 22.0,
+        "pts": [[3.8, -0.16, 0.222, 1250], [8.6, 1.16, 0.236, 1225]],
+        "formation": [[0, 0, 0], [-16.0, -13.0, -3.0], [-16.0, 13.0, -4.5]],
+        "attitude": [0.1, 0.02],
+        "sound": {
+          "engines": 3,
+          "cyl": 7,
+          "gain": 1.25
+        }
+      },
+      "west_wing": {
+        "kind": "west_gull",
+        "faction": "west",
+        "seed": 0.37,
+        "rps": 0.0,
+        "pts": [[9.8, 1.18, 0.225, 1010], [14.3, -0.18, 0.25, 860]],
+        "formation": [[0, 0, 0], [-22.0, -18.0, -3.5], [-22.0, 18.0, -5.0]],
+        "attitude": [-0.08, -0.02],
+        "sound": {
+          "jet": true
+        }
+      },
+      "flying_wing": {
+        "kind": "west_flying_wing",
+        "faction": "west",
+        "seed": 0.84,
+        "rps": 0.0,
+        "pts": [[11.3, 1.14, 0.15, 1100], [14.7, -0.14, 0.138, 1150]],
+        "formation": [[0, 0, 0]],
+        "attitude": [0.14, 0.0]
+      },
+      "airship": {
+        "kind": "airship",
+        "faction": "west",
+        "seed": 0.44,
+        "rps": 1.2,
+        "centre": [0.7, 0.178, 1750],
+        "drift": [0.016, 0.0035, 18.0],
+        "closed": true,
+        "attitude": [0.0, 0.0],
+        "searchlights": {
+          "comment": "(a) sweeps the Trocadero esplanade / Palais de Chaillot terraces, (b) the river between Pont d'Iena and the Passy bank; target x = cx + ax sin(t wx + px), y = cy + ay cos(t wy + py).",
+          "housings": [[24.0, 0.0, -11.0], [-10.0, 0.0, -10.5]],
+          "targets": [{"centre": [-520.0, 560.0, 30.0], "amp": [110.0, 90.0], "rate": [0.29, 0.23], "phase": [1.0, 0.0]}, {"centre": [-150.0, 330.0, 2.0], "amp": [140.0, 120.0], "rate": [0.21, 0.17], "phase": [2.5, 0.8]}],
+          "range_m": 1700.0,
+          "cone_deg": 4.5,
+          "colour": [1.0, 0.95, 0.85],
+          "gain": 2.2
+        }
+      }
+    },
+    "banners": {
+      "comment": "Facade clusters (count = max(min, banners_<faction> // div)): EAST around the Champ de Mars west-edge fire, WEST around the Passy fire, a few WEST around the Trocadero; pole banner pairs flanking the Champ de Mars axis (tower -> Ecole Militaire, SE).",
+      "clusters": [{"centre": [-53.0, -116.0], "r_min": 70, "r_max": 260, "faction": "east"}, {"centre": [-361.0, 786.0], "r_min": 90, "r_max": 320, "faction": "west"}, {"centre": [-520.0, 540.0], "r_min": 40, "r_max": 220, "faction": "west", "div": 4, "min": 3}],
+      "poles": {
+        "origin": [0.0, 0.0],
+        "axis": [0.72, -0.69],
+        "stations_m": [150.0, 260.0, 370.0, 480.0],
+        "offset_m": 78.0,
+        "jitter_m": 3.0,
+        "faction": "east",
+        "torn_scale": 0.6,
+        "height_m": 8.0,
+        "torn_height_m": 5.0
+      }
+    }
+  },
+  "rave": {
+    "comment": "Rave layer (src/rave): the resistance's hidden party - a small green-lit pocket in the tree-lined gravel strip of the northern Champ de Mars, back-right of the frame (x 0.71-0.91, y 0.77-0.82 over the loop, ~745 m, figures 4.4 art px), 160 m from the statue, 110 m from the barricade fire, 170 m behind the armour lane (which stays below it on screen, y > 0.87). centre [x, y] metres (local frame), yaw degrees = direction the stage faces (towards the camera), spot_mode 0 none / 1 one green cone (the 4th spot slot: drone B, airship, rave, then one tank searchlight). Crowd exclusion / torch cull radii live in crowds.rave_clear_m / rave_light_clear_m. Strobes (frames 56-57 / 112-113 / 232-233 / 281-282 / 337-338) are hard white flashes that light the trees and facades round the pocket.",
+    "enabled": true,
+    "centre": [248.0, -195.0],
+    "yaw_deg": -56.0,
+    "spot_mode": 1,
+    "floor_m": 15.0,
+    "beam_length_scale": 0.30,
+    "strobe_radius_m": 55.0,
+    "strobe_intensity": 5.1,
+    "dancers": 300,
+    "dogs": 14,
+    "heads": 2,
+    "beams_per_head": 6,
+    "tower_link": {
+      "comment": "Tower -> rave green link: emitter on the antenna tip (z = 328 m, geometry ends at 330 m) fires one green laser down to the rave; a rave head answers up to the tip. 128 BPM pulse, hit dots at both ends. platform = height above the tower base.",
+      "enabled": true,
+      "windows_s": [[2.34375, 4.6875], [9.375, 12.1875]],
+      "emitter_xy": [0.0, 0.0],
+      "platform": 328.0,
+      "width_m": 0.12,
+      "intensity": 1.18
+    }
+  },
+  "weather": {
+      "comment": "Weather layer (src/weather): light rain in the camera frame (FX kinds 43-45, only readable against lights), three loop-periodic lightning events at 4.45 / 11.85 / 13.6 s (bolt ribbon mat 86 behind the cloud deck, sky flash u_sky_flash, kind-2 point lights on 7 frames) and the press leaflet drift (kinds 46/47) seeded from the airship / flights. rain_light is the per-streak emissive, rain_strength scales streak density, leaflet counts per INTEGRATION.md.",
+      "enabled": true,
+      "rain_streaks": 2400,
+      "rain_splashes": 140,
+      "rain_light": 0.05,
+      "rain_strength": 1.0,
+      "rain_wind_mult": 2.5,
+      "leaflets_close": 2200,
+      "leaflets_landed": 2000,
+      "rain_splash_centre": [300.0, -300.0],
+      "rain_splash_spread_m": 38.0,
+      "lightning": {
+        "strikes": [{"name": "A", "t_s": 4.45, "dist_m": 3200.0, "lateral_m": -280.0, "kind": "strike", "main": true}, {"name": "B", "t_s": 11.85, "dist_m": 4700.0, "lateral_m": 330.0, "kind": "strike"}, {"name": "C", "t_s": 13.6, "dist_m": 5600.0, "lateral_m": 60.0, "kind": "flicker"}]
+      },
+      "leaflets": {
+        "drops": [{"name": "D1", "path": "bomber_1", "t_s": 3.2, "faction": "east", "count": 700}, {"name": "D2", "path": "bomber_1", "t_s": 6.9, "faction": "east", "count": 600}, {"name": "D3", "path": "bomber_2", "t_s": 7.6, "faction": "east", "count": 800}, {"name": "D4", "path": "west_wing", "t_s": 11.6, "faction": "west", "count": 500}],
+        "close": {
+          "centre": [300.0, -340.0],
+          "top_m": 185.0,
+          "spread_m": 75.0,
+          "west_fraction": 0.3
+        },
+        "landed": {
+          "origin": [0.0, 0.0],
+          "axis_back_deg": 129.2,
+          "along_m": [120.0, 560.0],
+          "band_fraction": 0.7,
+          "band_m": [40.0, 82.0],
+          "spread_m": 110.0,
+          "west_fraction": 0.25
+        }
+      }
+  },
+  "hero_pass": {
+      "comment": "Dieselpunk hero pass (src/dieselpunk/hero_pass.py): one four-engine bomber crossing the upper frame 11.1-13.58 s (closest 176 m at 13.57 s), authored camera-relative, no-cull G-buffer upload 'hero', leaflet drop FX kind 48, <= 4 engine/nav lights.",
+      "enabled": true,
+      "scale": 1.0,
+      "roll_deg": 16.0,
+      "leaflets": 2200,
+      "leaflet_boost": 2.2,
+      "path": {
+        "t0": 10.65,
+        "a": [1.22, -0.1, 300.0],
+        "t1": 13.75,
+        "b": [-0.45, 0.4, 170.0]
+      },
+      "bay_s": [0.25, 0.2]
+  },
+  "horizon": {
+      "comment": "Horizon layer (src/horizon): two old mushroom clouds (W 38 km, NNW 55 km; billboards at 11.5 km, FX kind 49) with faint ember glow domes in the sky (u_nuke_glow), one fresh detonation at fresh_t0_s (dome kind 50, ring kind 51, sky flash u_nuke_flash, one kind-2 light on frames 307-363 with the far-only guard). base_z_m lifts the billboard bases so the caps clear the 5-6 km La Defense skyline (the stems stay hidden behind it); glow_mult scales the old clouds' domes.",
+      "enabled": true,
+      "fresh_t0_s": 10.2,
+      "light_mult": 1.0,
+      "sky_mult": 1.0,
+      "base_z_m": 190.0,
+      "glow_mult": 3.0,
+      "old": [{"name": "W  (Mantes / Vexin)", "screen_x": 0.075, "dist_km": 38.0, "height_px": 26.0, "maturity": 0.95, "glow": 0.13}, {"name": "NNW (Montmorency / Roissy)", "screen_x": 0.84, "dist_km": 55.0, "height_px": 18.0, "maturity": 0.9, "glow": 0.08}],
+      "fresh": {
+        "screen_x": 0.17,
+        "dist_m": 40000.0,
+        "z_m": 1500.0,
+        "height_px": 22.0
+      }
+  },
+  "ground": {
+    "comment": "Detailed ground (src/core/ground.py, src/architecture/dressing.py): the 1 m raster + 2.5 m mesh of the Champ de Mars / quays region (undulation, lawn beds, gravel allees, kerbs, puddles), the crowd trample mask (radius m / strength) that muddies the lawn, the low ground fog density (extinction per metre at ground level, volumetric pass) and the static set dressing (tree rows, dead lamp posts, benches, bins, rubble, burnt cars).",
+    "dressing": true,
+    "trample_radius_m": 6.0,
+    "trample_strength": 1.0,
+    "fog_density": 0.022,
+    "gravel_parks": ["Champ de Mars"],
+    "arena": {
+      "comment": "Open-space axis of the dressing (src/architecture/dressing.py): origin [x, y] m and yaw_deg of the axis (here the Champ de Mars axis, tower -> Ecole Militaire, = 129.2 - 180 deg).",
+      "origin": [0.0, 0.0],
+      "yaw_deg": -50.80000000000001
+    },
+    "tree_rows": {
+      "comment": "Tree rows along the arena axis: laterals_m offsets of the rows, s_m [s0, s1, step] along the axis; a bench every bench_every trees on rows beyond bench_min_lateral_m (bench_offset_m towards the axis), a bin when k % bin_every == bin_phase (bin_offset_m along the axis).",
+      "laterals_m": [-100.0, -84.0, -52.0, 52.0, 84.0, 100.0],
+      "s_m": [150.0, 690.0, 9.0],
+      "bench_every": 3,
+      "bench_min_lateral_m": 60,
+      "bench_offset_m": 2.4,
+      "bin_every": 7,
+      "bin_phase": 3,
+      "bin_offset_m": 3.0
+    },
+    "arena_rubble": {"count": 25, "s_m": [170, 680], "half_width_m": 105}
+  },
+  "press": {
+    "comment": "Press layer (src/press): statue of the Republic draped in a yellow vest on the Champ de Mars lawn (~615 m, screen x ~0.35, lower third), three burning barricades on real roads, tear-gas volleys at 3.2 / 7.8 / 11.4 / 13.0 s, water cannon 5-9 s. Placement is derived from the camera: layout anchors are [distance along the view axis m, lateral offset m, +right] (tuned for yaw ~129 deg, FOV 30 deg); barricades snap to the nearest real road within 60 m (in this film they land on Avenue Anatole France, Avenue Pierre Loti and Allee Thomy Thierry). No layout = no press layer.",
+    "statue_scale": 1.5,
+    "layout": {
+      "statue": [615.0, -29.0],
+      "truck": [640.0, 32.0],
+      "police": [652.0, 40.0],
+      "barricades": [[665.0, 66.0], [730.0, 12.0], [625.0, -76.0]]
+    }
+  },
+  "pixel_art": {
+    "cluster_sizes": {
+      "sky": 1,
+      "smoke": 1,
+      "distant": 1,
+      "mid": 1,
+      "near": 1,
+      "water": 1,
+      "fire": 1,
+      "thin": 1
+    },
+    "distant_m": 3200,
+    "mid_m": 1400,
+    "dither_amplitude": {
+      "architecture": 0.004,
+      "smoke": 0.008,
+      "sky": 0.003,
+      "water": 0.008,
+      "fire": 0.015
+    },
+    "palette_size": 56,
+    "edge_preserve": [
+      "tower",
+      "drone",
+      "person",
+      "torch",
+      "antenna"
+    ]
+  },
+  "grading": {
+    "tonemap": "agx",
+    "exposure": 0.85,
+    "breathing_amplitude": 0.035,
+    "bloom_threshold": 1.2,
+    "bloom_amount": 0.07,
+    "bloom_sigma_px": 26.0,
+    "bloom_tint": [1.0, 0.58, 0.28],
+    "halation_amount": 0.06,
+    "halation_sigma_px": 6.0,
+    "halation_tint": [1.0, 0.42, 0.22],
+    "shadow_lift": 0.008,
+    "shadow_tint": [0.50, 0.48, 0.88],
+    "warm_bias": 0.03,
+    "saturation": 1.15,
+    "contrast": 1.32,
+    "s_curve": 0.40,
+    "vignette": 0.32,
+    "chromatic_px": 1,
+    "mobile": {
+      "comment": "Phone readability on the 540x960 art grid, after quantise/matrix and before the x2 upscale and text (src/compositor/mobile_read.py). Luminance-only midtone unsharp, a darker tower silhouette with a 1 px rim, a few percent on saturated green and hi-vis yellow, and a feathered lower-third split (torches up, dark ground down). enabled false restores the previous picture. Does not change exposure or pixel_scale. Text scrim is text.scrim.",
+      "enabled": true,
+      "unsharp_amount": 0.12,
+      "unsharp_sigma": 2.0,
+      "unsharp_deadzone": 3.5,
+      "unsharp_negative": 0.40,
+      "midtone_black": 22.0,
+      "midtone_lo": 40.0,
+      "midtone_hi": 132.0,
+      "midtone_white": 186.0,
+      "tower_interior": 0.12,
+      "tower_rim": 12.0,
+      "tower_t_min": 0.30,
+      "accent": 0.07,
+      "accent_clip": 242.0,
+      "crowd_y0": 0.66,
+      "crowd_feather": 56.0,
+      "crowd_lift": 6.0,
+      "crowd_crush": 7.0,
+      "crowd_bright_q": 85.0,
+      "crowd_dark_q": 18.0,
+      "crowd_soft": 10.0,
+      "crowd_lift_max": 176.0
+    },
+    "matrix": {
+      "enabled": true,
+      "tint_strength": 0.08,
+      "scanline_strength": 0.045,
+      "scanline_period": 2,
+      "green_bloom": 0.38,
+      "grain": 1.25
+    }
+  },
+  "tower_glitch": {
+    "comment": "Tower glitch (src/compositor/tower_glitch.py): once per loop, as the tower's lights fail (t_s, src/events.py), the Eiffel Tower flickers into a phosphor-green 'digital fake' for 0.5 s (6.80-7.30 s: two 1-frame pre-flickers, a 7-frame reveal with row tear + code rain, one after-flicker). Confined to the tower's G-buffer material pixels, applied on the art grid after quantisation. strength scales the blend; pre_flickers toggles the two warning blips.",
+    "enabled": true,
+    "t_s": 7.0,
+    "strength": 1.0,
+    "pre_flickers": true
+  },
+  "text": {
+    "font_display": "assets/fonts/ArchivoNarrow-Bold.ttf",
+    "font_body": "assets/fonts/ArchivoNarrow-SemiBold.ttf",
+    "font_light": "assets/fonts/ArchivoNarrow-Regular.ttf",
+    "color": [
+      0.93,
+      0.9,
+      0.84
+    ],
+    "scrim": {
+      "opacity": 0.30,
+      "feather_px": 60,
+      "pad_px": [44, 30],
+      "radius_px": 40
+    },
+    "margin_x": 84,
+    "block_top": 1194,
+    "safe_top": 250,
+    "safe_bottom": 1600,
+    "line1": {
+      "text": "SOCIETY IS COLLAPSING.",
+      "size": 84,
+      "in_s": 1.5,
+      "fade_s": 0.8
+    },
+    "line2": {
+      "text": "THE GHOSTS OF AUTHORITARIANISM",
+      "size": 48,
+      "in_s": 6.2,
+      "fade_s": 0.8
+    },
+    "line3": {
+      "text": "ARE WAITING TO RULE",
+      "size": 48,
+      "in_s": 9.3,
+      "fade_s": 0.8
+    },
+    "line4": {
+      "text": "THROUGH THEIR HEIRS.",
+      "size": 48,
+      "in_s": 9.8,
+      "fade_s": 0.8
+    },
+    "out_s": 14.35,
+    "out_fade_s": 0.55,
+    "bake": false,
+    "languages": {
+      "mode": "per_loop",
+      "loop_order": ["en", "es", "fr"]
+    }
+  }
+}

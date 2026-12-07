@@ -1,0 +1,19 @@
+{
+  "_description": "DEM source chains by region, tried in order by src/geo/dem.fetch_dtm (a source that fails or has no coverage hands over to the next). `cli new` picks the most specific entry that matches the geocoder result: `iso3166_2` (Nominatim address ISO3166-2-lvl4) or `states` (address.state, case-insensitive) first, then `country` (address.country_code), then `default`. Analytic flat relief is only the last resort when no source can be reached (offline); it is never listed here.",
+  "default": ["copernicus-glo-30", "copernicus-glo-90"],
+  "regions": [
+    {
+      "id": "ES-CT",
+      "country": "ES",
+      "iso3166_2": "ES-CT",
+      "states": ["Catalunya", "Cataluña", "Catalonia"],
+      "sources": ["icgc_met1", "icgc_met2", "cnig", "copernicus-glo-30", "copernicus-glo-90"],
+      "_notes": "ICGC MET1 (1 m) and MET2 (2 m) are fetched by HTTP crop; `cnig` reads MDT files already in <cache>/cnig (no automatic download)."
+    },
+    {
+      "id": "ES",
+      "country": "ES",
+      "sources": ["cnig", "copernicus-glo-30", "copernicus-glo-90"]
+    }
+  ]
+}

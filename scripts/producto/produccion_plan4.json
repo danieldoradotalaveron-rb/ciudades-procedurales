@@ -1,0 +1,9 @@
+{
+  "_comment": "Fourth pass: niebla_salada with wider mono thresholds.",
+  "recipes": {
+    "niebla_salada": [
+      "ensayo-porto",
+      "ensayo-barcelona"
+    ]
+  }
+}

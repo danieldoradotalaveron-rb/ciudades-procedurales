@@ -1,0 +1,82 @@
+{
+  "_description": "A broken skyline of fallen facades and rubble hills with smoke columns standing against the sky.",
+  "_plane": "bg",
+  "_notes": "At 900-3000 m only big silhouettes survive the figure_px cull, hence scales of 8-30. The smoke columns do most of the work.",
+  "details": [
+    {
+      "generator": "facade_fragment",
+      "preset": "long_collapsed_run",
+      "count": [
+        6,
+        16
+      ],
+      "on": "any",
+      "scale": [
+        6.0,
+        14.0
+      ],
+      "spacing_m": {
+        "range": [
+          60,
+          110
+        ]
+      }
+    },
+    {
+      "generator": "rubble_heap",
+      "preset": "collapsed_masonry_mound",
+      "count": [
+        14,
+        30
+      ],
+      "on": "any",
+      "scale": [
+        10.0,
+        24.0
+      ],
+      "spacing_m": {
+        "range": [
+          50,
+          90
+        ]
+      }
+    }
+  ],
+  "events": [
+    {
+      "recipe": "smoke_column_born",
+      "t_frac": [
+        0.0,
+        0.3
+      ]
+    },
+    {
+      "recipe": "smoke_column_born",
+      "t_frac": [
+        0.3,
+        0.7
+      ]
+    },
+    {
+      "recipe": "smoke_column_born",
+      "t_frac": [
+        0.6,
+        1.0
+      ],
+      "chance": 0.6
+    }
+  ],
+  "pair_atmosphere": {
+    "choice": [
+      "reddish_haze",
+      "oil_pall",
+      "dust_dawn"
+    ]
+  },
+  "pair_look": {
+    "choice": [
+      "amber-dusk",
+      "collapse-noir-pixel"
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+[capability]
+name = "echo_structured"
+description = "Infrastructure smoke test: return the exact structured input."
+system_prompt = "Return the user JSON exactly, with no additions or prose."
+requires_vision = false
+context_selector = "input"
+semantic_validator = "echo_matches"
+
+[schemas]
+input = '''
+{"type":"object","required":["message"],"additionalProperties":false,"properties":{"message":{"type":"string","minLength":1,"maxLength":2000},"tags":{"type":"array","maxItems":16,"items":{"type":"string","maxLength":80}}}}
+'''
+output = '''
+{"type":"object","required":["message"],"additionalProperties":false,"properties":{"message":{"type":"string","minLength":1,"maxLength":2000},"tags":{"type":"array","maxItems":16,"items":{"type":"string","maxLength":80}}}}
+'''
+
+[policy]
+max_retries = 2
+allow_remote_fallback = false
+
+[budget]
+max_input_tokens = 1024
+max_output_tokens = 1024
+max_total_tokens = 2048
+max_cost_eur = 0.0
+max_seconds = 20.0
+
+[[models]]
+model = "qwen3.5:4b"
+backend = "ollama"
+remote = false
+vision = true
+input_eur_per_million = 0.0
+output_eur_per_million = 0.0
+
+[[models]]
+model = "qwen3.5:9b"
+backend = "ollama"
+remote = false
+vision = true
+reasoning_effort = "none"
+input_eur_per_million = 0.0
+output_eur_per_million = 0.0

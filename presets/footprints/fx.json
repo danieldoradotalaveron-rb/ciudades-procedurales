@@ -1,0 +1,8 @@
+{
+  "_notes": "Hand-declared footprints of visual elements that have no mesh and no event recipe: smoke columns and low smoke banks (src/smoke), fire glow (src/fire), a bird flock layer. Heights/widths are in metres at the element's own scale (the smoke plume code uses ~720 m for profile plumes). Atmosphere stacks (presets/atmospheres: haze, fog, ash fall) are EXCLUDED on purpose: they tint the whole frame by depth and never form a silhouette blob. Optional `aspect` replaces the aspect derived from the size ranges. Conventions, not measurements. No place names.",
+  "smoke_column": {"kind": "smoke_column", "anchor": "either", "opacity": "smoke", "height_m": [150, 720], "width_m": [40, 200], "aspect": [2.5, 10], "distance_m": [400, 5000], "tags": ["smoke", "column", "tall", "thin"], "fill": [0.45, 0.9]},
+  "smoke_plume_leaning": {"kind": "smoke_column", "anchor": "either", "opacity": "smoke", "height_m": [250, 720], "width_m": [150, 700], "distance_m": [600, 6000], "tags": ["smoke", "plume", "leaning"], "fill": [0.35, 0.8]},
+  "smoke_bank_low": {"kind": "smoke_bank", "anchor": "ground", "opacity": "smoke", "height_m": [20, 120], "width_m": [300, 2500], "distance_m": [400, 5000], "tags": ["smoke", "bank", "wide", "low"], "fill": [0.4, 0.9]},
+  "fire_glow": {"kind": "fire", "anchor": "ground", "opacity": "solid", "height_m": [8, 80], "width_m": [10, 120], "distance_m": [100, 3000], "tags": ["fire", "glow", "low"], "fill": [0.4, 0.9]},
+  "bird_flock": {"kind": "flock", "anchor": "sky", "opacity": "sparse", "height_m": [10, 80], "width_m": [30, 250], "distance_m": [100, 1500], "tags": ["birds", "flock", "sky"], "fill": [0.1, 0.4]}
+}

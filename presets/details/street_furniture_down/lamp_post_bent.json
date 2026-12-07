@@ -1,0 +1,37 @@
+{
+  "_sources": [
+    "Typical dimensions: park bench 1.8 m long, 0.85 m high; street lamp 6-9 m; road sign post ~3.2 m; bollard 0.24 m diameter, 0.9 m high"
+  ],
+  "_notes": "Lamp post folded over and lying across the road.",
+  "_expected": {
+    "size_m": [
+      9.04,
+      1.68,
+      1.1
+    ]
+  },
+  "seed": 1,
+  "params": {
+    "kind": "lamp_post",
+    "length_m": {
+      "range": [
+        7,
+        9
+      ]
+    },
+    "lean_deg": {
+      "range": [
+        70,
+        85
+      ]
+    },
+    "bend_deg": {
+      "range": [
+        30,
+        60
+      ]
+    },
+    "bend_at": 0.6,
+    "damage": 0.5
+  }
+}

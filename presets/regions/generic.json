@@ -1,0 +1,148 @@
+{
+  "$schema": "region.schema.json",
+  "schema_version": 1,
+  "id": "generic",
+  "label": "Generic (no regional data)",
+  "locale": "en-US",
+  "_sources": [
+    "production_convention"
+  ],
+  "architecture": {
+    "_sources": [
+      "production_convention"
+    ],
+    "block_styles": [
+      "mid_rise_mixed_use",
+      "open_block"
+    ],
+    "preferred_block_style": "mid_rise_mixed_use",
+    "roof_styles": [
+      "flat_roof",
+      "low_pitched"
+    ],
+    "preferred_roof_style": "flat_roof",
+    "roof_pitch_deg": 15.0,
+    "facade_materials": [
+      "concrete",
+      "plaster",
+      "brick"
+    ],
+    "floor_height_m": 3.0
+  },
+  "building_heights": {
+    "_sources": [
+      "production_convention"
+    ],
+    "description": "Neutral fallback priors for a city with no regional profile; measured OSM values take precedence.",
+    "typical_height_m_by_osm_use": {
+      "_sources": [
+        "production_convention"
+      ],
+      "apartments": 15.0,
+      "residential": 12.0,
+      "house": 7.0,
+      "commercial": 12.0,
+      "retail": 6.0,
+      "office": 18.0,
+      "civic": 14.0,
+      "school": 10.0,
+      "industrial": 9.0,
+      "default": 12.0
+    }
+  },
+  "streets": {
+    "_sources": [
+      "production_convention"
+    ],
+    "description": "Neutral whole-corridor fallback widths for procedural geometry.",
+    "width_m_by_highway_class": {
+      "_sources": [
+        "production_convention"
+      ],
+      "motorway": 25.0,
+      "trunk": 20.0,
+      "primary": 14.0,
+      "secondary": 12.0,
+      "tertiary": 9.0,
+      "residential": 7.0,
+      "living_street": 5.0,
+      "service": 4.0,
+      "cycleway": 3.0,
+      "footway": 2.5
+    }
+  },
+  "vegetation": {
+    "_sources": [
+      "production_convention"
+    ],
+    "street_tree_species": [
+      "deciduous_broadleaf"
+    ],
+    "tree_frame": {
+      "_sources": [
+        "production_convention"
+      ],
+      "shape": "square",
+      "outer_size_m": [
+        1.2,
+        1.2
+      ],
+      "opening_size_m": [
+        0.8,
+        0.8
+      ],
+      "material": "steel"
+    }
+  },
+  "furniture": {
+    "_sources": [
+      "production_convention"
+    ],
+    "landscape_units": [
+      "general"
+    ],
+    "preferred_unit": "general",
+    "elements": [
+      "bench",
+      "bollard",
+      "litter_bin",
+      "bus_shelter"
+    ],
+    "finish": "dark_metal"
+  },
+  "signage": {
+    "_sources": [
+      "production_convention"
+    ],
+    "language": "en",
+    "locale": "en-US",
+    "wayfinding_system": "generic",
+    "primary_typeface": "DM Sans",
+    "display_typeface": "DM Sans",
+    "zone_typeface": "DM Sans",
+    "fallback_typeface": "DM Sans",
+    "typeface_license_note": "DM Sans is the engine's free fallback."
+  },
+  "lighting": {
+    "_sources": [
+      "production_convention"
+    ],
+    "technology": "LED",
+    "colour_temperature_k": 3000,
+    "allowed_colour_temperature_k": [
+      2200,
+      4000
+    ],
+    "exceptional_max_colour_temperature_k": 4500,
+    "minimum_cri_ra": 70,
+    "light_colour": "warm_white"
+  },
+  "source_catalog": {
+    "production_convention": {
+      "title": "PAC regional-profile production convention",
+      "url": null,
+      "publisher": "paris-after-collapse",
+      "note": "Clearly identified procedural defaults, derived from cited constraints and intended only for missing data."
+    }
+  }
+}

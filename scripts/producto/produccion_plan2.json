@@ -1,0 +1,25 @@
+{
+  "_comment": "Second pass: ensayo-florencia no longer validates (F20), so its pairs move to the other two cities. apagon_azul on Barcelona is repeated with the blue ramps (the first pass used only a tint). The no-fires recipes are repeated after A's fix (3aa1c13).",
+  "recipes": {
+    "vigilia_gris": [
+      "ensayo-barcelona",
+      "ensayo-porto"
+    ],
+    "derrumbe_ambar": [
+      "ensayo-porto"
+    ],
+    "lluvia_gris": [
+      "ensayo-barcelona"
+    ],
+    "ceniza": [
+      "ensayo-porto"
+    ],
+    "apagon_azul": [
+      "ensayo-barcelona"
+    ],
+    "niebla_salada": [
+      "ensayo-porto",
+      "ensayo-barcelona"
+    ]
+  }
+}

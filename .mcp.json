@@ -1,0 +1,6 @@
+{
+  "mcpServers": {
+    "pipeline": {"command": ".venv/bin/python", "args": ["-m", "src.mcp", "pipeline"]},
+    "catalog": {"command": ".venv/bin/python", "args": ["-m", "src.mcp", "catalog"]}
+  }
+}

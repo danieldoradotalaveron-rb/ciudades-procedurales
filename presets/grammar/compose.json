@@ -1,0 +1,283 @@
+{
+  "_description": "Data for src/grammar/compose.py (G4): how an intent becomes a scene patch. Nothing here names a place. Extended, never rewritten.",
+  "defaults": {
+    "look": "collapse-noir-pixel",
+    "layers": [
+      "fires",
+      "horizon"
+    ],
+    "density": 0.75,
+    "event_keys": [
+      "k2",
+      "k3"
+    ]
+  },
+  "pace": {
+    "still": 0.0,
+    "slow": 0.5,
+    "steady": 1.0,
+    "tense": 1.2,
+    "frantic": 1.8
+  },
+  "pace_shake": {
+    "still": 0.2,
+    "slow": 0.5,
+    "steady": 1.0,
+    "tense": 1.6,
+    "frantic": 2.5
+  },
+  "moves": {
+    "descend": {
+      "dz_m": -90.0,
+      "dolly_m": 120.0
+    },
+    "rise": {
+      "dz_m": 70.0
+    },
+    "orbit": {
+      "arc_deg": 35.0
+    },
+    "push_in": {
+      "dolly_m": 180.0
+    },
+    "crane": {
+      "dz_m": 70.0
+    },
+    "slide": {
+      "lateral_m": 60.0
+    }
+  },
+  "moves_unavailable": {
+    "enter_interior": "la cámara no entra en interiores todavía (hace falta un rig y un interior; G→A)"
+  },
+  "damage": {
+    "collapsed_share": [
+      0.0,
+      0.45
+    ],
+    "lost_floors_share": [
+      0.0,
+      0.7
+    ],
+    "max_lost_floors": [
+      0,
+      6
+    ],
+    "gutted_share": [
+      0.0,
+      0.5
+    ]
+  },
+  "clip": {
+    "grading.exposure": [
+      0.5,
+      1.5
+    ],
+    "grading.saturation": [
+      0.0,
+      1.4
+    ],
+    "grading.contrast": [
+      0.7,
+      1.5
+    ],
+    "grading.vignette": [
+      0.0,
+      0.8
+    ],
+    "grading.shadow_lift": [
+      0.0,
+      0.08
+    ],
+    "grading.warm_bias": [
+      -0.12,
+      0.2
+    ],
+    "grading.bloom_amount": [
+      0.0,
+      0.4
+    ],
+    "grading.halation_amount": [
+      0.0,
+      0.2
+    ],
+    "grading.s_curve": [
+      0.0,
+      0.6
+    ],
+    "atmosphere.haze_density": [
+      2e-05,
+      0.0012
+    ],
+    "atmosphere.ash_density": [
+      0.0,
+      1.5
+    ],
+    "atmosphere.ember_density": [
+      0.0,
+      3.0
+    ],
+    "smoke.density": [
+      0.0,
+      2.0
+    ],
+    "fires.global_intensity": [
+      0.0,
+      1.8
+    ],
+    "weather.rain_strength": [
+      0.0,
+      1.0
+    ],
+    "pixel_art.palette_size": [
+      24,
+      96
+    ],
+    "planes.density": [
+      0.15,
+      1.0
+    ]
+  },
+  "base_fallback": {
+    "weather.rain_strength": 0.0,
+    "pixel_art.palette_size": 48,
+    "planes.density": 0.75
+  },
+  "term_planes": {
+    "vigil": {
+      "mid": "mid_vigil_square"
+    },
+    "aftermath": {
+      "fg": "fg_street_after",
+      "xfg": "xfg_rubble_and_glass"
+    },
+    "ruined": {
+      "mid": "mid_collapsed_block",
+      "xfg": "xfg_rubble_and_glass"
+    },
+    "desolate": {
+      "bg": "bg_dead_grove",
+      "xfg": "xfg_rubble_and_glass"
+    },
+    "abandoned": {
+      "bg": "bg_dead_grove",
+      "xfg": "xfg_cables_and_ash"
+    },
+    "burnt": {
+      "fg": "fg_burnt_avenue",
+      "bg": "bg_drifting_pall"
+    },
+    "smoky": {
+      "bg": "bg_drifting_pall"
+    },
+    "crowded": {
+      "mid": "mid_crowd_and_fires"
+    },
+    "weary": {
+      "mid": "mid_relief_queue"
+    },
+    "wet": {
+      "xfg": "xfg_wet_street_wreckage"
+    },
+    "rainy": {
+      "xfg": "xfg_wet_street_wreckage"
+    },
+    "flooded": {
+      "xfg": "xfg_wet_street_wreckage"
+    },
+    "catastrophic": {
+      "mid": "mid_collapsed_block",
+      "far": "far_horizon_glow"
+    },
+    "tense": {
+      "fg": "fg_barricade_line",
+      "far": "far_blackout_horizon"
+    },
+    "surveilled": {
+      "far": "far_blackout_horizon"
+    },
+    "lonely": {
+      "far": "far_birds_and_siren"
+    },
+    "serene": {
+      "far": "far_birds_and_siren"
+    },
+    "nostalgic": {
+      "far": "far_horizon_glow"
+    },
+    "reddish": {
+      "far": "far_horizon_glow"
+    }
+  },
+  "narrative_events": {
+    "calm": [
+      "birds_takeoff"
+    ],
+    "tension": [
+      "partial_blackout",
+      "drone_sweep"
+    ],
+    "catastrophe": [
+      "facade_collapse",
+      "dust_wave"
+    ],
+    "transformation": [
+      "smoke_column_born",
+      "dust_wave"
+    ],
+    "aftermath": [
+      "distant_siren",
+      "dust_wave"
+    ],
+    "vigil": [
+      "distant_siren"
+    ]
+  },
+  "layer_for_prop": {
+    "drones": "drones",
+    "weather": "weather"
+  },
+  "layers_for_term": {
+    "rainy": [
+      "weather"
+    ],
+    "surveilled": [
+      "drones"
+    ]
+  },
+  "water_fallback": {
+    "partial": {
+      "atmosphere": "salt_mist",
+      "detail": [
+        "stain_puddle",
+        "rain_puddle",
+        8
+      ]
+    },
+    "flooded": {
+      "atmosphere": "salt_mist",
+      "detail": [
+        "stain_puddle",
+        "rain_puddle",
+        16
+      ]
+    },
+    "shore": {
+      "atmosphere": "salt_mist"
+    }
+  },
+  "framing": {
+    "fill": {
+      "default": 0.42,
+      "wide": 0.3,
+      "low_angle": 0.55,
+      "deep": 0.5,
+      "centered": 0.45
+    },
+    "distance_m": [
+      110.0,
+      1200.0
+    ]
+  },
+  "_clip_note": "warm_bias: the coldest look of the engine is -0.12; below that the grade's shadow offset turns dark frames brown (src/compositor/grade.py: offset = -0.4 wb on R, +0.8 wb on B, weighted to the darks)."
+}

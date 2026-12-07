@@ -1,0 +1,11 @@
+{
+  "_description": "The middle of the city is gone: a low plain of rubble where blocks stood, with a few survivors at the edges.",
+  "_notes": "More than half the buildings collapse to low stumps. The skyline flattens, so the landmark and sky carry the composition; plan for lots of open ground. DATA for scene.json::city_style.damage (src/architecture/city_style.py building_damage): collapsed_share (0..1, low broken stump), lost_floors_share (0..1, top floors missing; collapsed_share + lost_floors_share must stay <= 1), max_lost_floors (>=1), gutted_share (0..1, blown facades). Decided per building from the scene seed.",
+  "_severity": 7,
+  "damage": {
+    "collapsed_share": 0.55,
+    "lost_floors_share": 0.3,
+    "max_lost_floors": 5,
+    "gutted_share": 0.6
+  }
+}

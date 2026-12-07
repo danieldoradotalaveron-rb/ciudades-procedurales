@@ -1,0 +1,163 @@
+{
+  "_description": "A wrecked car goes up all at once: a bright pop, then a steady fire that burns on; sometimes a smaller second burst.",
+  "_notes": "Today: explosions for the pop and the second burst. Waits for A14: the burning-car fire emitter and tyre pops.",
+  "type": "explosion",
+  "params": {
+    "dur_s": [
+      3.0,
+      6.0
+    ]
+  },
+  "envelope": {
+    "attack_s": [
+      0.03,
+      0.1
+    ],
+    "decay_s": [
+      1.8,
+      3.5
+    ],
+    "peak": [
+      0.4,
+      0.7
+    ],
+    "shape": "exp",
+    "flicker": [
+      0.1,
+      0.35
+    ]
+  },
+  "camera_kick": {
+    "pos_m": [
+      0.2,
+      0.5
+    ],
+    "ang_deg": [
+      0.1,
+      0.3
+    ],
+    "decay_s": [
+      0.4,
+      0.7
+    ],
+    "hz": [
+      5.0,
+      7.0
+    ]
+  },
+  "sound": {
+    "description": "Sharp whump, a few tyre pops, then a roaring fire bed.",
+    "layers": [
+      "whump",
+      "tyre_pop",
+      "fire_bed"
+    ],
+    "gain_db": [
+      -9.0,
+      -4.0
+    ],
+    "delay_s": [
+      0.0,
+      0.3
+    ]
+  },
+  "footprint": {
+    "radius_m": [
+      3.0,
+      6.0
+    ],
+    "height_m": [
+      3.0,
+      15.0
+    ],
+    "screen": "low",
+    "light": "warm"
+  },
+  "place": {
+    "band": "low",
+    "on": "road",
+    "distance_m": [
+      60,
+      400
+    ],
+    "see_height_m": 6.0,
+    "visible": true,
+    "text": false
+  },
+  "events": [
+    {
+      "name": "pop",
+      "type": "explosion",
+      "offset_s": 0.0,
+      "fields": {
+        "at": {
+          "near_xy": [
+            0.0,
+            5.0
+          ]
+        },
+        "flash": {
+          "dur_s": [
+            0.15,
+            0.3
+          ],
+          "amp": "$peak"
+        },
+        "light": {
+          "decay_s": [
+            0.12,
+            0.25
+          ],
+          "end_after_s": [
+            2.5,
+            5.0
+          ]
+        }
+      }
+    },
+    {
+      "name": "tank",
+      "type": "explosion",
+      "offset_s": [
+        0.8,
+        1.6
+      ],
+      "count": [
+        0,
+        1
+      ],
+      "fields": {
+        "at": {
+          "near_xy": [
+            0.0,
+            6.0
+          ]
+        },
+        "flash": {
+          "dur_s": [
+            0.1,
+            0.2
+          ],
+          "amp": [
+            0.1,
+            0.2
+          ]
+        },
+        "light": {
+          "decay_s": [
+            0.1,
+            0.2
+          ],
+          "end_after_s": [
+            1.0,
+            2.0
+          ]
+        }
+      }
+    }
+  ],
+  "pending": [
+    "fx: burning-car fire emitter (needs a registered type)",
+    "sound: tyre pops, fire bed"
+  ]
+}

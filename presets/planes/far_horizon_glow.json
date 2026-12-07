@@ -1,0 +1,64 @@
+{
+  "_description": "A glowing horizon far away: distant fires warm the underside of the haze while the near world stays cold.",
+  "_plane": "far",
+  "_notes": "Beyond 3 km nothing is meshed; the plane is an atmosphere and event recipe. Pair with a look that keeps the sky dark.",
+  "details": [
+    {
+      "generator": "rubble_heap",
+      "preset": "collapsed_masonry_mound",
+      "count": [
+        4,
+        10
+      ],
+      "on": "any",
+      "scale": [
+        35.0,
+        70.0
+      ],
+      "spacing_m": {
+        "range": [
+          250,
+          400
+        ]
+      },
+      "chance": 0.7
+    }
+  ],
+  "events": [
+    {
+      "recipe": "smoke_column_born",
+      "t_frac": [
+        0.0,
+        0.5
+      ]
+    },
+    {
+      "recipe": "green_flare",
+      "t_frac": [
+        0.5,
+        0.9
+      ],
+      "chance": 0.3
+    },
+    {
+      "recipe": "distant_siren",
+      "t_frac": [
+        0.1,
+        0.7
+      ],
+      "chance": 0.6
+    }
+  ],
+  "pair_atmosphere": {
+    "choice": [
+      "reddish_haze",
+      "clean_night_embers"
+    ]
+  },
+  "pair_look": {
+    "choice": [
+      "amber-dusk",
+      "bruised-violet"
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "_description": "The far districts go dark one after another while thin smoke stands on the horizon in cold light shafts.",
+  "_plane": "far",
+  "_notes": "Partial blackout is the event; it wants a night-ish look so the lights failing can be seen.",
+  "details": [
+    {
+      "generator": "facade_fragment",
+      "preset": "long_collapsed_run",
+      "count": [
+        3,
+        8
+      ],
+      "on": "any",
+      "scale": [
+        25.0,
+        50.0
+      ],
+      "spacing_m": {
+        "range": [
+          300,
+          500
+        ]
+      },
+      "chance": 0.6
+    }
+  ],
+  "events": [
+    {
+      "recipe": "partial_blackout",
+      "t_frac": [
+        0.25,
+        0.7
+      ]
+    },
+    {
+      "recipe": "smoke_column_born",
+      "t_frac": [
+        0.0,
+        0.4
+      ],
+      "chance": 0.8
+    },
+    {
+      "recipe": "aftershock",
+      "t_frac": [
+        0.7,
+        0.95
+      ],
+      "chance": 0.3
+    }
+  ],
+  "pair_atmosphere": {
+    "choice": [
+      "light_shafts_smoke",
+      "clean_night_embers"
+    ]
+  },
+  "pair_look": {
+    "choice": [
+      "blue-night",
+      "collapse-noir-pixel"
+    ]
+  }
+}

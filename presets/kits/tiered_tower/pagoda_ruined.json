@@ -1,0 +1,11 @@
+{
+ "_description": "A pagoda with its upper tiers already fallen.",
+ "_tags": [
+  "pagoda",
+  "ruin"
+ ],
+ "state": 0.5,
+ "params": {
+  "tiers": 6
+ }
+}

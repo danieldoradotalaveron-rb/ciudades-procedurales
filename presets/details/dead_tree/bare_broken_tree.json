@@ -1,0 +1,41 @@
+{
+  "_sources": [
+    "convention: leafless dead tree, 6-12 m, crown about half the height, some limbs snapped"
+  ],
+  "_notes": "Convention. Bare wood with a branching skeleton of up to three levels; no charring.",
+  "_expected": {
+    "size_m": [
+      3.1,
+      3.1,
+      9.8
+    ]
+  },
+  "seed": 4,
+  "params": {
+    "form": "upright",
+    "height_m": {
+      "range": [
+        7,
+        10
+      ]
+    },
+    "trunk_radius_m": {
+      "range": [
+        0.2,
+        0.3
+      ]
+    },
+    "branch_levels": 3,
+    "branches": {
+      "range": [
+        7,
+        10
+      ],
+      "int": true
+    },
+    "charred": 0.0,
+    "broken_top": false,
+    "lean_deg": 7,
+    "roots": true
+  }
+}

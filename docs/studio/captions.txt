@@ -1,0 +1,8 @@
+01-escena.png: La escena de París: frame, línea de tiempo con los eventos y el estado de cada etapa. Es de solo lectura.
+02-ronda-looks.png: Cinco looks sobre la caché de AOVs, en segundos y sin GPU. Cada tarjeta dice qué cambia, qué rehace y quién lo generó.
+03-mas-como-esta.png: «Más como esta»: cinco vecinas de la elegida (ronda 2).
+04-elegida.png: Elegir aplica el parche, lo valida y crea un nodo en el árbol de versiones.
+05-texto.png: Etapa de texto: cinco posiciones y tamaños dentro de la zona segura, dibujados sobre frames reales.
+06-camara.png: Cámara: cinco encuadres que ajustan las tres siluetas (verde: el landmark, rojo: la key, amarillo: acierto) con su IoU.
+07-timeline.png: Timeline: cinco formas de colocar eventos de presets/events, ancladas a las keys.
+08-planos.png: Planos: cinco combinaciones de recetas, un frame de arcilla de cada una.

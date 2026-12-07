@@ -1,0 +1,96 @@
+{
+  "_description": "A far siren wails, its blue-red glow pulsing very faintly on the haze.",
+  "_notes": "Today: faint periodic flashes carry the timing. Waits for A14: the siren audio source with Doppler and distance filtering.",
+  "type": "flash",
+  "params": {
+    "dur_s": [
+      4.0,
+      7.0
+    ]
+  },
+  "envelope": {
+    "attack_s": [
+      0.8,
+      1.5
+    ],
+    "decay_s": [
+      1.5,
+      2.5
+    ],
+    "peak": [
+      0.2,
+      0.4
+    ],
+    "shape": "smooth",
+    "flicker": [
+      0.0,
+      0.1
+    ]
+  },
+  "camera_kick": null,
+  "sound": {
+    "description": "Two-tone wail far away, low-passed, rising and falling over several seconds, with city reverb.",
+    "layers": [
+      "siren"
+    ],
+    "gain_db": [
+      -22.0,
+      -14.0
+    ],
+    "delay_s": [
+      0.0,
+      0.0
+    ]
+  },
+  "footprint": {
+    "radius_m": [
+      0.0,
+      0.0
+    ],
+    "height_m": [
+      0.0,
+      0.0
+    ],
+    "screen": "high",
+    "light": "cool"
+  },
+  "place": {
+    "band": "high",
+    "on": "road",
+    "distance_m": [
+      1500,
+      4000
+    ],
+    "see_height_m": 3.0,
+    "visible": false,
+    "text": false
+  },
+  "events": [
+    {
+      "name": "pulse",
+      "type": "flash",
+      "offset_s": 0.0,
+      "count": [
+        3,
+        5
+      ],
+      "gap_s": [
+        0.9,
+        1.2
+      ],
+      "fields": {
+        "dur_s": [
+          0.35,
+          0.55
+        ],
+        "amp": [
+          0.02,
+          0.05
+        ]
+      }
+    }
+  ],
+  "pending": [
+    "sound: siren source (needs a registered type)"
+  ]
+}

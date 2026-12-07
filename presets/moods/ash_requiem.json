@@ -1,0 +1,30 @@
+{
+  "_description": "Grey noon under falling ash: burnt blocks, black windows and a slow sinking towards the fires.",
+  "_notes": "Calm enough for text; the descent rewards a tall subject. Wedge: no orbit, so no wedge risk. A mood binds one choice of look, atmosphere, damage, camera, plane recipes and events; `cli mood <slug> ash_requiem` writes it into a scene as one merge patch.",
+  "_palette": "Desaturated bone and charcoal; the only warmth is the fire. Reads as a funeral at midday.",
+  "look": "ashen-noon",
+  "atmosphere": "falling_ash",
+  "damage": "burnt_blocks",
+  "camera": "slow_descent",
+  "planes": {
+    "extreme_foreground": "xfg_cables_and_ash",
+    "foreground": "fg_burnt_avenue",
+    "midground": "mid_crowd_and_fires",
+    "background": "bg_drifting_pall",
+    "far": "far_horizon_glow"
+  },
+  "events": [
+    {
+      "recipe": "smoke_column_born",
+      "t_frac": 0.18
+    },
+    {
+      "recipe": "car_fire_burst",
+      "t_frac": 0.5
+    },
+    {
+      "recipe": "distant_siren",
+      "t_frac": 0.78
+    }
+  ]
+}

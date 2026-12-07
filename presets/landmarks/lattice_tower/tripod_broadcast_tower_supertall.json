@@ -1,0 +1,33 @@
+{
+ "_sources": [
+  "https://en.wikipedia.org/wiki/Tokyo_Skytree (consulted 2026-10-25)"
+ ],
+ "_notes": "Data: height 634 m, tripod base round at about 320 m, decks at 350 m and 450 m, roof 495.2 m (antenna 138.8 m). Convention: 80 m circumscribed base diameter (about 68 m triangle side, not stated on the page), top width, curvature, deck sides, K bracing and a 7 m bar diameter (real members are tubular and thinner).",
+ "_expected": {
+  "width_m": 75.9,
+  "height_m": 634.0
+ },
+ "legs": 3,
+ "base_width_m": 80.0,
+ "top_width_m": 20.0,
+ "height_m": 634.0,
+ "curvature": 0.5,
+ "platforms": [
+  {
+   "height_m": 350,
+   "side_m": 30
+  },
+  {
+   "height_m": 450,
+   "side_m": 22
+  }
+ ],
+ "pattern": "k",
+ "panels": 8,
+ "bar_thickness_m": 7.0,
+ "antenna": {
+  "height_m": 138.8,
+  "radius_m": 3.5
+ },
+ "material": "lattice_steel"
+}

@@ -1,0 +1,26 @@
+{
+  "_description": "Dirty snow over a shelled street: a vigil by a barricade, a pull-back until the whole street is small.",
+  "_notes": "Dolly out needs a base distance of 300-600 m; check that geo.far_m covers the end of the move. A mood binds one choice of look, atmosphere, damage, camera, plane recipes and events; `cli mood <slug> snow_ash_still` writes it into a scene as one merge patch.",
+  "_palette": "Flat grey light, cold whites turned brown by ash. Stillness first, damage second.",
+  "look": "overcast",
+  "atmosphere": "dirty_snow",
+  "damage": "shelled",
+  "camera": "dolly_out",
+  "planes": {
+    "extreme_foreground": "xfg_cables_and_ash",
+    "foreground": "fg_barricade_line",
+    "midground": "mid_vigil_square",
+    "background": "bg_dead_grove",
+    "far": "far_blackout_horizon"
+  },
+  "events": [
+    {
+      "recipe": "distant_siren",
+      "t_frac": 0.4
+    },
+    {
+      "recipe": "partial_blackout",
+      "t_frac": 0.72
+    }
+  ]
+}

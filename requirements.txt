@@ -1,0 +1,10 @@
+moderngl>=5.12
+glcontext>=3.0
+numpy>=2.0
+scipy>=1.14
+opencv-python-headless>=4.10
+pillow>=10.4
+shapely>=2.0
+requests>=2.32
+pydantic>=2.7
+scikit-image>=0.24

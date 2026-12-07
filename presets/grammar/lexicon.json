@@ -1,0 +1,3309 @@
+{
+ "_description": "Artistic lexicon (G3): words of the user -> parameter ranges across several dimensions at once. Extended, never rewritten. `intent` effects are soft: they fill what the user left open (prefer = ordered candidates, a bare value = a default, a number inside a pair [lo,hi] = a range); `scene` effects are numeric operations (mul/add/set) on scene.json keys applied by src/grammar/compose.py; `events` and `props` bias what is added. Conflicts name terms that cancel each other.",
+ "version": 1,
+ "terms": [
+  {
+   "id": "melancholic",
+   "kind": "mood",
+   "es": [
+    "melancólico",
+    "melancólica",
+    "melancolía"
+   ],
+   "en": [
+    "melancholic",
+    "melancholy"
+   ],
+   "desc": "Tristeza quieta: colores apagados, aire frío, ritmo lento, poca gente y gestos pequeños.",
+   "axes": [
+    "aesthetic",
+    "narrative"
+   ],
+   "effects": {
+    "intent": {
+     "style.look": {
+      "prefer": [
+       "grey-dawn",
+       "mist",
+       "overcast",
+       "blue-night"
+      ]
+     },
+     "style.atmosphere": {
+      "prefer": [
+       "cold_fog",
+       "dust_dawn",
+       "falling_ash"
+      ]
+     },
+     "motion.pace": "slow",
+     "axes.narrative": "aftermath"
+    },
+    "scene": {
+     "grading.saturation": {
+      "mul": 0.8
+     },
+     "grading.exposure": {
+      "mul": 0.96
+     },
+     "grading.vignette": {
+      "mul": 1.15
+     },
+     "camera.drama.dolly_m": {
+      "mul": 0.6
+     },
+     "camera.drama.lateral_m": {
+      "mul": 0.7
+     },
+     "camera.drama.shake.pos_m": {
+      "mul": 0.5
+     },
+     "planes.density": {
+      "mul": 0.8
+     }
+    },
+    "events": {
+     "prefer": [
+      "distant_siren",
+      "birds_takeoff"
+     ],
+     "avoid": [
+      "car_fire_burst",
+      "aftershock"
+     ]
+    },
+    "props": [
+     {
+      "kind": "people",
+      "id": "individual",
+      "preset": "lone_waiters"
+     }
+    ]
+   },
+   "conflicts": [
+    "frantic"
+   ],
+   "weight": 1.0
+  },
+  {
+   "id": "oppressive",
+   "kind": "mood",
+   "es": [
+    "opresivo",
+    "opresiva",
+    "agobiante"
+   ],
+   "en": [
+    "oppressive",
+    "suffocating"
+   ],
+   "desc": "Peso sobre el encuadre: cielo bajo, contraste duro, viñeta fuerte, humo denso.",
+   "axes": [
+    "aesthetic"
+   ],
+   "effects": {
+    "intent": {
+     "style.look": {
+      "prefer": [
+       "storm",
+       "collapse-noir-pixel",
+       "ashen-noon"
+      ]
+     },
+     "style.atmosphere": {
+      "prefer": [
+       "oil_pall",
+       "reddish_haze",
+       "falling_ash"
+      ]
+     },
+     "motion.pace": "slow",
+     "composition.horizon": "high",
+     "composition.framing": [
+      "low_angle"
+     ]
+    },
+    "scene": {
+     "grading.contrast": {
+      "mul": 1.18
+     },
+     "grading.vignette": {
+      "mul": 1.5
+     },
+     "grading.exposure": {
+      "mul": 0.9
+     },
+     "atmosphere.haze_density": {
+      "mul": 1.6
+     },
+     "smoke.density": {
+      "mul": 1.4
+     },
+     "camera.drama.crane_m": {
+      "mul": 0.5
+     }
+    }
+   },
+   "conflicts": [
+    "hopeful",
+    "serene"
+   ],
+   "weight": 1.0
+  },
+  {
+   "id": "reverent",
+   "kind": "mood",
+   "es": [
+    "reverente",
+    "reverencial",
+    "sagrado",
+    "sagrada"
+   ],
+   "en": [
+    "reverent",
+    "sacred"
+   ],
+   "desc": "Respeto ante algo mayor que las personas: luz cenital, quietud y la gente mirando al héroe.",
+   "axes": [
+    "aesthetic",
+    "narrative"
+   ],
+   "effects": {
+    "intent": {
+     "style.look": {
+      "prefer": [
+       "golden-hour",
+       "amber-dusk",
+       "dawn"
+      ]
+     },
+     "style.atmosphere": {
+      "prefer": [
+       "light_shafts_smoke",
+       "dust_dawn"
+      ]
+     },
+     "motion.pace": "slow",
+     "composition.framing": [
+      "centered",
+      "low_angle"
+     ],
+     "axes.narrative": "vigil"
+    },
+    "scene": {
+     "grading.exposure": {
+      "mul": 1.02
+     },
+     "grading.warm_bias": {
+      "add": 0.05
+     },
+     "camera.drama.dolly_m": {
+      "mul": 0.8
+     },
+     "camera.drama.shake.pos_m": {
+      "mul": 0.3
+     },
+     "atmosphere.ash_density": {
+      "mul": 0.6
+     }
+    },
+    "events": {
+     "prefer": [
+      "distant_siren"
+     ],
+     "avoid": [
+      "car_fire_burst",
+      "cable_spark",
+      "aftershock"
+     ]
+    },
+    "props": [
+     {
+      "kind": "people",
+      "id": "mourning_group",
+      "preset": "candle_vigil"
+     }
+    ]
+   },
+   "conflicts": [
+    "frantic"
+   ],
+   "weight": 1.0
+  },
+  {
+   "id": "intimate",
+   "kind": "mood",
+   "es": [
+    "íntimo",
+    "íntima",
+    "recogido"
+   ],
+   "en": [
+    "intimate",
+    "close"
+   ],
+   "desc": "Escala humana: cámara baja y cercana, pocos elementos y un foco claro.",
+   "axes": [
+    "structural",
+    "aesthetic"
+   ],
+   "effects": {
+    "intent": {
+     "composition.framing": [
+      "low_angle",
+      "deep"
+     ],
+     "motion.pace": "slow",
+     "composition.focus": "people"
+    },
+    "scene": {
+     "camera.drama.dolly_m": {
+      "mul": 0.5
+     },
+     "camera.drama.lateral_m": {
+      "mul": 0.5
+     },
+     "planes.density": {
+      "mul": 0.7
+     },
+     "grading.vignette": {
+      "mul": 1.2
+     }
+    },
+    "props": [
+     {
+      "kind": "people",
+      "id": "small_group",
+      "preset": "huddles"
+     }
+    ]
+   },
+   "conflicts": [
+    "elevated",
+    "monumental"
+   ],
+   "weight": 1.0
+  },
+  {
+   "id": "monumental",
+   "kind": "scale",
+   "es": [
+    "monumental",
+    "colosal",
+    "imponente"
+   ],
+   "en": [
+    "monumental",
+    "imposing"
+   ],
+   "desc": "El héroe domina: encuadre amplio y bajo, escala enorme frente a la gente.",
+   "axes": [
+    "structural",
+    "aesthetic"
+   ],
+   "effects": {
+    "intent": {
+     "composition.framing": [
+      "wide",
+      "low_angle"
+     ],
+     "composition.focus": "landmark",
+     "composition.horizon": "mid"
+    },
+    "scene": {
+     "camera.drama.crane_m": {
+      "mul": 1.3
+     },
+     "camera.drama.dolly_m": {
+      "mul": 0.8
+     },
+     "grading.contrast": {
+      "mul": 1.08
+     },
+     "atmosphere.haze_density": {
+      "mul": 1.1
+     }
+    }
+   },
+   "conflicts": [
+    "claustrophobic",
+    "intimate"
+   ],
+   "weight": 1.0
+  },
+  {
+   "id": "desolate",
+   "kind": "mood",
+   "es": [
+    "desolado",
+    "desolada",
+    "desolación",
+    "yermo"
+   ],
+   "en": [
+    "desolate",
+    "barren"
+   ],
+   "desc": "Nadie queda: espacio abierto, escombro, polvo y cielo grande.",
+   "axes": [
+    "structural",
+    "narrative"
+   ],
+   "effects": {
+    "intent": {
+     "style.look": {
+      "prefer": [
+       "ashen-noon",
+       "overcast",
+       "noir-day"
+      ]
+     },
+     "style.atmosphere": {
+      "prefer": [
+       "dust_dawn",
+       "dirty_snow",
+       "falling_ash"
+      ]
+     },
+     "motion.pace": "slow",
+     "axes.narrative": "aftermath",
+     "world.damage": 0.7,
+     "axes.structural": "ruin_field"
+    },
+    "scene": {
+     "planes.density": {
+      "mul": 0.6
+     },
+     "grading.saturation": {
+      "mul": 0.7
+     },
+     "atmosphere.ash_density": {
+      "mul": 1.3
+     }
+    },
+    "events": {
+     "prefer": [
+      "dust_wave",
+      "birds_takeoff"
+     ],
+     "avoid": []
+    },
+    "props": [
+     {
+      "kind": "detail",
+      "id": "rubble_heap",
+      "preset": "collapsed_masonry_mound"
+     },
+     {
+      "kind": "detail",
+      "id": "dead_tree",
+      "preset": "charred_trunk"
+     }
+    ]
+   },
+   "conflicts": [
+    "crowded"
+   ],
+   "weight": 1.0
+  },
+  {
+   "id": "tense",
+   "kind": "mood",
+   "es": [
+    "tenso",
+    "tensa",
+    "tensión",
+    "amenazante"
+   ],
+   "en": [
+    "tense",
+    "threatening"
+   ],
+   "desc": "Algo va a pasar: ritmo contenido que acelera, contraste alto, luz cortada.",
+   "axes": [
+    "narrative"
+   ],
+   "effects": {
+    "intent": {
+     "motion.pace": "tense",
+     "axes.narrative": "tension",
+     "style.look": {
+      "prefer": [
+       "storm",
+       "collapse-noir-pixel",
+       "blue-night"
+      ]
+     }
+    },
+    "scene": {
+     "grading.contrast": {
+      "mul": 1.12
+     },
+     "camera.drama.shake.pos_m": {
+      "mul": 1.8
+     },
+     "camera.drama.dolly_m": {
+      "mul": 1.2
+     },
+     "grading.vignette": {
+      "mul": 1.2
+     }
+    },
+    "events": {
+     "prefer": [
+      "partial_blackout",
+      "drone_sweep",
+      "distant_siren"
+     ],
+     "avoid": [
+      "birds_takeoff"
+     ]
+    },
+    "props": [
+     {
+      "kind": "people",
+      "id": "patrol",
+      "preset": "checkpoint"
+     }
+    ]
+   },
+   "conflicts": [
+    "serene",
+    "slow",
+    "still"
+   ],
+   "weight": 1.0
+  },
+  {
+   "id": "serene",
+   "kind": "mood",
+   "es": [
+    "sereno",
+    "serena",
+    "apacible",
+    "en calma"
+   ],
+   "en": [
+    "serene",
+    "peaceful",
+    "calm"
+   ],
+   "desc": "Calma sin amenaza: luz suave, movimiento mínimo, aire limpio.",
+   "axes": [
+    "narrative"
+   ],
+   "effects": {
+    "intent": {
+     "motion.pace": "slow",
+     "axes.narrative": "calm",
+     "style.look": {
+      "prefer": [
+       "dawn",
+       "golden-hour",
+       "mist"
+      ]
+     },
+     "style.atmosphere": {
+      "prefer": [
+       "light_shafts_smoke",
+       "salt_mist",
+       "cold_fog"
+      ]
+     }
+    },
+    "scene": {
+     "grading.contrast": {
+      "mul": 0.94
+     },
+     "camera.drama.shake.pos_m": {
+      "mul": 0.2
+     },
+     "smoke.density": {
+      "mul": 0.6
+     },
+     "fires.global_intensity": {
+      "mul": 0.5
+     }
+    },
+    "events": {
+     "prefer": [
+      "birds_takeoff"
+     ],
+     "avoid": [
+      "facade_collapse",
+      "car_fire_burst",
+      "aftershock"
+     ]
+    }
+   },
+   "conflicts": [
+    "catastrophic",
+    "frantic",
+    "harsh",
+    "oppressive",
+    "tense"
+   ],
+   "weight": 1.0
+  },
+  {
+   "id": "eerie",
+   "kind": "mood",
+   "es": [
+    "inquietante",
+    "siniestro",
+    "siniestra",
+    "extraño"
+   ],
+   "en": [
+    "eerie",
+    "uncanny",
+    "sinister"
+   ],
+   "desc": "Incomodidad sin causa visible: luz que no cuadra, silencio, cosas fuera de sitio.",
+   "axes": [
+    "aesthetic"
+   ],
+   "effects": {
+    "intent": {
+     "style.look": {
+      "prefer": [
+       "bruised-violet",
+       "blue-night",
+       "mist"
+      ]
+     },
+     "style.atmosphere": {
+      "prefer": [
+       "cold_fog",
+       "oil_pall"
+      ]
+     },
+     "motion.pace": "slow"
+    },
+    "scene": {
+     "grading.saturation": {
+      "mul": 0.85
+     },
+     "grading.warm_bias": {
+      "add": -0.05
+     },
+     "atmosphere.haze_density": {
+      "mul": 1.3
+     },
+     "grading.shadow_lift": {
+      "mul": 1.3
+     }
+    },
+    "events": {
+     "prefer": [
+      "distant_siren",
+      "partial_blackout",
+      "green_flare"
+     ],
+     "avoid": []
+    }
+   },
+   "conflicts": [],
+   "weight": 1.0
+  },
+  {
+   "id": "nostalgic",
+   "kind": "mood",
+   "es": [
+    "nostálgico",
+    "nostálgica",
+    "añoranza"
+   ],
+   "en": [
+    "nostalgic",
+    "wistful"
+   ],
+   "desc": "Mirar atrás: luz dorada gastada, grano suave, color descolorido.",
+   "axes": [
+    "aesthetic"
+   ],
+   "effects": {
+    "intent": {
+     "style.look": {
+      "prefer": [
+       "golden-hour",
+       "amber-dusk",
+       "dawn"
+      ]
+     },
+     "style.atmosphere": {
+      "prefer": [
+       "dust_dawn",
+       "light_shafts_smoke"
+      ]
+     }
+    },
+    "scene": {
+     "grading.warm_bias": {
+      "add": 0.06
+     },
+     "grading.saturation": {
+      "mul": 0.82
+     },
+     "grading.halation_amount": {
+      "mul": 1.5
+     },
+     "grading.bloom_amount": {
+      "mul": 1.2
+     }
+    }
+   },
+   "conflicts": [],
+   "weight": 1.0
+  },
+  {
+   "id": "solemn",
+   "kind": "mood",
+   "es": [
+    "solemne",
+    "grave",
+    "austero"
+   ],
+   "en": [
+    "solemn",
+    "austere"
+   ],
+   "desc": "Gravedad ceremonial: simetría, quietud, poco color.",
+   "axes": [
+    "aesthetic"
+   ],
+   "effects": {
+    "intent": {
+     "composition.framing": [
+      "centered"
+     ],
+     "motion.pace": "slow",
+     "style.look": {
+      "prefer": [
+       "noir-day",
+       "overcast",
+       "blue-night"
+      ]
+     }
+    },
+    "scene": {
+     "grading.saturation": {
+      "mul": 0.75
+     },
+     "camera.drama.lateral_m": {
+      "mul": 0.4
+     },
+     "camera.drama.shake.pos_m": {
+      "mul": 0.3
+     }
+    },
+    "events": {
+     "prefer": [],
+     "avoid": [
+      "cable_spark",
+      "car_fire_burst"
+     ]
+    },
+    "props": [
+     {
+      "kind": "people",
+      "id": "lantern_bearers",
+      "preset": "slow_procession"
+     }
+    ]
+   },
+   "conflicts": [],
+   "weight": 1.0
+  },
+  {
+   "id": "lonely",
+   "kind": "mood",
+   "es": [
+    "solitario",
+    "solitaria",
+    "soledad",
+    "aislado"
+   ],
+   "en": [
+    "lonely",
+    "isolated",
+    "solitary",
+    "lone"
+   ],
+   "desc": "Una persona frente a lo enorme: gente mínima y espacio vacío alrededor.",
+   "axes": [
+    "structural",
+    "narrative"
+   ],
+   "effects": {
+    "intent": {
+     "composition.framing": [
+      "wide"
+     ],
+     "motion.pace": "slow",
+     "composition.focus": "person"
+    },
+    "scene": {
+     "planes.density": {
+      "mul": 0.55
+     },
+     "camera.drama.dolly_m": {
+      "mul": 0.6
+     }
+    },
+    "props": [
+     {
+      "kind": "people",
+      "id": "individual",
+      "preset": "night_walkers"
+     }
+    ]
+   },
+   "conflicts": [
+    "crowded"
+   ],
+   "weight": 1.0
+  },
+  {
+   "id": "bleak",
+   "kind": "mood",
+   "es": [
+    "sombrío",
+    "sombría",
+    "lúgubre",
+    "tétrico"
+   ],
+   "en": [
+    "bleak",
+    "gloomy",
+    "grim"
+   ],
+   "desc": "Sin esperanza visible: cielo apagado, tonos terrosos y negros.",
+   "axes": [
+    "aesthetic"
+   ],
+   "effects": {
+    "intent": {
+     "style.look": {
+      "prefer": [
+       "collapse-noir-pixel",
+       "ashen-noon",
+       "storm"
+      ]
+     },
+     "style.atmosphere": {
+      "prefer": [
+       "oil_pall",
+       "falling_ash",
+       "dirty_snow"
+      ]
+     }
+    },
+    "scene": {
+     "grading.exposure": {
+      "mul": 0.9
+     },
+     "grading.saturation": {
+      "mul": 0.7
+     },
+     "grading.contrast": {
+      "mul": 1.1
+     },
+     "atmosphere.haze_density": {
+      "mul": 1.3
+     }
+    }
+   },
+   "conflicts": [
+    "hopeful"
+   ],
+   "weight": 1.0
+  },
+  {
+   "id": "weary",
+   "kind": "mood",
+   "es": [
+    "cansado",
+    "cansada",
+    "agotado",
+    "fatigado"
+   ],
+   "en": [
+    "weary",
+    "exhausted"
+   ],
+   "desc": "Cuerpos que no pueden más: gente sentada o arrastrando el paso, ritmo lento.",
+   "axes": [
+    "narrative"
+   ],
+   "effects": {
+    "intent": {
+     "motion.pace": "slow",
+     "axes.narrative": "aftermath"
+    },
+    "scene": {
+     "camera.drama.dolly_m": {
+      "mul": 0.7
+     }
+    },
+    "events": {
+     "prefer": [],
+     "avoid": [
+      "facade_collapse"
+     ]
+    },
+    "props": [
+     {
+      "kind": "people",
+      "id": "seated",
+      "preset": "waiting_rows"
+     },
+     {
+      "kind": "people",
+      "id": "exodus",
+      "preset": "night_trek"
+     }
+    ]
+   },
+   "conflicts": [
+    "frantic"
+   ],
+   "weight": 1.0
+  },
+  {
+   "id": "hopeful",
+   "kind": "mood",
+   "es": [
+    "esperanzador",
+    "esperanza",
+    "luminoso",
+    "luminosa"
+   ],
+   "en": [
+    "hopeful",
+    "luminous"
+   ],
+   "desc": "Una apertura: luz que entra, color algo más vivo, gente que reconstruye.",
+   "axes": [
+    "narrative",
+    "aesthetic"
+   ],
+   "effects": {
+    "intent": {
+     "style.look": {
+      "prefer": [
+       "dawn",
+       "golden-hour"
+      ]
+     },
+     "style.atmosphere": {
+      "prefer": [
+       "light_shafts_smoke",
+       "dust_dawn"
+      ]
+     },
+     "axes.narrative": "transformation"
+    },
+    "scene": {
+     "grading.saturation": {
+      "mul": 1.1
+     },
+     "grading.exposure": {
+      "mul": 1.05
+     },
+     "smoke.density": {
+      "mul": 0.6
+     }
+    },
+    "events": {
+     "prefer": [
+      "birds_takeoff"
+     ],
+     "avoid": [
+      "facade_collapse"
+     ]
+    },
+    "props": [
+     {
+      "kind": "people",
+      "id": "rubble_clearing",
+      "preset": "bucket_chain"
+     }
+    ]
+   },
+   "conflicts": [
+    "bleak",
+    "oppressive"
+   ],
+   "weight": 1.0
+  },
+  {
+   "id": "cold",
+   "kind": "light",
+   "es": [
+    "frío",
+    "fría",
+    "gélido"
+   ],
+   "en": [
+    "cold",
+    "icy"
+   ],
+   "desc": "Luz azulada y sombras frías.",
+   "axes": [
+    "aesthetic"
+   ],
+   "effects": {
+    "intent": {
+     "style.look": {
+      "prefer": [
+       "blue-night",
+       "grey-dawn",
+       "mist"
+      ]
+     },
+     "style.atmosphere": {
+      "prefer": [
+       "cold_fog",
+       "dirty_snow",
+       "salt_mist"
+      ]
+     },
+     "style.light": [
+      "cold"
+     ]
+    },
+    "scene": {
+     "grading.warm_bias": {
+      "add": -0.08
+     },
+     "grading.saturation": {
+      "mul": 0.88
+     }
+    }
+   },
+   "conflicts": [
+    "golden",
+    "reddish",
+    "warm"
+   ],
+   "weight": 1.0
+  },
+  {
+   "id": "warm",
+   "kind": "light",
+   "es": [
+    "cálido",
+    "cálida",
+    "ámbar",
+    "ambar"
+   ],
+   "en": [
+    "warm",
+    "amber"
+   ],
+   "desc": "Luz ámbar y sombras tostadas.",
+   "axes": [
+    "aesthetic"
+   ],
+   "effects": {
+    "intent": {
+     "style.look": {
+      "prefer": [
+       "amber-dusk",
+       "golden-hour"
+      ]
+     },
+     "style.atmosphere": {
+      "prefer": [
+       "reddish_haze",
+       "dust_dawn"
+      ]
+     },
+     "style.light": [
+      "warm"
+     ]
+    },
+    "scene": {
+     "grading.warm_bias": {
+      "add": 0.08
+     },
+     "grading.halation_amount": {
+      "mul": 1.3
+     }
+    }
+   },
+   "conflicts": [
+    "cold",
+    "monochrome",
+    "snowy"
+   ],
+   "weight": 1.0
+  },
+  {
+   "id": "reddish",
+   "kind": "light",
+   "es": [
+    "rojizo",
+    "rojiza",
+    "rojo",
+    "carmesí"
+   ],
+   "en": [
+    "reddish",
+    "crimson",
+    "red"
+   ],
+   "desc": "Cielo y aire teñidos de rojo; fiebre, alarma o brasas.",
+   "axes": [
+    "aesthetic"
+   ],
+   "effects": {
+    "intent": {
+     "style.look": {
+      "prefer": [
+       "amber-dusk",
+       "collapse-noir-pixel",
+       "ashen-noon"
+      ]
+     },
+     "style.atmosphere": {
+      "prefer": [
+       "reddish_haze",
+       "oil_pall"
+      ]
+     },
+     "style.light": [
+      "reddish"
+     ]
+    },
+    "scene": {
+     "grading.warm_bias": {
+      "add": 0.12
+     },
+     "atmosphere.ember_density": {
+      "mul": 1.5
+     },
+     "fires.global_intensity": {
+      "mul": 1.2
+     }
+    }
+   },
+   "conflicts": [
+    "cold",
+    "monochrome",
+    "snowy"
+   ],
+   "weight": 1.0
+  },
+  {
+   "id": "golden",
+   "kind": "light",
+   "es": [
+    "dorado",
+    "dorada",
+    "hora dorada"
+   ],
+   "en": [
+    "golden",
+    "golden hour"
+   ],
+   "desc": "Sol bajo y largo: sombras alargadas, polvo en el aire.",
+   "axes": [
+    "aesthetic"
+   ],
+   "effects": {
+    "intent": {
+     "style.look": {
+      "prefer": [
+       "golden-hour",
+       "amber-dusk"
+      ]
+     },
+     "style.atmosphere": {
+      "prefer": [
+       "dust_dawn",
+       "light_shafts_smoke"
+      ]
+     },
+     "style.light": [
+      "golden"
+     ]
+    },
+    "scene": {
+     "grading.warm_bias": {
+      "add": 0.1
+     },
+     "grading.exposure": {
+      "mul": 1.05
+     },
+     "grading.bloom_amount": {
+      "mul": 1.3
+     }
+    }
+   },
+   "conflicts": [
+    "cold",
+    "monochrome",
+    "nocturnal"
+   ],
+   "weight": 1.0
+  },
+  {
+   "id": "dim",
+   "kind": "light",
+   "es": [
+    "tenue",
+    "penumbra",
+    "oscuro",
+    "oscura"
+   ],
+   "en": [
+    "dim",
+    "dark",
+    "low-key"
+   ],
+   "desc": "Poca luz y contraste de puntos: los focos mandan.",
+   "axes": [
+    "aesthetic"
+   ],
+   "effects": {
+    "intent": {
+     "style.look": {
+      "prefer": [
+       "collapse-noir-pixel",
+       "blue-night"
+      ]
+     },
+     "style.atmosphere": {
+      "prefer": [
+       "clean_night_embers",
+       "cold_fog"
+      ]
+     }
+    },
+    "scene": {
+     "grading.exposure": {
+      "mul": 0.85
+     },
+     "grading.shadow_lift": {
+      "mul": 0.8
+     },
+     "grading.vignette": {
+      "mul": 1.25
+     }
+    }
+   },
+   "conflicts": [],
+   "weight": 0.7
+  },
+  {
+   "id": "harsh",
+   "kind": "light",
+   "es": [
+    "áspero",
+    "áspera",
+    "cruda",
+    "duro"
+   ],
+   "en": [
+    "harsh",
+    "raw",
+    "stark"
+   ],
+   "desc": "Luz dura sin suavizar: sombras cortadas, alto contraste.",
+   "axes": [
+    "aesthetic"
+   ],
+   "effects": {
+    "intent": {
+     "style.look": {
+      "prefer": [
+       "noir-day",
+       "ashen-noon",
+       "storm"
+      ]
+     }
+    },
+    "scene": {
+     "grading.contrast": {
+      "mul": 1.2
+     },
+     "grading.s_curve": {
+      "mul": 1.2
+     },
+     "grading.bloom_amount": {
+      "mul": 0.7
+     },
+     "grading.saturation": {
+      "mul": 0.85
+     }
+    }
+   },
+   "conflicts": [
+    "foggy",
+    "serene"
+   ],
+   "weight": 1.0
+  },
+  {
+   "id": "nocturnal",
+   "kind": "light",
+   "es": [
+    "nocturno",
+    "nocturna",
+    "noche",
+    "de noche"
+   ],
+   "en": [
+    "nocturnal",
+    "night",
+    "at night"
+   ],
+   "desc": "Noche cerrada con luces puntuales.",
+   "axes": [
+    "aesthetic"
+   ],
+   "effects": {
+    "intent": {
+     "style.look": {
+      "prefer": [
+       "collapse-noir-pixel",
+       "blue-night",
+       "bruised-violet"
+      ]
+     },
+     "style.atmosphere": {
+      "prefer": [
+       "clean_night_embers",
+       "cold_fog"
+      ]
+     }
+    },
+    "scene": {
+     "grading.exposure": {
+      "mul": 0.88
+     },
+     "fires.global_intensity": {
+      "mul": 1.1
+     }
+    }
+   },
+   "conflicts": [
+    "golden"
+   ],
+   "weight": 0.8
+  },
+  {
+   "id": "dawn",
+   "kind": "light",
+   "es": [
+    "amanecer",
+    "alba",
+    "madrugada"
+   ],
+   "en": [
+    "dawn",
+    "daybreak"
+   ],
+   "desc": "Luz baja y fría que sube: horizonte claro.",
+   "axes": [
+    "aesthetic"
+   ],
+   "effects": {
+    "intent": {
+     "style.look": {
+      "prefer": [
+       "grey-dawn",
+       "dawn"
+      ]
+     },
+     "style.atmosphere": {
+      "prefer": [
+       "dust_dawn",
+       "cold_fog",
+       "light_shafts_smoke"
+      ]
+     }
+    },
+    "scene": {
+     "grading.exposure": {
+      "mul": 1.0
+     },
+     "grading.saturation": {
+      "mul": 0.8
+     }
+    }
+   },
+   "conflicts": [],
+   "weight": 1.0
+  },
+  {
+   "id": "dusk",
+   "kind": "light",
+   "es": [
+    "atardecer",
+    "crepúsculo",
+    "ocaso"
+   ],
+   "en": [
+    "dusk",
+    "sunset",
+    "twilight"
+   ],
+   "desc": "Última luz cálida contra el cielo que se apaga.",
+   "axes": [
+    "aesthetic"
+   ],
+   "effects": {
+    "intent": {
+     "style.look": {
+      "prefer": [
+       "amber-dusk",
+       "bruised-violet",
+       "golden-hour"
+      ]
+     },
+     "style.atmosphere": {
+      "prefer": [
+       "dust_dawn",
+       "reddish_haze"
+      ]
+     }
+    },
+    "scene": {
+     "grading.warm_bias": {
+      "add": 0.07
+     }
+    }
+   },
+   "conflicts": [],
+   "weight": 1.0
+  },
+  {
+   "id": "backlit",
+   "kind": "light",
+   "es": [
+    "a contraluz",
+    "contraluz",
+    "silueta"
+   ],
+   "en": [
+    "backlit",
+    "silhouetted"
+   ],
+   "desc": "El héroe como silueta contra un cielo claro.",
+   "axes": [
+    "aesthetic"
+   ],
+   "effects": {
+    "intent": {
+     "composition.framing": [
+      "centered"
+     ],
+     "style.look": {
+      "prefer": [
+       "amber-dusk",
+       "grey-dawn",
+       "dawn"
+      ]
+     }
+    },
+    "scene": {
+     "grading.bloom_amount": {
+      "mul": 1.5
+     },
+     "grading.halation_amount": {
+      "mul": 1.5
+     },
+     "grading.contrast": {
+      "mul": 1.1
+     }
+    }
+   },
+   "conflicts": [],
+   "weight": 1.0
+  },
+  {
+   "id": "slow",
+   "kind": "rhythm",
+   "es": [
+    "lento",
+    "lenta",
+    "despacio",
+    "pausado"
+   ],
+   "en": [
+    "slow",
+    "unhurried"
+   ],
+   "desc": "Movimiento de cámara y eventos espaciados.",
+   "axes": [
+    "narrative"
+   ],
+   "effects": {
+    "intent": {
+     "motion.pace": "slow"
+    },
+    "scene": {
+     "camera.drama.dolly_m": {
+      "mul": 0.6
+     },
+     "camera.drama.lateral_m": {
+      "mul": 0.6
+     },
+     "camera.drama.shake.pos_m": {
+      "mul": 0.5
+     }
+    }
+   },
+   "conflicts": [
+    "frantic",
+    "tense"
+   ],
+   "weight": 1.0
+  },
+  {
+   "id": "still",
+   "kind": "rhythm",
+   "es": [
+    "quieto",
+    "quieta",
+    "inmóvil",
+    "estático"
+   ],
+   "en": [
+    "still",
+    "static",
+    "motionless"
+   ],
+   "desc": "Casi nada se mueve; solo lo vivo del aire.",
+   "axes": [
+    "narrative"
+   ],
+   "effects": {
+    "intent": {
+     "motion.pace": "still"
+    },
+    "scene": {
+     "camera.drama.dolly_m": {
+      "mul": 0.0
+     },
+     "camera.drama.crane_m": {
+      "mul": 0.0
+     },
+     "camera.drama.lateral_m": {
+      "mul": 0.0
+     },
+     "camera.drama.shake.pos_m": {
+      "mul": 0.2
+     }
+    }
+   },
+   "conflicts": [
+    "frantic",
+    "restless",
+    "tense"
+   ],
+   "weight": 1.0
+  },
+  {
+   "id": "frantic",
+   "kind": "rhythm",
+   "es": [
+    "frenético",
+    "frenética",
+    "caótico",
+    "caótica",
+    "caos"
+   ],
+   "en": [
+    "frantic",
+    "chaotic",
+    "frenzied",
+    "chaos"
+   ],
+   "desc": "Cámara nerviosa y eventos seguidos.",
+   "axes": [
+    "narrative"
+   ],
+   "effects": {
+    "intent": {
+     "motion.pace": "frantic",
+     "axes.narrative": "catastrophe"
+    },
+    "scene": {
+     "camera.drama.shake.pos_m": {
+      "mul": 2.5
+     },
+     "camera.drama.dolly_m": {
+      "mul": 1.6
+     },
+     "grading.contrast": {
+      "mul": 1.1
+     }
+    },
+    "events": {
+     "prefer": [
+      "car_fire_burst",
+      "aftershock",
+      "facade_collapse"
+     ],
+     "avoid": []
+    }
+   },
+   "conflicts": [
+    "melancholic",
+    "reverent",
+    "serene",
+    "slow",
+    "still",
+    "vigil",
+    "weary"
+   ],
+   "weight": 1.0
+  },
+  {
+   "id": "drifting",
+   "kind": "rhythm",
+   "es": [
+    "a la deriva",
+    "flotante",
+    "etéreo",
+    "etérea"
+   ],
+   "en": [
+    "drifting",
+    "floating",
+    "ethereal"
+   ],
+   "desc": "Deslizamiento suave y continuo, sin golpes.",
+   "axes": [
+    "narrative"
+   ],
+   "effects": {
+    "intent": {
+     "motion.pace": "slow",
+     "motion.camera_moves": [
+      "orbit"
+     ]
+    },
+    "scene": {
+     "camera.drama.lateral_m": {
+      "mul": 1.3
+     },
+     "camera.drama.dolly_m": {
+      "mul": 0.4
+     },
+     "camera.drama.shake.pos_m": {
+      "mul": 0.2
+     }
+    }
+   },
+   "conflicts": [],
+   "weight": 1.0
+  },
+  {
+   "id": "restless",
+   "kind": "rhythm",
+   "es": [
+    "inquieto",
+    "inquieta",
+    "nervioso"
+   ],
+   "en": [
+    "restless",
+    "uneasy"
+   ],
+   "desc": "Cámara que no se asienta y gente que no para.",
+   "axes": [
+    "narrative"
+   ],
+   "effects": {
+    "intent": {
+     "motion.pace": "tense"
+    },
+    "scene": {
+     "camera.drama.shake.pos_m": {
+      "mul": 1.5
+     }
+    },
+    "events": {
+     "prefer": [
+      "drone_sweep",
+      "partial_blackout"
+     ],
+     "avoid": []
+    }
+   },
+   "conflicts": [
+    "still"
+   ],
+   "weight": 1.0
+  },
+  {
+   "id": "vast",
+   "kind": "scale",
+   "es": [
+    "inmenso",
+    "inmensa",
+    "vasto",
+    "vasta",
+    "abierto"
+   ],
+   "en": [
+    "vast",
+    "expansive",
+    "open"
+   ],
+   "desc": "Horizonte grande y poco en cuadro.",
+   "axes": [
+    "structural"
+   ],
+   "effects": {
+    "intent": {
+     "composition.framing": [
+      "wide"
+     ],
+     "composition.horizon": "low"
+    },
+    "scene": {
+     "planes.density": {
+      "mul": 0.7
+     },
+     "camera.drama.crane_m": {
+      "mul": 1.2
+     }
+    }
+   },
+   "conflicts": [
+    "claustrophobic"
+   ],
+   "weight": 1.0
+  },
+  {
+   "id": "claustrophobic",
+   "kind": "scale",
+   "es": [
+    "claustrofóbico",
+    "claustrofóbica",
+    "angosto",
+    "encerrado"
+   ],
+   "en": [
+    "claustrophobic",
+    "confined",
+    "cramped"
+   ],
+   "desc": "Muros cerca, cielo tapado, poco aire.",
+   "axes": [
+    "structural"
+   ],
+   "effects": {
+    "intent": {
+     "composition.framing": [
+      "deep",
+      "low_angle"
+     ],
+     "composition.horizon": "high"
+    },
+    "scene": {
+     "planes.density": {
+      "mul": 1.3
+     },
+     "atmosphere.haze_density": {
+      "mul": 1.3
+     },
+     "grading.vignette": {
+      "mul": 1.4
+     }
+    }
+   },
+   "conflicts": [
+    "monumental",
+    "vast"
+   ],
+   "weight": 1.0
+  },
+  {
+   "id": "empty",
+   "kind": "scale",
+   "es": [
+    "vacío",
+    "vacía",
+    "despoblado",
+    "nadie",
+    "sin gente",
+    "casi sin gente",
+    "sin nadie"
+   ],
+   "en": [
+    "empty",
+    "deserted",
+    "abandoned streets",
+    "no people",
+    "without people",
+    "nobody"
+   ],
+   "desc": "Sin gente: la ciudad sola.",
+   "axes": [
+    "structural"
+   ],
+   "effects": {
+    "intent": {
+     "world.damage": 0.5
+    },
+    "scene": {
+     "planes.density": {
+      "mul": 0.6
+     },
+     "fires.global_intensity": {
+      "mul": 0.6
+     }
+    }
+   },
+   "conflicts": [
+    "crowded"
+   ],
+   "weight": 1.0
+  },
+  {
+   "id": "crowded",
+   "kind": "scale",
+   "es": [
+    "multitudinario",
+    "multitud",
+    "masa",
+    "abarrotado",
+    "llena de gente",
+    "lleno de gente"
+   ],
+   "en": [
+    "crowded",
+    "massed",
+    "teeming"
+   ],
+   "desc": "Mucha gente: la masa como material.",
+   "axes": [
+    "structural"
+   ],
+   "effects": {
+    "intent": {
+     "composition.focus": "crowd"
+    },
+    "scene": {
+     "planes.density": {
+      "mul": 1.3
+     }
+    },
+    "props": [
+     {
+      "kind": "people",
+      "id": "dense_mass",
+      "preset": "packed_square"
+     },
+     {
+      "kind": "people",
+      "id": "exodus",
+      "preset": "road_flight"
+     }
+    ]
+   },
+   "conflicts": [
+    "abandoned",
+    "desolate",
+    "empty",
+    "lonely"
+   ],
+   "weight": 1.0
+  },
+  {
+   "id": "elevated",
+   "kind": "scale",
+   "es": [
+    "elevado",
+    "desde arriba",
+    "cenital",
+    "a vista de pájaro"
+   ],
+   "en": [
+    "elevated",
+    "aerial",
+    "from above"
+   ],
+   "desc": "Cámara alta que lee la ciudad como plano.",
+   "axes": [
+    "structural"
+   ],
+   "effects": {
+    "intent": {
+     "composition.framing": [
+      "wide"
+     ],
+     "motion.camera_moves": [
+      "rise"
+     ]
+    },
+    "scene": {
+     "camera.drama.crane_m": {
+      "mul": 1.5
+     }
+    }
+   },
+   "conflicts": [
+    "intimate"
+   ],
+   "weight": 1.0
+  },
+  {
+   "id": "low_angle",
+   "kind": "scale",
+   "es": [
+    "a ras de suelo",
+    "contrapicado",
+    "desde abajo"
+   ],
+   "en": [
+    "low angle",
+    "ground level",
+    "from below"
+   ],
+   "desc": "Cámara baja: el mundo se alza sobre quien mira.",
+   "axes": [
+    "structural"
+   ],
+   "effects": {
+    "intent": {
+     "composition.framing": [
+      "low_angle"
+     ],
+     "composition.horizon": "high"
+    },
+    "scene": {
+     "camera.drama.crane_m": {
+      "mul": 0.4
+     }
+    }
+   },
+   "conflicts": [],
+   "weight": 1.0
+  },
+  {
+   "id": "rusted",
+   "kind": "material",
+   "es": [
+    "oxidado",
+    "oxidada",
+    "herrumbroso",
+    "corroído"
+   ],
+   "en": [
+    "rusted",
+    "corroded"
+   ],
+   "desc": "Metal comido: ocres, rojos sucios y verdín.",
+   "axes": [
+    "aesthetic",
+    "structural"
+   ],
+   "effects": {
+    "intent": {
+     "style.look": {
+      "prefer": [
+       "amber-dusk",
+       "ashen-noon"
+      ]
+     },
+     "world.damage": 0.5
+    },
+    "scene": {
+     "grading.warm_bias": {
+      "add": 0.04
+     },
+     "grading.saturation": {
+      "mul": 0.9
+     }
+    },
+    "props": [
+     {
+      "kind": "detail",
+      "id": "wrecked_vehicle",
+      "preset": "van_burnt_out"
+     }
+    ]
+   },
+   "conflicts": [],
+   "weight": 1.0
+  },
+  {
+   "id": "abandoned",
+   "kind": "state",
+   "es": [
+    "abandonado",
+    "abandonada",
+    "deshabitado"
+   ],
+   "en": [
+    "abandoned",
+    "derelict"
+   ],
+   "desc": "Hace tiempo que nadie cuida esto.",
+   "axes": [
+    "narrative",
+    "structural"
+   ],
+   "effects": {
+    "intent": {
+     "world.damage": 0.5,
+     "axes.narrative": "aftermath",
+     "motion.pace": "slow"
+    },
+    "scene": {
+     "planes.density": {
+      "mul": 0.8
+     },
+     "fires.global_intensity": {
+      "mul": 0.5
+     }
+    },
+    "events": {
+     "prefer": [
+      "dust_wave",
+      "birds_takeoff"
+     ],
+     "avoid": [
+      "car_fire_burst"
+     ]
+    },
+    "props": [
+     {
+      "kind": "detail",
+      "id": "dead_tree",
+      "preset": "bare_broken_tree"
+     },
+     {
+      "kind": "detail",
+      "id": "stain_puddle",
+      "preset": "ash_drift"
+     }
+    ]
+   },
+   "conflicts": [
+    "crowded"
+   ],
+   "weight": 1.0
+  },
+  {
+   "id": "ruined",
+   "kind": "state",
+   "es": [
+    "en ruinas",
+    "arruinado",
+    "arruinada",
+    "derruido",
+    "derruida",
+    "ruinas",
+    "roto",
+    "rota",
+    "derrumbado",
+    "derrumbada",
+    "derrumbados",
+    "derrumbadas",
+    "destruido",
+    "destruida",
+    "destruidos",
+    "destruidas",
+    "colapsado",
+    "colapsada",
+    "colapsados",
+    "devastado",
+    "devastada"
+   ],
+   "en": [
+    "ruined",
+    "in ruins",
+    "crumbling",
+    "ruins",
+    "destroyed",
+    "devastated",
+    "collapsed"
+   ],
+   "desc": "Estructuras rotas y escombro a todas las escalas.",
+   "axes": [
+    "structural",
+    "narrative"
+   ],
+   "effects": {
+    "intent": {
+     "world.damage": 0.8,
+     "axes.narrative": "aftermath",
+     "axes.structural": "ruin_field"
+    },
+    "scene": {
+     "planes.density": {
+      "mul": 1.2
+     }
+    },
+    "events": {
+     "prefer": [
+      "dust_wave",
+      "facade_collapse"
+     ],
+     "avoid": []
+    },
+    "props": [
+     {
+      "kind": "detail",
+      "id": "rubble_heap",
+      "preset": "collapsed_masonry_mound"
+     },
+     {
+      "kind": "detail",
+      "id": "facade_fragment",
+      "preset": "scattered_pieces"
+     }
+    ]
+   },
+   "conflicts": [],
+   "weight": 1.0
+  },
+  {
+   "id": "burnt",
+   "kind": "state",
+   "es": [
+    "quemado",
+    "quemada",
+    "calcinado",
+    "incendiado",
+    "ardiendo",
+    "en llamas",
+    "llamas"
+   ],
+   "en": [
+    "burnt",
+    "charred",
+    "burning",
+    "in flames",
+    "on fire"
+   ],
+   "desc": "Fuego reciente o pasado: negros, brasas, humo.",
+   "axes": [
+    "narrative",
+    "aesthetic"
+   ],
+   "effects": {
+    "intent": {
+     "style.atmosphere": {
+      "prefer": [
+       "reddish_haze",
+       "falling_ash",
+       "oil_pall"
+      ]
+     },
+     "world.damage": 0.7
+    },
+    "scene": {
+     "fires.global_intensity": {
+      "mul": 1.4
+     },
+     "atmosphere.ember_density": {
+      "mul": 1.6
+     },
+     "atmosphere.ash_density": {
+      "mul": 1.4
+     },
+     "smoke.density": {
+      "mul": 1.3
+     }
+    },
+    "events": {
+     "prefer": [
+      "smoke_column_born",
+      "car_fire_burst"
+     ],
+     "avoid": []
+    },
+    "props": [
+     {
+      "kind": "detail",
+      "id": "wrecked_vehicle",
+      "preset": "bus_burnt_out"
+     },
+     {
+      "kind": "detail",
+      "id": "dead_tree",
+      "preset": "charred_trunk"
+     }
+    ]
+   },
+   "conflicts": [
+    "flooded"
+   ],
+   "weight": 1.0
+  },
+  {
+   "id": "flooded",
+   "kind": "state",
+   "es": [
+    "sumergido",
+    "sumergida",
+    "inundado",
+    "inundada",
+    "anegado"
+   ],
+   "en": [
+    "submerged",
+    "flooded",
+    "drowned"
+   ],
+   "desc": "El agua ha subido sobre lo construido.",
+   "axes": [
+    "structural",
+    "aesthetic"
+   ],
+   "effects": {
+    "intent": {
+     "world.water": "partial",
+     "style.atmosphere": {
+      "prefer": [
+       "salt_mist",
+       "cold_fog"
+      ]
+     },
+     "axes.structural": "waterfront"
+    },
+    "scene": {
+     "atmosphere.haze_density": {
+      "mul": 1.2
+     },
+     "smoke.density": {
+      "mul": 0.8
+     }
+    },
+    "events": {
+     "prefer": [
+      "birds_takeoff"
+     ],
+     "avoid": []
+    },
+    "props": [
+     {
+      "kind": "detail",
+      "id": "stain_puddle",
+      "preset": "rain_puddle"
+     }
+    ]
+   },
+   "conflicts": [
+    "burnt"
+   ],
+   "weight": 1.0
+  },
+  {
+   "id": "dusty",
+   "kind": "state",
+   "es": [
+    "polvoriento",
+    "polvo",
+    "empolvado"
+   ],
+   "en": [
+    "dusty",
+    "dust-choked"
+   ],
+   "desc": "Aire cargado de polvo ocre.",
+   "axes": [
+    "aesthetic"
+   ],
+   "effects": {
+    "intent": {
+     "style.atmosphere": {
+      "prefer": [
+       "dust_dawn",
+       "light_shafts_smoke"
+      ]
+     },
+     "style.look": {
+      "prefer": [
+       "ashen-noon",
+       "grey-dawn"
+      ]
+     }
+    },
+    "scene": {
+     "atmosphere.haze_density": {
+      "mul": 1.5
+     },
+     "grading.warm_bias": {
+      "add": 0.04
+     }
+    },
+    "events": {
+     "prefer": [
+      "dust_wave"
+     ],
+     "avoid": []
+    }
+   },
+   "conflicts": [],
+   "weight": 1.0
+  },
+  {
+   "id": "wet",
+   "kind": "state",
+   "es": [
+    "mojado",
+    "mojada",
+    "húmedo",
+    "empapado"
+   ],
+   "en": [
+    "wet",
+    "damp",
+    "soaked"
+   ],
+   "desc": "Superficies brillantes y charcos.",
+   "axes": [
+    "aesthetic"
+   ],
+   "effects": {
+    "intent": {
+     "style.atmosphere": {
+      "prefer": [
+       "rain_over_smoke",
+       "cold_fog",
+       "salt_mist"
+      ]
+     }
+    },
+    "scene": {
+     "weather.rain_strength": {
+      "mul": 1.0
+     },
+     "grading.contrast": {
+      "mul": 1.05
+     }
+    },
+    "props": [
+     {
+      "kind": "detail",
+      "id": "stain_puddle",
+      "preset": "rain_puddle"
+     }
+    ]
+   },
+   "conflicts": [],
+   "weight": 1.0
+  },
+  {
+   "id": "industrial",
+   "kind": "state",
+   "es": [
+    "industrial",
+    "fabril",
+    "fábrica"
+   ],
+   "en": [
+    "industrial",
+    "factory"
+   ],
+   "desc": "Tuberías, depósitos, chimeneas y grúas.",
+   "axes": [
+    "structural"
+   ],
+   "effects": {
+    "intent": {
+     "axes.structural": "industrial_complex",
+     "style.look": {
+      "prefer": [
+       "ashen-noon",
+       "storm",
+       "collapse-noir-pixel"
+      ]
+     },
+     "style.atmosphere": {
+      "prefer": [
+       "oil_pall",
+       "reddish_haze"
+      ]
+     }
+    },
+    "scene": {
+     "smoke.density": {
+      "mul": 1.3
+     },
+     "grading.saturation": {
+      "mul": 0.8
+     }
+    },
+    "props": [
+     {
+      "kind": "kit",
+      "id": "industrial_plant"
+     }
+    ]
+   },
+   "conflicts": [],
+   "weight": 1.0
+  },
+  {
+   "id": "brutalist",
+   "kind": "style",
+   "es": [
+    "brutalista",
+    "hormigón",
+    "hormigon"
+   ],
+   "en": [
+    "brutalist",
+    "concrete"
+   ],
+   "desc": "Masas de hormigón desnudo, geométricas, sin adorno.",
+   "axes": [
+    "structural",
+    "aesthetic"
+   ],
+   "effects": {
+    "intent": {
+     "style.look": {
+      "prefer": [
+       "noir-day",
+       "overcast",
+       "ashen-noon"
+      ]
+     },
+     "world.landmark.traits": [
+      "brutalist"
+     ]
+    },
+    "scene": {
+     "grading.saturation": {
+      "mul": 0.7
+     },
+     "grading.contrast": {
+      "mul": 1.1
+     }
+    },
+    "props": [
+     {
+      "kind": "kit",
+      "id": "brutalist_block"
+     }
+    ]
+   },
+   "conflicts": [],
+   "weight": 1.0
+  },
+  {
+   "id": "gothic",
+   "kind": "style",
+   "es": [
+    "gótico",
+    "gótica",
+    "catedralicio"
+   ],
+   "en": [
+    "gothic",
+    "cathedral-like"
+   ],
+   "desc": "Agujas, arbotantes y verticalidad.",
+   "axes": [
+    "structural",
+    "aesthetic"
+   ],
+   "effects": {
+    "intent": {
+     "world.landmark.traits": [
+      "gothic"
+     ],
+     "world.landmark.family": "spire_cluster",
+     "style.look": {
+      "prefer": [
+       "blue-night",
+       "grey-dawn",
+       "amber-dusk"
+      ]
+     }
+    },
+    "scene": {
+     "grading.contrast": {
+      "mul": 1.05
+     }
+    }
+   },
+   "conflicts": [],
+   "weight": 1.0
+  },
+  {
+   "id": "foggy",
+   "kind": "weather",
+   "es": [
+    "brumoso",
+    "brumosa",
+    "niebla",
+    "neblina"
+   ],
+   "en": [
+    "foggy",
+    "misty",
+    "fog"
+   ],
+   "desc": "Niebla baja que borra los planos lejanos.",
+   "axes": [
+    "aesthetic"
+   ],
+   "effects": {
+    "intent": {
+     "style.atmosphere": {
+      "prefer": [
+       "cold_fog",
+       "salt_mist"
+      ]
+     },
+     "style.look": {
+      "prefer": [
+       "mist",
+       "grey-dawn"
+      ]
+     }
+    },
+    "scene": {
+     "atmosphere.haze_density": {
+      "mul": 2.2
+     },
+     "smoke.density": {
+      "mul": 0.8
+     },
+     "grading.contrast": {
+      "mul": 0.92
+     }
+    }
+   },
+   "conflicts": [
+    "harsh"
+   ],
+   "weight": 1.0
+  },
+  {
+   "id": "rainy",
+   "kind": "weather",
+   "es": [
+    "lluvioso",
+    "lluvia",
+    "lloviendo",
+    "bajo la lluvia"
+   ],
+   "en": [
+    "rainy",
+    "rain",
+    "under rain"
+   ],
+   "desc": "Lluvia fina y superficies mojadas.",
+   "axes": [
+    "aesthetic"
+   ],
+   "effects": {
+    "intent": {
+     "style.atmosphere": {
+      "prefer": [
+       "rain_over_smoke"
+      ]
+     },
+     "style.look": {
+      "prefer": [
+       "storm",
+       "blue-night"
+      ]
+     }
+    },
+    "scene": {
+     "weather.rain_strength": {
+      "set": 0.7
+     },
+     "grading.contrast": {
+      "mul": 1.05
+     }
+    },
+    "props": [
+     {
+      "kind": "layer",
+      "id": "weather"
+     }
+    ]
+   },
+   "conflicts": [],
+   "weight": 1.0
+  },
+  {
+   "id": "ashen",
+   "kind": "weather",
+   "es": [
+    "cenizo",
+    "cenizas",
+    "ceniza",
+    "ceniciento"
+   ],
+   "en": [
+    "ashen",
+    "ashfall"
+   ],
+   "desc": "Ceniza cayendo despacio sobre todo.",
+   "axes": [
+    "aesthetic"
+   ],
+   "effects": {
+    "intent": {
+     "style.atmosphere": {
+      "prefer": [
+       "falling_ash",
+       "dirty_snow"
+      ]
+     },
+     "style.look": {
+      "prefer": [
+       "ashen-noon",
+       "grey-dawn"
+      ]
+     }
+    },
+    "scene": {
+     "atmosphere.ash_density": {
+      "mul": 2.0
+     },
+     "grading.saturation": {
+      "mul": 0.8
+     }
+    }
+   },
+   "conflicts": [],
+   "weight": 1.0
+  },
+  {
+   "id": "snowy",
+   "kind": "weather",
+   "es": [
+    "nevado",
+    "nevada",
+    "nieve",
+    "nieve sucia"
+   ],
+   "en": [
+    "snowy",
+    "snow",
+    "dirty snow"
+   ],
+   "desc": "Nieve sucia sobre los escombros.",
+   "axes": [
+    "aesthetic"
+   ],
+   "effects": {
+    "intent": {
+     "style.atmosphere": {
+      "prefer": [
+       "dirty_snow"
+      ]
+     },
+     "style.look": {
+      "prefer": [
+       "mist",
+       "overcast",
+       "blue-night"
+      ]
+     }
+    },
+    "scene": {
+     "grading.warm_bias": {
+      "add": -0.05
+     },
+     "atmosphere.ash_density": {
+      "mul": 1.2
+     }
+    }
+   },
+   "conflicts": [
+    "reddish",
+    "warm"
+   ],
+   "weight": 1.0
+  },
+  {
+   "id": "smoky",
+   "kind": "weather",
+   "es": [
+    "humeante",
+    "humo",
+    "ahumado"
+   ],
+   "en": [
+    "smoky",
+    "smoking"
+   ],
+   "desc": "Columnas y cortinas de humo.",
+   "axes": [
+    "aesthetic"
+   ],
+   "effects": {
+    "intent": {
+     "style.atmosphere": {
+      "prefer": [
+       "oil_pall",
+       "reddish_haze",
+       "light_shafts_smoke"
+      ]
+     }
+    },
+    "scene": {
+     "smoke.density": {
+      "mul": 1.7
+     },
+     "atmosphere.haze_density": {
+      "mul": 1.2
+     }
+    },
+    "events": {
+     "prefer": [
+      "smoke_column_born"
+     ],
+     "avoid": []
+    }
+   },
+   "conflicts": [],
+   "weight": 1.0
+  },
+  {
+   "id": "monochrome",
+   "kind": "style",
+   "es": [
+    "monocromo",
+    "monocromático",
+    "blanco y negro",
+    "sin color",
+    "sin colores"
+   ],
+   "en": [
+    "monochrome",
+    "black and white"
+   ],
+   "desc": "Sin color, solo valor.",
+   "axes": [
+    "aesthetic"
+   ],
+   "effects": {
+    "intent": {
+     "style.render": "mono",
+     "style.look": {
+      "prefer": [
+       "noir-day",
+       "mist"
+      ]
+     }
+    },
+    "scene": {
+     "grading.saturation": {
+      "set": 0.0
+     }
+    }
+   },
+   "conflicts": [
+    "golden",
+    "reddish",
+    "warm"
+   ],
+   "weight": 1.0
+  },
+  {
+   "id": "noir",
+   "kind": "style",
+   "es": [
+    "noir",
+    "de cine negro",
+    "cine negro"
+   ],
+   "en": [
+    "noir",
+    "film noir"
+   ],
+   "desc": "Contraste teatral, sombras profundas, luz motivada.",
+   "axes": [
+    "aesthetic"
+   ],
+   "effects": {
+    "intent": {
+     "style.look": {
+      "prefer": [
+       "collapse-noir-pixel",
+       "noir-day"
+      ]
+     },
+     "style.render": "pixel"
+    },
+    "scene": {
+     "grading.contrast": {
+      "mul": 1.15
+     },
+     "grading.vignette": {
+      "mul": 1.3
+     },
+     "grading.saturation": {
+      "mul": 0.75
+     }
+    }
+   },
+   "conflicts": [],
+   "weight": 1.0
+  },
+  {
+   "id": "painterly",
+   "kind": "style",
+   "es": [
+    "óleo",
+    "pictórico",
+    "pictórica",
+    "acuarela"
+   ],
+   "en": [
+    "painterly",
+    "oil-painted"
+   ],
+   "desc": "Tonos apagados y pastosos, bordes blandos.",
+   "axes": [
+    "aesthetic"
+   ],
+   "effects": {
+    "intent": {
+     "style.render": "plain",
+     "style.look": {
+      "prefer": [
+       "overcast",
+       "mist",
+       "amber-dusk"
+      ]
+     }
+    },
+    "scene": {
+     "grading.saturation": {
+      "mul": 0.72
+     },
+     "grading.bloom_amount": {
+      "mul": 1.4
+     },
+     "pixel_art.palette_size": {
+      "mul": 1.3
+     }
+    }
+   },
+   "conflicts": [],
+   "weight": 1.0
+  },
+  {
+   "id": "gritty",
+   "kind": "style",
+   "es": [
+    "granulado",
+    "sucio",
+    "áspero y sucio",
+    "crudo"
+   ],
+   "en": [
+    "gritty",
+    "grainy",
+    "dirty"
+   ],
+   "desc": "Grano y suciedad visibles.",
+   "axes": [
+    "aesthetic"
+   ],
+   "effects": {
+    "intent": {
+     "style.look": {
+      "prefer": [
+       "collapse-noir-pixel",
+       "ashen-noon"
+      ]
+     }
+    },
+    "scene": {
+     "grading.contrast": {
+      "mul": 1.08
+     },
+     "grading.s_curve": {
+      "mul": 1.1
+     },
+     "pixel_art.palette_size": {
+      "mul": 0.85
+     }
+    }
+   },
+   "conflicts": [],
+   "weight": 1.0
+  },
+  {
+   "id": "pixelated",
+   "kind": "style",
+   "es": [
+    "pixel art",
+    "pixelado",
+    "retro"
+   ],
+   "en": [
+    "pixel art",
+    "pixelated",
+    "retro"
+   ],
+   "desc": "Paleta cerrada y píxel visible.",
+   "axes": [
+    "aesthetic"
+   ],
+   "effects": {
+    "intent": {
+     "style.render": "pixel"
+    },
+    "scene": {
+     "pixel_art.palette_size": {
+      "mul": 0.9
+     }
+    }
+   },
+   "conflicts": [],
+   "weight": 1.0
+  },
+  {
+   "id": "catastrophic",
+   "kind": "narrative",
+   "es": [
+    "catastrófico",
+    "catástrofe",
+    "derrumbe",
+    "colapso"
+   ],
+   "en": [
+    "catastrophic",
+    "collapse",
+    "disaster"
+   ],
+   "desc": "El desastre ocurre ahora.",
+   "axes": [
+    "narrative"
+   ],
+   "effects": {
+    "intent": {
+     "axes.narrative": "catastrophe",
+     "motion.pace": "tense",
+     "world.damage": 0.8
+    },
+    "scene": {
+     "camera.drama.shake.pos_m": {
+      "mul": 1.6
+     },
+     "fires.global_intensity": {
+      "mul": 1.4
+     }
+    },
+    "events": {
+     "prefer": [
+      "facade_collapse",
+      "dust_wave",
+      "car_fire_burst",
+      "aftershock"
+     ],
+     "avoid": [
+      "birds_takeoff"
+     ]
+    }
+   },
+   "conflicts": [
+    "serene"
+   ],
+   "weight": 1.0
+  },
+  {
+   "id": "aftermath",
+   "kind": "narrative",
+   "es": [
+    "después",
+    "secuelas",
+    "tras el desastre",
+    "consecuencias"
+   ],
+   "en": [
+    "aftermath",
+    "after the collapse"
+   ],
+   "desc": "Lo que queda cuando el ruido ha pasado.",
+   "axes": [
+    "narrative"
+   ],
+   "effects": {
+    "intent": {
+     "axes.narrative": "aftermath",
+     "motion.pace": "slow",
+     "world.damage": 0.7
+    },
+    "scene": {
+     "fires.global_intensity": {
+      "mul": 0.6
+     },
+     "smoke.density": {
+      "mul": 0.8
+     }
+    },
+    "events": {
+     "prefer": [
+      "dust_wave",
+      "distant_siren"
+     ],
+     "avoid": [
+      "facade_collapse"
+     ]
+    },
+    "props": [
+     {
+      "kind": "people",
+      "id": "rubble_clearing",
+      "preset": "search_team"
+     }
+    ]
+   },
+   "conflicts": [],
+   "weight": 1.0
+  },
+  {
+   "id": "vigil",
+   "kind": "narrative",
+   "es": [
+    "vigilia",
+    "velas",
+    "duelo",
+    "homenaje"
+   ],
+   "en": [
+    "vigil",
+    "candles",
+    "mourning"
+   ],
+   "desc": "Gente reunida en silencio con luces pequeñas.",
+   "axes": [
+    "narrative"
+   ],
+   "effects": {
+    "intent": {
+     "axes.narrative": "vigil",
+     "motion.pace": "slow",
+     "style.look": {
+      "prefer": [
+       "blue-night",
+       "collapse-noir-pixel"
+      ]
+     },
+     "composition.focus": "crowd"
+    },
+    "scene": {
+     "grading.warm_bias": {
+      "add": 0.02
+     }
+    },
+    "events": {
+     "prefer": [
+      "distant_siren"
+     ],
+     "avoid": [
+      "car_fire_burst",
+      "aftershock"
+     ]
+    },
+    "props": [
+     {
+      "kind": "people",
+      "id": "lantern_bearers",
+      "preset": "dense_candlelight"
+     },
+     {
+      "kind": "people",
+      "id": "mourning_group",
+      "preset": "candle_vigil"
+     }
+    ]
+   },
+   "conflicts": [
+    "frantic"
+   ],
+   "weight": 1.0
+  },
+  {
+   "id": "transformative",
+   "kind": "narrative",
+   "es": [
+    "transformación",
+    "cambio",
+    "renace",
+    "renacer"
+   ],
+   "en": [
+    "transformation",
+    "rebirth"
+   ],
+   "desc": "De un estado a otro dentro del bucle.",
+   "axes": [
+    "narrative"
+   ],
+   "effects": {
+    "intent": {
+     "axes.narrative": "transformation"
+    },
+    "scene": {
+     "camera.drama.crane_m": {
+      "mul": 1.1
+     }
+    },
+    "events": {
+     "prefer": [
+      "smoke_column_born",
+      "dust_wave"
+     ],
+     "avoid": []
+    }
+   },
+   "conflicts": [],
+   "weight": 1.0
+  },
+  {
+   "id": "surveilled",
+   "kind": "narrative",
+   "es": [
+    "vigilado",
+    "vigilancia",
+    "inspeccionando",
+    "inspección"
+   ],
+   "en": [
+    "surveilled",
+    "inspecting",
+    "surveillance"
+   ],
+   "desc": "Algo observa las ruinas.",
+   "axes": [
+    "narrative"
+   ],
+   "effects": {
+    "intent": {
+     "motion.behaviours": [
+      "inspect"
+     ],
+     "axes.narrative": "tension"
+    },
+    "scene": {
+     "camera.drama.shake.pos_m": {
+      "mul": 0.8
+     }
+    },
+    "events": {
+     "prefer": [
+      "drone_sweep"
+     ],
+     "avoid": []
+    },
+    "props": [
+     {
+      "kind": "layer",
+      "id": "drones"
+     }
+    ]
+   },
+   "conflicts": [],
+   "weight": 1.0
+  },
+  {
+   "id": "descending",
+   "kind": "motion",
+   "es": [
+    "descenso",
+    "desciende",
+    "descendiendo",
+    "bajando"
+   ],
+   "en": [
+    "descending",
+    "descent",
+    "sinking in"
+   ],
+   "desc": "La cámara baja hacia el sujeto.",
+   "axes": [
+    "narrative"
+   ],
+   "effects": {
+    "intent": {
+     "motion.camera_moves": [
+      "descend"
+     ],
+     "motion.pace": "slow",
+     "composition.framing": [
+      "low_angle"
+     ]
+    },
+    "scene": {
+     "camera.drama.crane_m": {
+      "mul": 1.2
+     }
+    }
+   },
+   "conflicts": [],
+   "weight": 1.0
+  },
+  {
+   "id": "orbiting",
+   "kind": "motion",
+   "es": [
+    "órbita",
+    "orbitando",
+    "rodea",
+    "circular"
+   ],
+   "en": [
+    "orbiting",
+    "orbit",
+    "circling"
+   ],
+   "desc": "La cámara rodea al sujeto.",
+   "axes": [
+    "narrative"
+   ],
+   "effects": {
+    "intent": {
+     "motion.camera_moves": [
+      "orbit"
+     ],
+     "motion.pace": "slow"
+    },
+    "scene": {
+     "camera.drama.lateral_m": {
+      "mul": 1.5
+     }
+    }
+   },
+   "conflicts": [],
+   "weight": 1.0
+  },
+  {
+   "id": "rising",
+   "kind": "motion",
+   "es": [
+    "asciende",
+    "sube",
+    "ascendente",
+    "ascenso"
+   ],
+   "en": [
+    "rising",
+    "ascending",
+    "tilt up"
+   ],
+   "desc": "La cámara gana altura.",
+   "axes": [
+    "narrative"
+   ],
+   "effects": {
+    "intent": {
+     "motion.camera_moves": [
+      "rise"
+     ],
+     "motion.pace": "slow"
+    },
+    "scene": {
+     "camera.drama.crane_m": {
+      "mul": 1.4
+     }
+    }
+   },
+   "conflicts": [],
+   "weight": 1.0
+  },
+  {
+   "id": "entering",
+   "kind": "motion",
+   "es": [
+    "entra",
+    "entrar",
+    "interior",
+    "adentro"
+   ],
+   "en": [
+    "enters",
+    "enter",
+    "interior",
+    "inside"
+   ],
+   "desc": "La cámara pasa al interior.",
+   "axes": [
+    "structural",
+    "narrative"
+   ],
+   "effects": {
+    "intent": {
+     "motion.camera_moves": [
+      "enter_interior"
+     ],
+     "world.landmark.interior": true,
+     "motion.pace": "slow"
+    },
+    "scene": {}
+   },
+   "conflicts": [],
+   "weight": 1.0
+  },
+  {
+   "id": "violet",
+   "kind": "light",
+   "es": [
+    "violeta",
+    "morado",
+    "morada",
+    "púrpura"
+   ],
+   "en": [
+    "violet",
+    "purple"
+   ],
+   "desc": "Cielo y sombras violáceos.",
+   "axes": [
+    "aesthetic"
+   ],
+   "effects": {
+    "intent": {
+     "style.look": {
+      "prefer": [
+       "bruised-violet",
+       "blue-night",
+       "mist"
+      ]
+     },
+     "style.light": [
+      "violet"
+     ]
+    },
+    "scene": {
+     "grading.saturation": {
+      "mul": 0.92
+     },
+     "grading.warm_bias": {
+      "add": -0.03
+     }
+    }
+   },
+   "conflicts": [],
+   "weight": 1.8
+  }
+ ],
+ "vote_by_kind": {
+  "light": 2.0,
+  "mood": 1.5,
+  "weather": 1.5,
+  "state": 1.0,
+  "narrative": 1.0,
+  "rhythm": 1.0,
+  "scale": 1.0,
+  "style": 0.5,
+  "material": 0.5,
+  "motion": 1.0
+ },
+ "_vote_by_kind": "Multiplier of a term's vote for style.look and style.atmosphere by its kind: the light the user names matters more than the material."
+}

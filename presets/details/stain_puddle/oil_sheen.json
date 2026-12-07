@@ -1,0 +1,25 @@
+{
+  "_sources": [
+    "convention: leaked fuel spreading over a wet patch, a rim of grime where it dried"
+  ],
+  "_notes": "Convention. An oil layer sits 6 mm over a wet halo, both under 3 cm total.",
+  "_expected": {
+    "size_m": [
+      3.8,
+      4.4,
+      0.0
+    ]
+  },
+  "seed": 9,
+  "params": {
+    "kind": "oil",
+    "radius_m": 1.8,
+    "blobs": 2,
+    "spread_m": 1.0,
+    "irregularity": 0.5,
+    "lobes": 6,
+    "height_m": 0.011,
+    "rim": true,
+    "rim_frac": 0.08
+  }
+}

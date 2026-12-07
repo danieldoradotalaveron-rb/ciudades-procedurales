@@ -1,0 +1,15 @@
+{
+ "_description": "A stepped temple of stacked terraces with a shrine on top.",
+ "_tags": [
+  "temple",
+  "stepped"
+ ],
+ "params": {
+  "rule": "stepped_temple",
+  "tiers": 5,
+  "base_size_m": 30,
+  "shrink": 0.78,
+  "tier_h_m": 5,
+  "finial_m": 8
+ }
+}

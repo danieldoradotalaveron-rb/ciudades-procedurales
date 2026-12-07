@@ -1,0 +1,13 @@
+{
+  "name": "instagram_stories_ui",
+  "canvas_px": [1080, 1920],
+  "coordinate_space": "normalized_top_left",
+  "meaning": "White pixels and rectangles may be covered by interface chrome.",
+  "rectangles": [
+    {"id": "top_account_chrome", "x": 0.0, "y": 0.0, "width": 1.0, "height": 0.13},
+    {"id": "bottom_reply_chrome", "x": 0.0, "y": 0.84, "width": 1.0, "height": 0.16}
+  ],
+  "source": "https://www.facebook.com/business/ads-guide/update/image/instagram-story",
+  "note": "Conservative production template; UI placement varies by client and locale.",
+  "reviewed": "2026-10-25"
+}

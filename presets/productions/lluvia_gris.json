@@ -1,0 +1,32 @@
+{
+  "_description": "Steady rain on wet wreckage between the facades, a queue waiting in the wet, an armoured column on the avenue, papers in the wind.",
+  "_notes": "Near-ground camera from the mood: needs foreground planes and ground detail; check frames 0, 225 and 449 for occlusion. Grey light, long reflections.",
+  "_suits": [
+    "a bridge or a wide hero seen from the street",
+    "silhouettes with a strong foreground band"
+  ],
+  "_keys": "hero in the upper half, dark foreground band, rain streaks tolerated by the mask",
+  "mood": "rain_wake",
+  "layers": [
+    "fires",
+    "horizon",
+    "weather",
+    "armour",
+    {
+      "use": "details"
+    },
+    {
+      "use": "people"
+    },
+    {
+      "use": "paper_drift"
+    }
+  ],
+  "effects": [],
+  "pixel_art": {
+    "style": {
+      "kind": "pixel"
+    }
+  },
+  "sound": "rain bed, armour engines passing, distant siren at 0.28 of the loop, cable spark at 0.6"
+}

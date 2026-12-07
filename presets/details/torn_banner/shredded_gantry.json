@@ -1,0 +1,24 @@
+{
+  "_sources": [
+    "convention: wide advertising gantry 10-14 m, nearly all cloth gone"
+  ],
+  "_notes": "Convention. Shredded: few survivors of varied length.",
+  "_expected": {
+    "size_m": [
+      13.1,
+      1.4,
+      7.1
+    ]
+  },
+  "seed": 13,
+  "params": {
+    "mount": "frame",
+    "width_m": 12.0,
+    "height_m": 7.0,
+    "drop_m": 4.0,
+    "strips": 16,
+    "tear": 0.95,
+    "sway_deg": 25,
+    "billow_m": 0.3
+  }
+}

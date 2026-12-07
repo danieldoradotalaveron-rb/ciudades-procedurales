@@ -1,0 +1,82 @@
+{
+  "_description": "Dirty snow: pale grey-brown flurry over cold flat light; the closest the engine gets to snow is slow ash.",
+  "_notes": "DATA: `now` is a merge-patch of keys the engine reads today (atmosphere.haze_*, sky_*, ash_density, ember_density; smoke.density/wind/wind_speed; weather.rain_* which only act if the scene has the `weather` layer; weather.rain_strength 0 = dry). Apply with a deep merge over the scene. CONVENTION: `stack` is the planned A13 format (atmosphere stack by depth); no engine code reads it yet. depth_m is metres from the camera over the visible ground; density is 0..1 relative to the strongest value that still lets the focus read; colour is linear RGB. WAITS FOR A13: every per-depth range (near low fog / mid dust / far haze), the `shafts` and `snow` kinds, and per-layer colour; today only one global haze (haze_density with height falloff) approximates the whole stack, and snow is approximated by slow ash. Pairs with looks mist and overcast. WAITS FOR A13: a real `snow` kind (white, slower, wider flakes); now it is slow, dense, light ash with no embers.",
+  "stack": [
+    {
+      "kind": "snow",
+      "depth_m": [
+        2,
+        80
+      ],
+      "density": 0.8,
+      "colour": [
+        0.55,
+        0.55,
+        0.57
+      ],
+      "fall_mps": 0.9,
+      "tint": "soot"
+    },
+    {
+      "kind": "snow",
+      "depth_m": [
+        80,
+        500
+      ],
+      "density": 0.5,
+      "colour": [
+        0.4,
+        0.4,
+        0.42
+      ]
+    },
+    {
+      "kind": "haze",
+      "depth_m": [
+        300,
+        8000
+      ],
+      "density": 0.6,
+      "colour": [
+        0.15,
+        0.155,
+        0.17
+      ]
+    }
+  ],
+  "now": {
+    "atmosphere": {
+      "haze_density": 0.00028,
+      "haze_height_falloff": 0.005,
+      "haze_color": [
+        0.13,
+        0.135,
+        0.15
+      ],
+      "sky_zenith": [
+        0.03,
+        0.034,
+        0.045
+      ],
+      "sky_horizon": [
+        0.17,
+        0.175,
+        0.19
+      ],
+      "ash_density": 1.4,
+      "ember_density": 0.0
+    },
+    "smoke": {
+      "density": 0.5,
+      "wind": [
+        0.3,
+        0.2
+      ],
+      "wind_speed": 0.35
+    },
+    "weather": {
+      "rain_strength": 0.0,
+      "rain_streaks": 64
+    }
+  }
+}

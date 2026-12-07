@@ -1,0 +1,138 @@
+{
+ "id": "stadium_floodlit_oval",
+ "name": "Open oval stadium bowl with four floodlight masts (generic)",
+ "units": "metres; Z up, ground at z = 0, origin near the plan centre; +Y is the long axis",
+ "_sources": [
+  "Generic production convention, no single survey; consulted 2026-10-25"
+ ],
+ "_notes": "Convention only: the bowl is a SOLID extruded polygon (the generator cannot hollow it), 250 x 200 m, 40 m high, with four slender 65 m masts at the corners. Silhouette use only.",
+ "_expected": {
+  "width_m": 250.0,
+  "height_m": 64.9
+ },
+ "silhouette": {
+  "tower_count": 4,
+  "max_height_m": 65.0
+ },
+ "spire_cluster": {
+  "material": "concrete",
+  "towers": [
+   {
+    "x": -115,
+    "y": -90,
+    "height": 65.0,
+    "base_radius": 2.0,
+    "tip_radius": 1.2,
+    "section": 4,
+    "shaft_fraction": 0.8,
+    "taper_exponent": 1.0,
+    "finial": {
+     "kind": "spike",
+     "length": 6.0,
+     "radius": 0.8
+    }
+   },
+   {
+    "x": 115,
+    "y": -90,
+    "height": 65.0,
+    "base_radius": 2.0,
+    "tip_radius": 1.2,
+    "section": 4,
+    "shaft_fraction": 0.8,
+    "taper_exponent": 1.0,
+    "finial": {
+     "kind": "spike",
+     "length": 6.0,
+     "radius": 0.8
+    }
+   },
+   {
+    "x": -115,
+    "y": 90,
+    "height": 65.0,
+    "base_radius": 2.0,
+    "tip_radius": 1.2,
+    "section": 4,
+    "shaft_fraction": 0.8,
+    "taper_exponent": 1.0,
+    "finial": {
+     "kind": "spike",
+     "length": 6.0,
+     "radius": 0.8
+    }
+   },
+   {
+    "x": 115,
+    "y": 90,
+    "height": 65.0,
+    "base_radius": 2.0,
+    "tip_radius": 1.2,
+    "section": 4,
+    "shaft_fraction": 0.8,
+    "taper_exponent": 1.0,
+    "finial": {
+     "kind": "spike",
+     "length": 6.0,
+     "radius": 0.8
+    }
+   }
+  ],
+  "body": [
+   {
+    "kind": "extrude",
+    "footprint": [
+     [
+      -125,
+      -40
+     ],
+     [
+      -100,
+      -85
+     ],
+     [
+      -50,
+      -100
+     ],
+     [
+      50,
+      -100
+     ],
+     [
+      100,
+      -85
+     ],
+     [
+      125,
+      -40
+     ],
+     [
+      125,
+      40
+     ],
+     [
+      100,
+      85
+     ],
+     [
+      50,
+      100
+     ],
+     [
+      -50,
+      100
+     ],
+     [
+      -100,
+      85
+     ],
+     [
+      -125,
+      40
+     ]
+    ],
+    "height": 40.0
+   }
+  ]
+ }
+}

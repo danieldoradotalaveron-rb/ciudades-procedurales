@@ -1,0 +1,8 @@
+[vigilia_gris] ensayo-barcelona: applied=True exit=0 54.0s
+[vigilia_gris] ensayo-porto: applied=True exit=0 41.8s
+[derrumbe_ambar] ensayo-porto: applied=True exit=0 38.9s
+[lluvia_gris] ensayo-barcelona: applied=True exit=0 227.9s
+[ceniza] ensayo-porto: applied=True exit=0 84.4s
+[apagon_azul] ensayo-barcelona: applied=True exit=0 53.3s
+[niebla_salada] ensayo-porto: applied=True exit=0 27.4s
+[niebla_salada] ensayo-barcelona: applied=True exit=0 50.2s

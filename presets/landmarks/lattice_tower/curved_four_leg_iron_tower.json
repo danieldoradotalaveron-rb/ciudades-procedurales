@@ -1,0 +1,37 @@
+{
+ "_sources": [
+  "https://en.wikipedia.org/wiki/Eiffel_Tower (consulted 2026-10-25)"
+ ],
+ "_notes": "Data: tip height 330 m (architectural 300 m, so antenna 30 m), square base 125 m on a side, top platform 276 m. Convention: lower platform heights/sides (57 m, 115 m), top width, curvature, panel count and bar diameter (thicker than the real members so a 160-cell grid resolves them).",
+ "_expected": {
+  "width_m": 128.4,
+  "height_m": 329.9
+ },
+ "legs": 4,
+ "base_width_m": 125.0,
+ "top_width_m": 12.0,
+ "height_m": 330.0,
+ "curvature": 0.75,
+ "platforms": [
+  {
+   "height_m": 57,
+   "side_m": 70
+  },
+  {
+   "height_m": 115,
+   "side_m": 40
+  },
+  {
+   "height_m": 276,
+   "side_m": 18
+  }
+ ],
+ "pattern": "x",
+ "panels": 5,
+ "bar_thickness_m": 3.4,
+ "antenna": {
+  "height_m": 30.0,
+  "radius_m": 1.7
+ },
+ "material": "lattice_steel"
+}

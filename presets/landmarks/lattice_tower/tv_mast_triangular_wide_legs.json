@@ -1,0 +1,29 @@
+{
+ "_sources": [
+  "https://en.wikipedia.org/wiki/Sutro_Tower (consulted 2026-10-25)"
+ ],
+ "_notes": "Data: height 297.8 m, legs 45.7 m apart at the base, 18.3 m at the waist, observatory 228.8 m. Convention: the generator has no separate waist, so the legs taper from 52.8 m (circumscribed diameter of the 45.7 m triangle) to 21.1 m (the waist); antenna is a short 40 m mast; platform side, panels, bar diameter.",
+ "_expected": {
+  "width_m": 48.8,
+  "height_m": 297.3
+ },
+ "legs": 3,
+ "base_width_m": 52.8,
+ "top_width_m": 21.1,
+ "height_m": 297.8,
+ "curvature": 0.3,
+ "platforms": [
+  {
+   "height_m": 228.8,
+   "side_m": 26
+  }
+ ],
+ "pattern": "k",
+ "panels": 6,
+ "bar_thickness_m": 3.1,
+ "antenna": {
+  "height_m": 40.0,
+  "radius_m": 1.55
+ },
+ "material": "lattice_steel"
+}

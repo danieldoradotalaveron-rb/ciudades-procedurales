@@ -1,0 +1,19 @@
+{
+ "_sources": [
+  "https://en.wikipedia.org/wiki/Golden_Gate_Bridge (consulted 2026-10-25)"
+ ],
+ "_notes": "Data: main span 1280 m, deck 67 m above water, towers 227 m above water, deck width 27.4 m. Convention: the generator puts the towers at +-0.3 L, so L = 1280 / 0.6 = 2133 m (real total 2737 m); cable sag 143 m and hanger spacing 15 m are approximate.",
+ "_expected": {
+  "width_m": 2133.0,
+  "height_m": 227.0
+ },
+ "bridge_type": "suspension",
+ "length_m": 2133.0,
+ "deck_width_m": 27.4,
+ "deck_height_m": 67.0,
+ "deck_thickness_m": 4.0,
+ "tower_height_m": 160.0,
+ "cable_sag_m": 143.0,
+ "hanger_spacing_m": 15.0,
+ "material": "bridge_steel"
+}

@@ -1,0 +1,68 @@
+{
+  "_description": "Reddish haze (calima): dust-laden air, brown-red horizon, a sky that reads like a fever.",
+  "_notes": "DATA: `now` is a merge-patch of keys the engine reads today (atmosphere.haze_*, sky_*, ash_density, ember_density; smoke.density/wind/wind_speed; weather.rain_* which only act if the scene has the `weather` layer; weather.rain_strength 0 = dry). Apply with a deep merge over the scene. CONVENTION: `stack` is the planned A13 format (atmosphere stack by depth); no engine code reads it yet. depth_m is metres from the camera over the visible ground; density is 0..1 relative to the strongest value that still lets the focus read; colour is linear RGB. WAITS FOR A13: every per-depth range (near low fog / mid dust / far haze), the `shafts` and `snow` kinds, and per-layer colour; today only one global haze (haze_density with height falloff) approximates the whole stack, and snow is approximated by slow ash. Pairs with looks amber-dusk and ashen-noon.",
+  "stack": [
+    {
+      "kind": "dust",
+      "depth_m": [
+        0,
+        400
+      ],
+      "density": 0.45,
+      "colour": [
+        0.22,
+        0.1,
+        0.06
+      ],
+      "drift_mps": 1.5
+    },
+    {
+      "kind": "haze",
+      "depth_m": [
+        400,
+        14000
+      ],
+      "density": 0.9,
+      "colour": [
+        0.3,
+        0.12,
+        0.07
+      ]
+    }
+  ],
+  "now": {
+    "atmosphere": {
+      "haze_density": 0.00034,
+      "haze_height_falloff": 0.003,
+      "haze_color": [
+        0.17,
+        0.075,
+        0.05
+      ],
+      "sky_zenith": [
+        0.04,
+        0.02,
+        0.02
+      ],
+      "sky_horizon": [
+        0.3,
+        0.12,
+        0.07
+      ],
+      "ash_density": 0.25,
+      "ember_density": 0.4
+    },
+    "smoke": {
+      "density": 0.9,
+      "wind": [
+        0.7,
+        0.2
+      ],
+      "wind_speed": 1.8
+    },
+    "weather": {
+      "rain_strength": 0.0,
+      "rain_streaks": 64
+    }
+  }
+}

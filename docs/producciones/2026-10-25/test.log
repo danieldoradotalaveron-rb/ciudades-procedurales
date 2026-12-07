@@ -1,0 +1,911 @@
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli frame ensayo-porto --stage final --frames 258 --no-text
+[scene] building city ...
+[city] built 11134 detailed buildings, 113 burning
+[scene] building ground / roads / water ...
+[ground] coarse 601614 verts, dense 760320 verts (2.5 m over 660x1200 m)
+[scene] building landmarks ...
+[scene]   buildings     542883 verts
+[scene]   chimneys           0 verts
+[scene]   far           670635 verts
+[scene]   glass             39 verts
+[scene]   terrain      1361934 verts
+[scene]   roads          47946 verts
+[scene]   water          11766 verts
+[scene]   parks          19635 verts
+[scene]   bridges          705 verts
+[scene]   landmark_stone_arch_roman_six_high      3744 verts
+[details] group 2 (personal_objects): no visible ground in depth_m [2.0, 40.0] on 'open'; nothing placed
+[details] group 3 (stain_puddle): no visible ground in depth_m [2.0, 40.0] on 'road'; nothing placed
+[details] group 4 (personal_objects): no visible ground in depth_m [40.0, 250.0] on 'road'; nothing placed
+[details] group 5 (wrecked_vehicle): no visible ground in depth_m [40.0, 250.0] on 'road'; nothing placed
+[ctx] ready in 22.4s  (1080x1920)
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "~/projects/pac-p-p1/src/cli.py", line 119, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "~/projects/pac-p-p1/src/cli.py", line 95, in main
+    frames(_frames(a.frames), a.stage, a.out, with_text=not a.no_text)
+  File "~/projects/pac-p-p1/src/pipeline/preview.py", line 34, in frames
+    return _frames(frame_list, stage, out, with_text)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/projects/pac-p-p1/src/pipeline/preview.py", line 51, in _frames
+    img, _, _ = ctx.render_final(f, with_text=with_text)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/projects/pac-p-p1/src/render_frame.py", line 200, in render_final
+    aov = self.render_aov(frame)
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "~/projects/pac-p-p1/src/render_frame.py", line 209, in render_aov
+    hdr, gbuf, info = self.render(frame)
+                      ^^^^^^^^^^^^^^^^^^
+  File "~/projects/pac-p-p1/src/render_frame.py", line 288, in render
+    plumes = U["plumes"]
+             ~^^^^^^^^^^
+KeyError: 'plumes'
+
+[exit 1, 41.9 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli frame ensayo-barcelona --stage final --frames 258 --no-text
+[scene] building city ...
+[city] built 7326 detailed buildings, 65 burning
+[scene] building ground / roads / water ...
+[ground] coarse 601566 verts, dense 787968 verts (2.5 m over 720x1140 m)
+[scene] building landmarks ...
+[scene]   buildings     936531 verts
+[scene]   chimneys           0 verts
+[scene]   far          2212731 verts
+[scene]   glass           8424 verts
+[scene]   terrain      1389534 verts
+[scene]   roads          50808 verts
+[scene]   water           9396 verts
+[scene]   parks           5964 verts
+[scene]   bridges          237 verts
+[scene]   landmark_sagrada_familia    270648 verts
+[fire] 4432 candidate road points
+[fire] 5 large, 14 medium, 46 small fires
+[details] group 2 (rubble_heap): no visible ground in depth_m [2.0, 40.0] on 'open'; nothing placed
+[details] group 3 (stain_puddle): no visible ground in depth_m [2.0, 40.0] on 'open'; nothing placed
+[details] group 5 (wrecked_vehicle): no visible ground in depth_m [40.0, 250.0] on 'road'; nothing placed
+[details] group 6 (street_furniture_down): no visible ground in depth_m [40.0, 250.0] on 'any'; nothing placed
+[details] group 7 (rubble_heap): no visible ground in depth_m [40.0, 250.0] on 'open'; nothing placed
+[details] plane 'midground': the camera sees ground only from ~872 m
+[details] plane 'midground': the camera sees ground only from ~869 m
+[ctx] ready in 35.1s  (1080x1920)
+[frame] scenes/ensayo-barcelona/previews/frames/final_f0258.png  6.12s
+
+
+[exit 0, 42.7 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli frame ensayo-barcelona --stage final --frames 258 --no-text
+[scene] building city ...
+[city] built 7316 detailed buildings, 62 burning
+[scene] building ground / roads / water ...
+[ground] coarse 601566 verts, dense 787968 verts (2.5 m over 720x1140 m)
+[scene] building landmarks ...
+[scene]   buildings     935295 verts
+[scene]   chimneys           0 verts
+[scene]   far          2211105 verts
+[scene]   glass          10947 verts
+[scene]   terrain      1389534 verts
+[scene]   roads          50808 verts
+[scene]   water           9396 verts
+[scene]   parks           5964 verts
+[scene]   bridges          237 verts
+[scene]   landmark_sagrada_familia    270648 verts
+[fire] 4433 candidate road points
+[fire] 5 large, 14 medium, 46 small fires
+[details] group 2 (fallen_cables): no visible ground in depth_m [2.0, 40.0] on 'road'; nothing placed
+[details] group 3 (dead_tree): no visible ground in depth_m [2.0, 40.0] on 'open'; nothing placed
+[details] group 4 (stain_puddle): no visible ground in depth_m [2.0, 40.0] on 'any'; nothing placed
+[details] group 5 (rubble_heap): no visible ground in depth_m [2.0, 40.0] on 'open'; nothing placed
+[details] group 6 (barricade): no visible ground in depth_m [40.0, 250.0] on 'road'; nothing placed
+[details] group 7 (wrecked_vehicle): no visible ground in depth_m [40.0, 250.0] on 'road'; nothing placed
+[details] group 8 (rubble_heap): no visible ground in depth_m [40.0, 250.0] on 'road'; nothing placed
+[details] plane 'midground': the camera sees ground only from ~868 m
+[details] group 10 (wrecked_vehicle): no visible ground in depth_m [250.0, 900.0] on 'road'; nothing placed
+[ctx] ready in 51.4s  (1080x1920)
+[frame] scenes/ensayo-barcelona/previews/frames/final_f0258.png  13.80s
+
+
+[exit 0, 67.7 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli frame ensayo-porto --stage final --frames 258 --no-text
+[scene] building city ...
+[city] built 11134 detailed buildings, 111 burning
+[scene] building ground / roads / water ...
+[ground] coarse 601614 verts, dense 760320 verts (2.5 m over 660x1200 m)
+[scene] building landmarks ...
+[scene]   buildings     542883 verts
+[scene]   chimneys           0 verts
+[scene]   far           670635 verts
+[scene]   glass             39 verts
+[scene]   terrain      1361934 verts
+[scene]   roads          47946 verts
+[scene]   water          11766 verts
+[scene]   parks          19635 verts
+[scene]   bridges          705 verts
+[scene]   landmark_stone_arch_roman_six_high      3744 verts
+[fire] 5142 candidate road points
+[fire] 5 large, 14 medium, 46 small fires
+[details] group 2 (fallen_cables): no visible ground in depth_m [2.0, 40.0] on 'road'; nothing placed
+[details] group 3 (dead_tree): no visible ground in depth_m [2.0, 40.0] on 'open'; nothing placed
+[details] group 4 (stain_puddle): no visible ground in depth_m [2.0, 40.0] on 'any'; nothing placed
+[details] group 6 (barricade): no visible ground in depth_m [40.0, 250.0] on 'road'; nothing placed
+[details] group 7 (wrecked_vehicle): no visible ground in depth_m [40.0, 250.0] on 'road'; nothing placed
+[details] group 8 (rubble_heap): no visible ground in depth_m [40.0, 250.0] on 'road'; nothing placed
+[ctx] ready in 48.8s  (1080x1920)
+[frame] scenes/ensayo-porto/previews/frames/final_f0258.png  5.22s
+
+
+[exit 0, 121.0 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli frame ensayo-porto --stage final --frames 258 --no-text
+[scene] building city ...
+[city] built 10618 detailed buildings, 139 burning
+[scene] building ground / roads / water ...
+[ground] coarse 601614 verts, dense 760320 verts (2.5 m over 660x1200 m)
+[scene] building landmarks ...
+[scene]   buildings     518862 verts
+[scene]   chimneys           0 verts
+[scene]   far           600552 verts
+[scene]   glass             39 verts
+[scene]   terrain      1361934 verts
+[scene]   roads          47946 verts
+[scene]   water          11766 verts
+[scene]   parks          19635 verts
+[scene]   bridges          705 verts
+[scene]   landmark_stone_arch_roman_six_high      3744 verts
+[fire] 4982 candidate road points
+[fire] 5 large, 14 medium, 46 small fires
+[armour] path 264 m, tanks every 26.2 m at 6.3 km/h, APCs every 52.5 m at 12.6 km/h, debris at s=111
+[details] group 2 (stain_puddle): no visible ground in depth_m [2.0, 40.0] on 'road'; nothing placed
+[details] group 3 (street_furniture_down): no visible ground in depth_m [2.0, 40.0] on 'road'; nothing placed
+[details] group 4 (rubble_heap): no visible ground in depth_m [2.0, 40.0] on 'open'; nothing placed
+[details] plane 'midground': the camera sees ground only from ~883 m
+[ctx] ready in 22.7s  (1080x1920)
+[frame] scenes/ensayo-porto/previews/frames/final_f0258.png  3.99s
+
+
+[exit 0, 45.8 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli frame ensayo-barcelona --stage final --frames 258 --no-text
+[scene] building city ...
+[city] built 7316 detailed buildings, 72 burning
+[scene] building ground / roads / water ...
+[ground] coarse 601566 verts, dense 787968 verts (2.5 m over 720x1140 m)
+[scene] building landmarks ...
+[scene]   buildings     935358 verts
+[scene]   chimneys           0 verts
+[scene]   far          2211105 verts
+[scene]   glass          10884 verts
+[scene]   terrain      1389534 verts
+[scene]   roads          50808 verts
+[scene]   water           9396 verts
+[scene]   parks           5964 verts
+[scene]   bridges          237 verts
+[scene]   landmark_sagrada_familia    270648 verts
+[fire] 4433 candidate road points
+[fire] 5 large, 14 medium, 46 small fires
+[crowd] 2597 billboards (near=0 field=312 march=1704 run=0 police=108 bridge=0 far=23 streets=446), represents ~3173 people, 174 props; groups: {'knot': 3, 'march': 6, 'field_torch': 1, 'ring': 1, 'stream': 4, 'runners': 3, 'far_lod': 3, 'street': 10}
+[details] group 1 (fallen_cables): no visible ground in depth_m [2.0, 40.0] on 'road'; nothing placed
+[details] group 2 (dead_tree): no visible ground in depth_m [2.0, 40.0] on 'open'; nothing placed
+[details] group 3 (stain_puddle): no visible ground in depth_m [2.0, 40.0] on 'any'; nothing placed
+[details] group 4 (wrecked_vehicle): no visible ground in depth_m [40.0, 250.0] on 'road'; nothing placed
+[details] group 5 (dead_tree): no visible ground in depth_m [40.0, 250.0] on 'any'; nothing placed
+[details] group 6 (stain_puddle): no visible ground in depth_m [40.0, 250.0] on 'any'; nothing placed
+[details] group 7 (fallen_cables): no visible ground in depth_m [40.0, 250.0] on 'road'; nothing placed
+[details] plane 'midground': the camera sees ground only from ~868 m
+[details] group 9 (wrecked_vehicle): no visible ground in depth_m [250.0, 900.0] on 'road'; nothing placed
+[ctx] ready in 26.5s  (1080x1920)
+[frame] scenes/ensayo-barcelona/previews/frames/final_f0258.png  1.19s
+
+[infer] GPU coordination unavailable ([Errno 28] No space left on device); preview runs without it
+
+[exit 0, 36.8 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli frame ensayo-porto --stage final --frames 258 --no-text
+[scene] building city ...
+[city] built 11134 detailed buildings, 92 burning
+[scene] building ground / roads / water ...
+[ground] coarse 601614 verts, dense 760320 verts (2.5 m over 660x1200 m)
+[scene] building landmarks ...
+[scene]   buildings     542883 verts
+[scene]   chimneys           0 verts
+[scene]   far           670674 verts
+[scene]   glass              0 verts
+[scene]   terrain      1361934 verts
+[scene]   roads          47946 verts
+[scene]   water          11766 verts
+[scene]   parks          19635 verts
+[scene]   bridges          705 verts
+[scene]   landmark_stone_arch_roman_six_high      3744 verts
+[details] group 2 (personal_objects): no visible ground in depth_m [2.0, 40.0] on 'open'; nothing placed
+[details] group 3 (torn_banner): no visible ground in depth_m [2.0, 40.0] on 'any'; nothing placed
+[details] group 4 (personal_objects): no visible ground in depth_m [40.0, 250.0] on 'road'; nothing placed
+[details] group 5 (wrecked_vehicle): no visible ground in depth_m [40.0, 250.0] on 'road'; nothing placed
+[details] group 6 (stain_puddle): no visible ground in depth_m [40.0, 250.0] on 'road'; nothing placed
+[ctx] ready in 25.5s  (1080x1920)
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "~/projects/pac-p-p1/src/cli.py", line 119, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "~/projects/pac-p-p1/src/cli.py", line 95, in main
+    frames(_frames(a.frames), a.stage, a.out, with_text=not a.no_text)
+  File "~/projects/pac-p-p1/src/pipeline/preview.py", line 34, in frames
+    return _frames(frame_list, stage, out, with_text)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/projects/pac-p-p1/src/pipeline/preview.py", line 51, in _frames
+    img, _, _ = ctx.render_final(f, with_text=with_text)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/projects/pac-p-p1/src/render_frame.py", line 200, in render_final
+    aov = self.render_aov(frame)
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "~/projects/pac-p-p1/src/render_frame.py", line 209, in render_aov
+    hdr, gbuf, info = self.render(frame)
+                      ^^^^^^^^^^^^^^^^^^
+  File "~/projects/pac-p-p1/src/render_frame.py", line 288, in render
+    plumes = U["plumes"]
+             ~^^^^^^^^^^
+KeyError: 'plumes'
+
+[exit 1, 44.9 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli frame ensayo-barcelona --stage final --frames 258 --no-text
+[scene] building city ...
+[city] built 7349 detailed buildings, 48 burning
+[scene] building ground / roads / water ...
+[ground] coarse 601566 verts, dense 787968 verts (2.5 m over 720x1140 m)
+[scene] building landmarks ...
+[scene]   buildings     938967 verts
+[scene]   chimneys           0 verts
+[scene]   far          2217993 verts
+[scene]   glass            726 verts
+[scene]   terrain      1389534 verts
+[scene]   roads          50808 verts
+[scene]   water           9396 verts
+[scene]   parks           5964 verts
+[scene]   bridges          237 verts
+[scene]   landmark_sagrada_familia    270648 verts
+[details] group 3 (personal_objects): no visible ground in depth_m [2.0, 40.0] on 'open'; nothing placed
+[details] group 4 (torn_banner): no visible ground in depth_m [2.0, 40.0] on 'any'; nothing placed
+[details] group 5 (stain_puddle): no visible ground in depth_m [2.0, 40.0] on 'road'; nothing placed
+[details] group 7 (personal_objects): no visible ground in depth_m [40.0, 250.0] on 'road'; nothing placed
+[details] group 8 (wrecked_vehicle): no visible ground in depth_m [40.0, 250.0] on 'road'; nothing placed
+[details] group 9 (stain_puddle): no visible ground in depth_m [40.0, 250.0] on 'road'; nothing placed
+[details] plane 'midground': the camera sees ground only from ~870 m
+[details] plane 'midground': the camera sees ground only from ~869 m
+[details] plane 'midground': the camera sees ground only from ~888 m
+[ctx] ready in 67.9s  (1080x1920)
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "~/projects/pac-p-p1/src/cli.py", line 119, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "~/projects/pac-p-p1/src/cli.py", line 95, in main
+    frames(_frames(a.frames), a.stage, a.out, with_text=not a.no_text)
+  File "~/projects/pac-p-p1/src/pipeline/preview.py", line 34, in frames
+    return _frames(frame_list, stage, out, with_text)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/projects/pac-p-p1/src/pipeline/preview.py", line 51, in _frames
+    img, _, _ = ctx.render_final(f, with_text=with_text)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/projects/pac-p-p1/src/render_frame.py", line 200, in render_final
+    aov = self.render_aov(frame)
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "~/projects/pac-p-p1/src/render_frame.py", line 209, in render_aov
+    hdr, gbuf, info = self.render(frame)
+                      ^^^^^^^^^^^^^^^^^^
+  File "~/projects/pac-p-p1/src/render_frame.py", line 288, in render
+    plumes = U["plumes"]
+             ~^^^^^^^^^^
+KeyError: 'plumes'
+
+[exit 1, 70.9 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli frame ensayo-barcelona --stage final --frames 258 --no-text
+[scene] building city ...
+[city] built 7334 detailed buildings, 86 burning
+[scene] building ground / roads / water ...
+[ground] coarse 601566 verts, dense 787968 verts (2.5 m over 720x1140 m)
+[scene] building landmarks ...
+[scene]   buildings     937365 verts
+[scene]   chimneys           0 verts
+[scene]   far          2213457 verts
+[scene]   glass           6864 verts
+[scene]   terrain      1389534 verts
+[scene]   roads          50808 verts
+[scene]   water           9396 verts
+[scene]   parks           5964 verts
+[scene]   bridges          237 verts
+[scene]   landmark_sagrada_familia    270648 verts
+[fire] 4432 candidate road points
+[fire] 5 large, 14 medium, 46 small fires
+[details] group 1 (fallen_cables): no visible ground in depth_m [2.0, 40.0] on 'road'; nothing placed
+[details] group 2 (dead_tree): no visible ground in depth_m [2.0, 40.0] on 'open'; nothing placed
+[details] group 3 (stain_puddle): no visible ground in depth_m [2.0, 40.0] on 'any'; nothing placed
+[details] group 5 (wrecked_vehicle): no visible ground in depth_m [40.0, 250.0] on 'road'; nothing placed
+[details] group 6 (dead_tree): no visible ground in depth_m [40.0, 250.0] on 'any'; nothing placed
+[details] group 7 (stain_puddle): no visible ground in depth_m [40.0, 250.0] on 'any'; nothing placed
+[details] plane 'midground': the camera sees ground only from ~868 m
+[details] group 9 (wrecked_vehicle): no visible ground in depth_m [250.0, 900.0] on 'road'; nothing placed
+[ctx] ready in 33.5s  (1080x1920)
+[frame] scenes/ensayo-barcelona/previews/frames/final_f0258.png  5.00s
+
+
+[exit 0, 40.6 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli frame ensayo-porto --stage final --frames 258 --no-text
+[scene] building city ...
+[city] built 11134 detailed buildings, 108 burning
+[scene] building ground / roads / water ...
+[ground] coarse 601614 verts, dense 760320 verts (2.5 m over 660x1200 m)
+[scene] building landmarks ...
+[scene]   buildings     542883 verts
+[scene]   chimneys           0 verts
+[scene]   far           670635 verts
+[scene]   glass             39 verts
+[scene]   terrain      1361934 verts
+[scene]   roads          47946 verts
+[scene]   water          11766 verts
+[scene]   parks          19635 verts
+[scene]   bridges          705 verts
+[scene]   landmark_stone_arch_roman_six_high      3744 verts
+[fire] 5139 candidate road points
+[fire] 5 large, 14 medium, 46 small fires
+[details] group 1 (fallen_cables): no visible ground in depth_m [2.0, 40.0] on 'road'; nothing placed
+[details] group 2 (dead_tree): no visible ground in depth_m [2.0, 40.0] on 'open'; nothing placed
+[details] group 3 (stain_puddle): no visible ground in depth_m [2.0, 40.0] on 'any'; nothing placed
+[details] group 5 (wrecked_vehicle): no visible ground in depth_m [40.0, 250.0] on 'road'; nothing placed
+[details] group 6 (dead_tree): no visible ground in depth_m [40.0, 250.0] on 'any'; nothing placed
+[details] group 7 (stain_puddle): no visible ground in depth_m [40.0, 250.0] on 'any'; nothing placed
+[ctx] ready in 20.8s  (1080x1920)
+[frame] scenes/ensayo-porto/previews/frames/final_f0258.png  2.17s
+
+[infer] GPU coordination unavailable ([Errno 28] No space left on device); preview runs without it
+
+[exit 0, 146.9 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli frame ensayo-barcelona --stage final --frames 258 --no-text
+[scene] building city ...
+[city] built 7310 detailed buildings, 64 burning
+[scene] building ground / roads / water ...
+[ground] coarse 601566 verts, dense 787968 verts (2.5 m over 720x1140 m)
+[scene] building landmarks ...
+[scene]   buildings     934692 verts
+[scene]   chimneys           0 verts
+[scene]   far          2210544 verts
+[scene]   glass          12111 verts
+[scene]   terrain      1389534 verts
+[scene]   roads          50808 verts
+[scene]   water           9396 verts
+[scene]   parks           5964 verts
+[scene]   bridges          237 verts
+[scene]   landmark_sagrada_familia    270648 verts
+[details] group 3 (personal_objects): no visible ground in depth_m [2.0, 40.0] on 'open'; nothing placed
+[details] group 4 (torn_banner): no visible ground in depth_m [2.0, 40.0] on 'any'; nothing placed
+[details] group 5 (stain_puddle): no visible ground in depth_m [2.0, 40.0] on 'road'; nothing placed
+[details] group 7 (personal_objects): no visible ground in depth_m [40.0, 250.0] on 'road'; nothing placed
+[details] group 8 (wrecked_vehicle): no visible ground in depth_m [40.0, 250.0] on 'road'; nothing placed
+[details] group 9 (stain_puddle): no visible ground in depth_m [40.0, 250.0] on 'road'; nothing placed
+[details] plane 'midground': the camera sees ground only from ~866 m
+[details] plane 'midground': the camera sees ground only from ~866 m
+[ctx] ready in 30.3s  (1080x1920)
+[frame] scenes/ensayo-barcelona/previews/frames/final_f0258.png  1.07s
+
+
+[exit 0, 54.0 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli frame ensayo-porto --stage final --frames 258 --no-text
+[scene] building city ...
+[city] built 11134 detailed buildings, 113 burning
+[scene] building ground / roads / water ...
+[ground] coarse 601614 verts, dense 760320 verts (2.5 m over 660x1200 m)
+[scene] building landmarks ...
+[scene]   buildings     542883 verts
+[scene]   chimneys           0 verts
+[scene]   far           670635 verts
+[scene]   glass             39 verts
+[scene]   terrain      1361934 verts
+[scene]   roads          47946 verts
+[scene]   water          11766 verts
+[scene]   parks          19635 verts
+[scene]   bridges          705 verts
+[scene]   landmark_stone_arch_roman_six_high      3744 verts
+[details] group 2 (personal_objects): no visible ground in depth_m [2.0, 40.0] on 'open'; nothing placed
+[details] group 3 (stain_puddle): no visible ground in depth_m [2.0, 40.0] on 'road'; nothing placed
+[details] group 4 (personal_objects): no visible ground in depth_m [40.0, 250.0] on 'road'; nothing placed
+[details] group 5 (wrecked_vehicle): no visible ground in depth_m [40.0, 250.0] on 'road'; nothing placed
+[ctx] ready in 17.3s  (1080x1920)
+[frame] scenes/ensayo-porto/previews/frames/final_f0258.png  1.42s
+
+
+[exit 0, 41.8 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli frame ensayo-porto --stage final --frames 258 --no-text
+[scene] building city ...
+[city] built 11134 detailed buildings, 109 burning
+[scene] building ground / roads / water ...
+[ground] coarse 601614 verts, dense 760320 verts (2.5 m over 660x1200 m)
+[scene] building landmarks ...
+[scene]   buildings     542883 verts
+[scene]   chimneys           0 verts
+[scene]   far           670635 verts
+[scene]   glass             39 verts
+[scene]   terrain      1361934 verts
+[scene]   roads          47946 verts
+[scene]   water          11766 verts
+[scene]   parks          19635 verts
+[scene]   bridges          705 verts
+[scene]   landmark_stone_arch_roman_six_high      3744 verts
+[fire] 5139 candidate road points
+[fire] 5 large, 14 medium, 46 small fires
+[details] group 2 (rubble_heap): no visible ground in depth_m [2.0, 40.0] on 'open'; nothing placed
+[details] group 3 (facade_fragment): no visible ground in depth_m [2.0, 40.0] on 'any'; nothing placed
+[details] group 4 (stain_puddle): no visible ground in depth_m [2.0, 40.0] on 'open'; nothing placed
+[details] group 6 (wrecked_vehicle): no visible ground in depth_m [40.0, 250.0] on 'road'; nothing placed
+[details] group 7 (street_furniture_down): no visible ground in depth_m [40.0, 250.0] on 'any'; nothing placed
+[details] group 8 (rubble_heap): no visible ground in depth_m [40.0, 250.0] on 'open'; nothing placed
+[ctx] ready in 23.2s  (1080x1920)
+[frame] scenes/ensayo-porto/previews/frames/final_f0258.png  2.30s
+
+
+[exit 0, 38.9 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli frame ensayo-barcelona --stage final --frames 258 --no-text
+[scene] building city ...
+[city] built 7349 detailed buildings, 51 burning
+[scene] building ground / roads / water ...
+[ground] coarse 601566 verts, dense 787968 verts (2.5 m over 720x1140 m)
+[scene] building landmarks ...
+[scene]   buildings     907170 verts
+[scene]   chimneys           0 verts
+[scene]   far          1441020 verts
+[scene]   glass           3906 verts
+[scene]   terrain      1389534 verts
+[scene]   roads          50808 verts
+[scene]   water           9396 verts
+[scene]   parks           5964 verts
+[scene]   bridges          237 verts
+[scene]   landmark_sagrada_familia    270648 verts
+[fire] 4143 candidate road points
+[fire] 5 large, 14 medium, 46 small fires
+[armour] path 522 m, tanks every 26.2 m at 6.3 km/h, APCs every 52.5 m at 12.6 km/h, debris at s=219
+[details] group 2 (stain_puddle): no visible ground in depth_m [2.0, 40.0] on 'road'; nothing placed
+[details] group 3 (street_furniture_down): no visible ground in depth_m [2.0, 40.0] on 'road'; nothing placed
+[details] group 4 (rubble_heap): no visible ground in depth_m [2.0, 40.0] on 'open'; nothing placed
+[details] group 6 (wrecked_vehicle): no visible ground in depth_m [40.0, 250.0] on 'road'; nothing placed
+[details] group 7 (street_furniture_down): no visible ground in depth_m [40.0, 250.0] on 'any'; nothing placed
+[details] group 8 (rubble_heap): no visible ground in depth_m [40.0, 250.0] on 'open'; nothing placed
+[details] group 9 (fallen_cables): no visible ground in depth_m [40.0, 250.0] on 'road'; nothing placed
+[ctx] ready in 79.3s  (1080x1920)
+[frame] scenes/ensayo-barcelona/previews/frames/final_f0258.png  5.79s
+
+
+[exit 0, 227.9 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli frame ensayo-porto --stage final --frames 258 --no-text
+[scene] building city ...
+[city] built 11134 detailed buildings, 114 burning
+[scene] building ground / roads / water ...
+[ground] coarse 601614 verts, dense 760320 verts (2.5 m over 660x1200 m)
+[scene] building landmarks ...
+[scene]   buildings     542883 verts
+[scene]   chimneys           0 verts
+[scene]   far           670635 verts
+[scene]   glass             39 verts
+[scene]   terrain      1361934 verts
+[scene]   roads          47946 verts
+[scene]   water          11766 verts
+[scene]   parks          19635 verts
+[scene]   bridges          705 verts
+[scene]   landmark_stone_arch_roman_six_high      3744 verts
+[fire] 5141 candidate road points
+[fire] 5 large, 14 medium, 46 small fires
+[crowd] bridge L=410 m mid=(1,-16) gap=(1,-16)
+[crowd] 7600 billboards (near=1927 field=948 march=2122 run=9 police=123 bridge=1903 far=42 streets=502), represents ~8273 people, 176 props; groups: {'knot': 3, 'march': 6, 'blob_torch': 1, 'field_torch': 1, 'ring': 1, 'stream': 4, 'runners': 3, 'far_lod': 1, 'street': 10}
+[details] group 1 (fallen_cables): no visible ground in depth_m [2.0, 40.0] on 'road'; nothing placed
+[details] group 2 (dead_tree): no visible ground in depth_m [2.0, 40.0] on 'open'; nothing placed
+[details] group 3 (stain_puddle): no visible ground in depth_m [2.0, 40.0] on 'any'; nothing placed
+[details] group 4 (rubble_heap): no visible ground in depth_m [2.0, 40.0] on 'open'; nothing placed
+[details] group 5 (wrecked_vehicle): no visible ground in depth_m [40.0, 250.0] on 'road'; nothing placed
+[details] group 6 (dead_tree): no visible ground in depth_m [40.0, 250.0] on 'any'; nothing placed
+[details] group 7 (stain_puddle): no visible ground in depth_m [40.0, 250.0] on 'any'; nothing placed
+[details] group 8 (fallen_cables): no visible ground in depth_m [40.0, 250.0] on 'road'; nothing placed
+[ctx] ready in 18.1s  (1080x1920)
+[frame] scenes/ensayo-porto/previews/frames/final_f0258.png  1.35s
+
+
+[exit 0, 84.4 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli frame ensayo-barcelona --stage final --frames 258 --no-text
+[scene] building city ...
+[city] built 7316 detailed buildings, 62 burning
+[scene] building ground / roads / water ...
+[ground] coarse 601566 verts, dense 787968 verts (2.5 m over 720x1140 m)
+[scene] building landmarks ...
+[scene]   buildings     935295 verts
+[scene]   chimneys           0 verts
+[scene]   far          2211105 verts
+[scene]   glass          10947 verts
+[scene]   terrain      1389534 verts
+[scene]   roads          50808 verts
+[scene]   water           9396 verts
+[scene]   parks           5964 verts
+[scene]   bridges          237 verts
+[scene]   landmark_sagrada_familia    270648 verts
+[fire] 4433 candidate road points
+[fire] 5 large, 14 medium, 46 small fires
+[details] group 2 (fallen_cables): no visible ground in depth_m [2.0, 40.0] on 'road'; nothing placed
+[details] group 3 (dead_tree): no visible ground in depth_m [2.0, 40.0] on 'open'; nothing placed
+[details] group 4 (stain_puddle): no visible ground in depth_m [2.0, 40.0] on 'any'; nothing placed
+[details] group 5 (rubble_heap): no visible ground in depth_m [2.0, 40.0] on 'open'; nothing placed
+[details] group 6 (barricade): no visible ground in depth_m [40.0, 250.0] on 'road'; nothing placed
+[details] group 7 (wrecked_vehicle): no visible ground in depth_m [40.0, 250.0] on 'road'; nothing placed
+[details] group 8 (rubble_heap): no visible ground in depth_m [40.0, 250.0] on 'road'; nothing placed
+[details] plane 'midground': the camera sees ground only from ~868 m
+[details] group 10 (wrecked_vehicle): no visible ground in depth_m [250.0, 900.0] on 'road'; nothing placed
+[ctx] ready in 29.8s  (1080x1920)
+[frame] scenes/ensayo-barcelona/previews/frames/final_f0258.png  4.42s
+
+
+[exit 0, 53.3 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli frame ensayo-porto --stage final --frames 258 --no-text
+[scene] building city ...
+[city] built 11134 detailed buildings, 92 burning
+[scene] building ground / roads / water ...
+[ground] coarse 601614 verts, dense 760320 verts (2.5 m over 660x1200 m)
+[scene] building landmarks ...
+[scene]   buildings     542883 verts
+[scene]   chimneys           0 verts
+[scene]   far           670674 verts
+[scene]   glass              0 verts
+[scene]   terrain      1361934 verts
+[scene]   roads          47946 verts
+[scene]   water          11766 verts
+[scene]   parks          19635 verts
+[scene]   bridges          705 verts
+[scene]   landmark_stone_arch_roman_six_high      3744 verts
+[details] group 2 (personal_objects): no visible ground in depth_m [2.0, 40.0] on 'open'; nothing placed
+[details] group 3 (torn_banner): no visible ground in depth_m [2.0, 40.0] on 'any'; nothing placed
+[details] group 4 (personal_objects): no visible ground in depth_m [40.0, 250.0] on 'road'; nothing placed
+[details] group 5 (wrecked_vehicle): no visible ground in depth_m [40.0, 250.0] on 'road'; nothing placed
+[details] group 6 (stain_puddle): no visible ground in depth_m [40.0, 250.0] on 'road'; nothing placed
+[ctx] ready in 15.5s  (1080x1920)
+[frame] scenes/ensayo-porto/previews/frames/final_f0258.png  1.11s
+
+
+[exit 0, 27.4 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli frame ensayo-barcelona --stage final --frames 258 --no-text
+[scene] building city ...
+[city] built 7349 detailed buildings, 48 burning
+[scene] building ground / roads / water ...
+[ground] coarse 601566 verts, dense 787968 verts (2.5 m over 720x1140 m)
+[scene] building landmarks ...
+[scene]   buildings     938967 verts
+[scene]   chimneys           0 verts
+[scene]   far          2217993 verts
+[scene]   glass            726 verts
+[scene]   terrain      1389534 verts
+[scene]   roads          50808 verts
+[scene]   water           9396 verts
+[scene]   parks           5964 verts
+[scene]   bridges          237 verts
+[scene]   landmark_sagrada_familia    270648 verts
+[details] group 3 (personal_objects): no visible ground in depth_m [2.0, 40.0] on 'open'; nothing placed
+[details] group 4 (torn_banner): no visible ground in depth_m [2.0, 40.0] on 'any'; nothing placed
+[details] group 5 (stain_puddle): no visible ground in depth_m [2.0, 40.0] on 'road'; nothing placed
+[details] group 7 (personal_objects): no visible ground in depth_m [40.0, 250.0] on 'road'; nothing placed
+[details] group 8 (wrecked_vehicle): no visible ground in depth_m [40.0, 250.0] on 'road'; nothing placed
+[details] group 9 (stain_puddle): no visible ground in depth_m [40.0, 250.0] on 'road'; nothing placed
+[details] plane 'midground': the camera sees ground only from ~870 m
+[details] plane 'midground': the camera sees ground only from ~869 m
+[details] plane 'midground': the camera sees ground only from ~888 m
+[ctx] ready in 28.0s  (1080x1920)
+[frame] scenes/ensayo-barcelona/previews/frames/final_f0258.png  1.07s
+
+
+[exit 0, 50.2 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli frame ensayo-barcelona --stage final --frames 258 --no-text
+[scene] building city ...
+[city] built 7316 detailed buildings, 72 burning
+[scene] building ground / roads / water ...
+[ground] coarse 601566 verts, dense 787968 verts (2.5 m over 720x1140 m)
+[scene] building landmarks ...
+[scene]   buildings     935358 verts
+[scene]   chimneys           0 verts
+[scene]   far          2211105 verts
+[scene]   glass          10884 verts
+[scene]   terrain      1389534 verts
+[scene]   roads          50808 verts
+[scene]   water           9396 verts
+[scene]   parks           5964 verts
+[scene]   bridges          237 verts
+[scene]   landmark_sagrada_familia    270648 verts
+[fire] 4433 candidate road points
+[fire] 5 large, 14 medium, 46 small fires
+[crowd] 2597 billboards (near=0 field=312 march=1704 run=0 police=108 bridge=0 far=23 streets=446), represents ~3173 people, 174 props; groups: {'knot': 3, 'march': 6, 'field_torch': 1, 'ring': 1, 'stream': 4, 'runners': 3, 'far_lod': 3, 'street': 10}
+[details] group 1 (fallen_cables): no visible ground in depth_m [2.0, 40.0] on 'road'; nothing placed
+[details] group 2 (dead_tree): no visible ground in depth_m [2.0, 40.0] on 'open'; nothing placed
+[details] group 3 (stain_puddle): no visible ground in depth_m [2.0, 40.0] on 'any'; nothing placed
+[details] group 4 (wrecked_vehicle): no visible ground in depth_m [40.0, 250.0] on 'road'; nothing placed
+[details] group 5 (dead_tree): no visible ground in depth_m [40.0, 250.0] on 'any'; nothing placed
+[details] group 6 (stain_puddle): no visible ground in depth_m [40.0, 250.0] on 'any'; nothing placed
+[details] group 7 (fallen_cables): no visible ground in depth_m [40.0, 250.0] on 'road'; nothing placed
+[details] plane 'midground': the camera sees ground only from ~868 m
+[details] group 9 (wrecked_vehicle): no visible ground in depth_m [250.0, 900.0] on 'road'; nothing placed
+[ctx] ready in 29.7s  (1080x1920)
+[frame] scenes/ensayo-barcelona/previews/frames/final_f0258.png  1.58s
+
+
+[exit 0, 66.8 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli frame ensayo-porto --stage final --frames 258 --no-text
+[fire] 5141 candidate road points
+[fire] 5 large, 14 medium, 46 small fires
+[crowd] bridge L=410 m mid=(1,-16) gap=(1,-16)
+[crowd] 7600 billboards (near=1927 field=948 march=2122 run=9 police=123 bridge=1903 far=42 streets=502), represents ~8273 people, 176 props; groups: {'knot': 3, 'march': 6, 'blob_torch': 1, 'field_torch': 1, 'ring': 1, 'stream': 4, 'runners': 3, 'far_lod': 1, 'street': 10}
+[details] group 1 (fallen_cables): no visible ground in depth_m [2.0, 40.0] on 'road'; nothing placed
+[details] group 2 (dead_tree): no visible ground in depth_m [2.0, 40.0] on 'open'; nothing placed
+[details] group 3 (stain_puddle): no visible ground in depth_m [2.0, 40.0] on 'any'; nothing placed
+[details] group 4 (rubble_heap): no visible ground in depth_m [2.0, 40.0] on 'open'; nothing placed
+[details] group 5 (wrecked_vehicle): no visible ground in depth_m [40.0, 250.0] on 'road'; nothing placed
+[details] group 6 (dead_tree): no visible ground in depth_m [40.0, 250.0] on 'any'; nothing placed
+[details] group 7 (stain_puddle): no visible ground in depth_m [40.0, 250.0] on 'any'; nothing placed
+[details] group 8 (fallen_cables): no visible ground in depth_m [40.0, 250.0] on 'road'; nothing placed
+[ctx] ready in 7.3s  (1080x1920)
+[frame] scenes/ensayo-porto/previews/frames/final_f0258.png  1.19s
+
+
+[exit 0, 9.3 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli frame ensayo-porto --stage final --frames 258 --no-text
+[scene] building city ...
+[city] built 11134 detailed buildings, 111 burning
+[scene] building ground / roads / water ...
+[ground] coarse 601614 verts, dense 760320 verts (2.5 m over 660x1200 m)
+[scene] building landmarks ...
+[scene]   buildings     542883 verts
+[scene]   chimneys           0 verts
+[scene]   far           670635 verts
+[scene]   glass             39 verts
+[scene]   terrain      1361934 verts
+[scene]   roads          47946 verts
+[scene]   water          11766 verts
+[scene]   parks          19635 verts
+[scene]   bridges          705 verts
+[scene]   landmark_stone_arch_roman_six_high      3744 verts
+[fire] 5142 candidate road points
+[fire] 5 large, 14 medium, 46 small fires
+[details] group 2 (fallen_cables): no visible ground in depth_m [2.0, 40.0] on 'road'; nothing placed
+[details] group 3 (dead_tree): no visible ground in depth_m [2.0, 40.0] on 'open'; nothing placed
+[details] group 4 (stain_puddle): no visible ground in depth_m [2.0, 40.0] on 'any'; nothing placed
+[details] group 6 (barricade): no visible ground in depth_m [40.0, 250.0] on 'road'; nothing placed
+[details] group 7 (wrecked_vehicle): no visible ground in depth_m [40.0, 250.0] on 'road'; nothing placed
+[details] group 8 (rubble_heap): no visible ground in depth_m [40.0, 250.0] on 'road'; nothing placed
+[ctx] ready in 18.9s  (1080x1920)
+[frame] scenes/ensayo-porto/previews/frames/final_f0258.png  1.60s
+
+
+[exit 0, 31.2 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli frame ensayo-porto --stage final --frames 258 --no-text
+[details] group 2 (personal_objects): no visible ground in depth_m [2.0, 40.0] on 'open'; nothing placed
+[details] group 3 (torn_banner): no visible ground in depth_m [2.0, 40.0] on 'any'; nothing placed
+[details] group 4 (personal_objects): no visible ground in depth_m [40.0, 250.0] on 'road'; nothing placed
+[details] group 5 (wrecked_vehicle): no visible ground in depth_m [40.0, 250.0] on 'road'; nothing placed
+[details] group 6 (stain_puddle): no visible ground in depth_m [40.0, 250.0] on 'road'; nothing placed
+[ctx] ready in 5.8s  (1080x1920)
+[frame] scenes/ensayo-porto/previews/frames/final_f0258.png  1.62s
+
+
+[exit 0, 8.5 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli frame ensayo-barcelona --stage final --frames 258 --no-text
+[details] group 3 (personal_objects): no visible ground in depth_m [2.0, 40.0] on 'open'; nothing placed
+[details] group 4 (torn_banner): no visible ground in depth_m [2.0, 40.0] on 'any'; nothing placed
+[details] group 5 (stain_puddle): no visible ground in depth_m [2.0, 40.0] on 'road'; nothing placed
+[details] group 7 (personal_objects): no visible ground in depth_m [40.0, 250.0] on 'road'; nothing placed
+[details] group 8 (wrecked_vehicle): no visible ground in depth_m [40.0, 250.0] on 'road'; nothing placed
+[details] group 9 (stain_puddle): no visible ground in depth_m [40.0, 250.0] on 'road'; nothing placed
+[details] plane 'midground': the camera sees ground only from ~870 m
+[details] plane 'midground': the camera sees ground only from ~869 m
+[details] plane 'midground': the camera sees ground only from ~888 m
+[ctx] ready in 18.2s  (1080x1920)
+[frame] scenes/ensayo-barcelona/previews/frames/final_f0258.png  1.86s
+
+
+[exit 0, 21.1 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli frame ensayo-florencia --stage final --frames 258 --no-text
+[scene] building city ...
+[city] built 5481 detailed buildings, 74 burning
+[scene] building ground / roads / water ...
+[ground] coarse 601962 verts, dense 559872 verts (2.5 m over 540x1080 m)
+[scene] building landmarks ...
+[scene]   buildings     334485 verts
+[scene]   chimneys           0 verts
+[scene]   far           128895 verts
+[scene]   glass              0 verts
+[scene]   terrain      1161834 verts
+[scene]   roads          30204 verts
+[scene]   water           1617 verts
+[scene]   parks           4635 verts
+[scene]   bridges         1320 verts
+[scene]   landmark_hero       345 verts
+[details] group 2 (personal_objects): no visible ground in depth_m [2.0, 40.0] on 'open'; nothing placed
+[details] group 3 (torn_banner): no visible ground in depth_m [2.0, 40.0] on 'any'; nothing placed
+[details] group 4 (stain_puddle): no visible ground in depth_m [2.0, 40.0] on 'road'; nothing placed
+[ctx] ready in 46.9s  (1080x1920)
+[frame] scenes/ensayo-florencia/previews/frames/final_f0258.png  6.53s
+
+
+[exit 0, 85.5 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli frame ensayo-florencia --stage final --frames 258 --no-text
+[details] group 2 (personal_objects): no visible ground in depth_m [2.0, 40.0] on 'open'; nothing placed
+[details] group 3 (torn_banner): no visible ground in depth_m [2.0, 40.0] on 'any'; nothing placed
+[details] group 4 (stain_puddle): no visible ground in depth_m [2.0, 40.0] on 'road'; nothing placed
+[ctx] ready in 36.7s  (1080x1920)
+[frame] scenes/ensayo-florencia/previews/frames/final_f0258.png  5.87s
+
+
+[exit 0, 45.6 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli frame ensayo-florencia --stage final --frames 258 --no-text
+[scene] building city ...
+[city] built 5481 detailed buildings, 79 burning
+[scene] building ground / roads / water ...
+[ground] coarse 601962 verts, dense 559872 verts (2.5 m over 540x1080 m)
+[scene] building landmarks ...
+[scene]   buildings     334485 verts
+[scene]   chimneys           0 verts
+[scene]   far           128925 verts
+[scene]   glass              0 verts
+[scene]   terrain      1161834 verts
+[scene]   roads          30204 verts
+[scene]   water           1617 verts
+[scene]   parks           4635 verts
+[scene]   bridges         1320 verts
+[scene]   landmark_hero       345 verts
+[fire] 3222 candidate road points
+[fire] 5 large, 14 medium, 46 small fires
+[details] group 2 (rubble_heap): no visible ground in depth_m [2.0, 40.0] on 'open'; nothing placed
+[details] group 3 (facade_fragment): no visible ground in depth_m [2.0, 40.0] on 'any'; nothing placed
+[ctx] ready in 23.5s  (1080x1920)
+[frame] scenes/ensayo-florencia/previews/frames/final_f0258.png  8.99s
+
+
+[exit 0, 35.4 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli frame ensayo-florencia --stage final --frames 258 --no-text
+[details] group 2 (personal_objects): no visible ground in depth_m [2.0, 40.0] on 'open'; nothing placed
+[details] group 3 (torn_banner): no visible ground in depth_m [2.0, 40.0] on 'any'; nothing placed
+[details] group 4 (stain_puddle): no visible ground in depth_m [2.0, 40.0] on 'road'; nothing placed
+[ctx] ready in 39.7s  (1080x1920)
+[frame] scenes/ensayo-florencia/previews/frames/final_f0258.png  5.71s
+
+
+[exit 0, 51.4 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli frame ensayo-florencia --stage final --frames 258 --no-text
+[scene] building city ...
+[city] built 5294 detailed buildings, 73 burning
+[scene] building ground / roads / water ...
+[ground] coarse 601962 verts, dense 559872 verts (2.5 m over 540x1080 m)
+[scene] building landmarks ...
+[scene]   buildings     320442 verts
+[scene]   chimneys           0 verts
+[scene]   far           115773 verts
+[scene]   glass              0 verts
+[scene]   terrain      1161834 verts
+[scene]   roads          30204 verts
+[scene]   water           1617 verts
+[scene]   parks           4635 verts
+[scene]   bridges         1320 verts
+[scene]   landmark_hero       345 verts
+[fire] 2819 candidate road points
+[fire] 5 large, 14 medium, 46 small fires
+[armour] path 730 m, tanks every 26.2 m at 6.3 km/h, APCs every 52.5 m at 12.6 km/h, debris at s=307
+[details] group 2 (stain_puddle): no visible ground in depth_m [2.0, 40.0] on 'road'; nothing placed
+[details] group 3 (street_furniture_down): no visible ground in depth_m [2.0, 40.0] on 'road'; nothing placed
+[details] group 4 (rubble_heap): no visible ground in depth_m [2.0, 40.0] on 'open'; nothing placed
+[ctx] ready in 23.4s  (1080x1920)
+[frame] scenes/ensayo-florencia/previews/frames/final_f0258.png  6.85s
+
+
+[exit 0, 32.6 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli frame ensayo-florencia --stage final --frames 258 --no-text
+[scene] building city ...
+[city] built 5294 detailed buildings, 73 burning
+[scene] building ground / roads / water ...
+[ground] coarse 601962 verts, dense 559872 verts (2.5 m over 540x1080 m)
+[scene] building landmarks ...
+[scene]   buildings     320442 verts
+[scene]   chimneys           0 verts
+[scene]   far           115773 verts
+[scene]   glass              0 verts
+[scene]   terrain      1161834 verts
+[scene]   roads          30204 verts
+[scene]   water           1617 verts
+[scene]   parks           4635 verts
+[scene]   bridges         1320 verts
+[scene]   landmark_hero       345 verts
+[fire] 2819 candidate road points
+[fire] 5 large, 14 medium, 46 small fires
+[armour] path 730 m, tanks every 26.2 m at 6.3 km/h, APCs every 52.5 m at 12.6 km/h, debris at s=307
+[details] group 2 (stain_puddle): no visible ground in depth_m [2.0, 40.0] on 'road'; nothing placed
+[details] group 3 (street_furniture_down): no visible ground in depth_m [2.0, 40.0] on 'road'; nothing placed
+[details] group 4 (rubble_heap): no visible ground in depth_m [2.0, 40.0] on 'open'; nothing placed
+[ctx] ready in 23.8s  (1080x1920)
+[frame] scenes/ensayo-florencia/previews/frames/final_f0258.png  6.44s
+
+
+[exit 0, 32.2 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli frame ensayo-florencia --stage final --frames 258 --no-text
+[scene] building city ...
+[city] built 5481 detailed buildings, 93 burning
+[scene] building ground / roads / water ...
+[ground] coarse 601962 verts, dense 559872 verts (2.5 m over 540x1080 m)
+[scene] building landmarks ...
+[scene]   buildings     334485 verts
+[scene]   chimneys           0 verts
+[scene]   far           128895 verts
+[scene]   glass              0 verts
+[scene]   terrain      1161834 verts
+[scene]   roads          30204 verts
+[scene]   water           1617 verts
+[scene]   parks           4635 verts
+[scene]   bridges         1320 verts
+[scene]   landmark_hero       345 verts
+[fire] 3222 candidate road points
+[fire] 5 large, 14 medium, 46 small fires
+[crowd] 7008 billboards (near=3282 field=644 march=2512 run=9 police=195 bridge=0 far=0 streets=340), represents ~7597 people, 177 props; groups: {'knot': 3, 'march': 6, 'blob_torch': 1, 'blob_plain': 1, 'field_torch': 1, 'field_plain': 1, 'ring': 1, 'stream': 4, 'runners': 3, 'street': 10}
+[details] group 1 (fallen_cables): no visible ground in depth_m [2.0, 40.0] on 'road'; nothing placed
+[details] group 2 (dead_tree): no visible ground in depth_m [2.0, 40.0] on 'open'; nothing placed
+[details] group 3 (stain_puddle): no visible ground in depth_m [2.0, 40.0] on 'any'; nothing placed
+[ctx] ready in 27.8s  (1080x1920)
+[frame] scenes/ensayo-florencia/previews/frames/final_f0258.png  1.84s
+
+
+[exit 0, 31.2 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli frame ensayo-florencia --stage final --frames 258 --no-text
+[scene] building city ...
+[city] built 5481 detailed buildings, 93 burning
+[scene] building ground / roads / water ...
+[ground] coarse 601962 verts, dense 559872 verts (2.5 m over 540x1080 m)
+[scene] building landmarks ...
+[scene]   buildings     334485 verts
+[scene]   chimneys           0 verts
+[scene]   far           128895 verts
+[scene]   glass              0 verts
+[scene]   terrain      1161834 verts
+[scene]   roads          30204 verts
+[scene]   water           1617 verts
+[scene]   parks           4635 verts
+[scene]   bridges         1320 verts
+[scene]   landmark_hero       345 verts
+[fire] 3222 candidate road points
+[fire] 5 large, 14 medium, 46 small fires
+[crowd] 7008 billboards (near=3282 field=644 march=2512 run=9 police=195 bridge=0 far=0 streets=340), represents ~7597 people, 177 props; groups: {'knot': 3, 'march': 6, 'blob_torch': 1, 'blob_plain': 1, 'field_torch': 1, 'field_plain': 1, 'ring': 1, 'stream': 4, 'runners': 3, 'street': 10}
+[details] group 1 (fallen_cables): no visible ground in depth_m [2.0, 40.0] on 'road'; nothing placed
+[details] group 2 (dead_tree): no visible ground in depth_m [2.0, 40.0] on 'open'; nothing placed
+[details] group 3 (stain_puddle): no visible ground in depth_m [2.0, 40.0] on 'any'; nothing placed
+[ctx] ready in 27.7s  (1080x1920)
+[frame] scenes/ensayo-florencia/previews/frames/final_f0258.png  1.86s
+
+
+[exit 0, 31.1 s]

@@ -1,0 +1,42 @@
+{
+  "_sources": [
+    "Convention: storey height ~3.2 m, window opening ~1.8 m high, sill ~0.9 m (common masonry facades)"
+  ],
+  "_notes": "A whole street frontage fallen in a row along the x axis.",
+  "_expected": {
+    "size_m": [
+      43.41,
+      10.63,
+      4.74
+    ]
+  },
+  "seed": 1,
+  "params": {
+    "layout": "run",
+    "pieces": {
+      "range": [
+        5,
+        6
+      ],
+      "int": true
+    },
+    "width_m": [
+      5.0,
+      7.0
+    ],
+    "floors": [
+      2,
+      3
+    ],
+    "bay_m": 3.4,
+    "thickness_m": 0.5,
+    "lean_deg": [
+      60,
+      85
+    ],
+    "cornice": true,
+    "glass": 0.25,
+    "spread_m": 6.0,
+    "chunks": 12
+  }
+}

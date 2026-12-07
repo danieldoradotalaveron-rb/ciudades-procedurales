@@ -1,0 +1,18 @@
+{
+  "_sources": ["Human proportions: ordinary anthropometry (seated height about 0.68 of stature); the table itself is a drawing convention."],
+  "_notes": "The pose table is an index space: PersonInstance.pose is the position of a name in `poses`. `height_factor` multiplies the standing stature to get the figure height in that pose. `billboard` is the silhouette family the instancer should draw: walker (current person billboard, p0 = leg phase), standing, stooped, crouched, seated, prone. `swing` is the relative leg/arm swing amplitude for p0.",
+  "poses": [
+    {"name": "stand",        "height_factor": 1.00, "billboard": "standing", "swing": 0.0},
+    {"name": "walk",         "height_factor": 1.00, "billboard": "walker",   "swing": 1.0},
+    {"name": "walk_slow",    "height_factor": 0.99, "billboard": "walker",   "swing": 0.5},
+    {"name": "hands_pocket", "height_factor": 0.99, "billboard": "standing", "swing": 0.0},
+    {"name": "hunched",      "height_factor": 0.93, "billboard": "stooped",  "swing": 0.4},
+    {"name": "carry_load",   "height_factor": 0.95, "billboard": "stooped",  "swing": 0.6},
+    {"name": "arm_raised",   "height_factor": 1.00, "billboard": "standing", "swing": 0.0},
+    {"name": "bent_dig",     "height_factor": 0.80, "billboard": "stooped",  "swing": 0.0},
+    {"name": "kneel",        "height_factor": 0.62, "billboard": "crouched", "swing": 0.0},
+    {"name": "crouch",       "height_factor": 0.58, "billboard": "crouched", "swing": 0.0},
+    {"name": "seated",       "height_factor": 0.68, "billboard": "seated",   "swing": 0.0},
+    {"name": "lying",        "height_factor": 0.30, "billboard": "prone",    "swing": 0.0}
+  ]
+}

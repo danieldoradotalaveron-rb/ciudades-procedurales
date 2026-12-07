@@ -1,0 +1,27 @@
+{
+ "_sources": [
+  "Authored convention for a muted, melancholic tone; counts, spacings and amplitudes are plausible ranges, not measurements of any place."
+ ],
+ "_notes": "A line under umbrellas in wet-weather colours. Ranges are resolved with the seed; every place-specific value comes from the region passed to build().",
+ "seed": 101,
+ "params": {
+  "count": {
+   "range": [
+    8,
+    14
+   ],
+   "int": true
+  },
+  "spacing_m": {
+   "range": [
+    0.9,
+    1.2
+   ]
+  },
+  "palette": "rain",
+  "accessories": {
+   "umbrella": 0.7,
+   "hat": 0.4
+  }
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "_sources": [
+  "https://en.wikipedia.org/wiki/Pont_Neuf (consulted 2026-10-25)"
+ ],
+ "_notes": "Data: length 232 m, width 22 m, 12 arches (7 + 5 either side of an island). Convention: the island is not modelled (twelve contiguous arches), deck 8 m above the water, 2.5 m piers, rise 5 m.",
+ "_expected": {
+  "width_m": 232.0,
+  "height_m": 8.0
+ },
+ "bridge_type": "arch",
+ "length_m": 232.0,
+ "deck_width_m": 22.0,
+ "deck_height_m": 8.0,
+ "deck_thickness_m": 1.2,
+ "arch_count": 12,
+ "arch_rise_m": 5.0,
+ "pier_thickness_m": 2.5,
+ "material": "bridge_stone"
+}

@@ -1,0 +1,13 @@
+{
+ "_description": "A gasometer: a ring on a drum, no spokes.",
+ "_tags": [
+  "gasometer",
+  "industrial"
+ ],
+ "params": {
+  "form": "gasometer",
+  "radius_m": 24,
+  "spokes": 0,
+  "cabins": 0
+ }
+}

@@ -1,0 +1,9 @@
+{
+  "_comment": "Fifth pass: Florence again, now that osm_extrude accepts multipolygon relations (A, 07128a3).",
+  "recipes": {
+    "vigilia_gris": ["ensayo-florencia"],
+    "derrumbe_ambar": ["ensayo-florencia"],
+    "lluvia_gris": ["ensayo-florencia"],
+    "ceniza": ["ensayo-florencia"]
+  }
+}

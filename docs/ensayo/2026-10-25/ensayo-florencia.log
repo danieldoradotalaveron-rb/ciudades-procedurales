@@ -1,0 +1,226 @@
+# 2026-10-25 20:50:27 ensayo-florencia
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli new ensayo-florencia --keys data/silhouettes/pack_v1/images/city_036_ice_frontier__kf01.png,data/silhouettes/pack_v1/images/city_036_ice_frontier__kf02.png,data/silhouettes/pack_v1/images/city_036_ice_frontier__kf03.png --brief Florence after the collapse: the great dome over the roofs at a grey dawn in cold fog, the city almost intact, people gathered in the square, a siren far away. --place Cattedrale di Santa Maria del Fiore, Firenze --mood grey_vigil
+[new] DEM chain `default` from presets/dem_sources.json
+[new] water lookup failed (HTTPError); `place.sea_point` not set, add it if the frame has sea
+[new] OSM data is not downloaded yet: next steps `cli fetch <slug>` then `cli layout <slug> --write`
+[new] mood `grey_vigil` applied (look, atmosphere, damage, camera, planes, events)
+[new] hero: the geocoded OSM way 43768260 extruded; best catalog score 0.20 < 0.25
+[new] ~/projects/pac-p-p1/scenes/ensayo-florencia (geocoded: Cattedrale di Santa Maria del Fiore, Piazza del Duomo, Quartiere 1, Firenze, Toscana, 50112, Italia); brief.md lists the pending decisions
+[scene] ensayo-florencia: OK
+
+[exit 0, 24.4 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli fetch ensayo-florencia
+[osm] buildings: querying https://overpass-api.de/api/interpreter (attempt 1)
+[osm] buildings: 8957 elements cached -> ~/projects/pac-p-p1/scenes/ensayo-florencia/data/buildings.json
+[osm] roads: querying https://overpass-api.de/api/interpreter (attempt 1)
+[osm] roads: 1225 elements cached -> ~/projects/pac-p-p1/scenes/ensayo-florencia/data/roads.json
+[osm] land: querying https://overpass-api.de/api/interpreter (attempt 1)
+[osm] land: 235 elements cached -> ~/projects/pac-p-p1/scenes/ensayo-florencia/data/land.json
+[osm] landmarks: querying https://overpass-api.de/api/interpreter (attempt 1)
+[osm] landmarks: 1 elements cached -> ~/projects/pac-p-p1/scenes/ensayo-florencia/data/landmarks.json
+[osm] coast_square: querying https://overpass-api.de/api/interpreter (attempt 1)
+[osm] coast_square: 0 elements cached -> ~/projects/pac-p-p1/scenes/ensayo-florencia/data/coast_square.json
+[heights] 8598 footprints, 7914 imputed, 1s -> ~/projects/pac-p-p1/scenes/ensayo-florencia/data/heights.json
+[osm] buildings: 8957 features
+[osm] roads: 1225 features
+[osm] land: 235 features
+[osm] landmarks: 1 features
+[fetch] osm fetched {'buildings': 8957, 'roads': 1225, 'land': 235, 'landmarks': 1}; dem fetched Copernicus GLO-30 AWS Open Data
+{"scene": "ensayo-florencia", "cache_home": "~/.cache/pac", "ok": true, "osm": {"status": "fetched", "path": "~/projects/pac-p-p1/scenes/ensayo-florencia/data/features_local.json", "features": {"buildings": 8957, "roads": 1225, "land": 235, "landmarks": 1}, "seconds": 172.97}, "dem": {"status": "fetched", "source": "Copernicus GLO-30 AWS Open Data", "license": "Copernicus DEM free licence (attribution required)", "path": "~/projects/pac-p-p1/scenes/ensayo-florencia/cache/dem_6c59c19711a6.npz", "sources": ["copernicus-glo-30", "copernicus-glo-90"], "seconds": 13.25}}
+
+[exit 0, 186.5 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli layout ensayo-florencia --write
+[layout] ensayo-florencia: applied (2 skipped); stages to redo: render,post,loops,audio,encode
+
+[stderr]
+[layout] skipped crowds.far_masses: no far mass stays in frame
+[layout] skipped crowds.bridge: no named OSM bridge stays in the mid/lower frame
+[layout] arena: street_fallback (no open space in frame): 'Via dei Calzaiuoli', 304 m in frame x 8 m wide
+[layout] arena 2432 m2 in frame, length 357 m, scale 0.40
+[layout] armour on 'Piazza del Duomo', 624 m in the lower half
+[layout] convoy on 'Piazza della Libertà'
+[layout] marches on 'Via Camillo Cavour', 'Largo Adone Zoli', 'Via Faentina', 'Via San Gallo'
+[layout] the explosion at t=8.6 s was behind a building at [0.0, 0.0]: solved with the placement solver (column seen over the roofs): [-85.2, 86.9]
+[layout] rave: placement request relaxed 3 step(s) to resolve
+[layout] press: no element is visible (in frame, not behind a building) at any key time (2.5s, 8.6s, 12.4s)
+[layout] visible at key times, fires: 2.5s: 5/5, 8.6s: 5/5, 12.4s: 5/5
+[layout] visible at key times, press: 2.5s: 0/6, 8.6s: 0/6, 12.4s: 0/6
+
+[exit 0, 39.9 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli validate ensayo-florencia
+[scene] ensayo-florencia: OK
+
+[exit 0, 0.5 s]
+# 2026-10-25 20:55:58 ensayo-florencia
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli frame ensayo-florencia --stage viewport --frames 75,258,372,0,225 --no-text
+[scene] building city ...
+[city] built 5848 detailed buildings, 108 burning
+[scene] building ground / roads / water ...
+[ground] coarse 601614 verts, dense 760320 verts (2.5 m over 660x1200 m)
+[scene] building landmarks ...
+[scene]   buildings     361542 verts
+[scene]   chimneys           0 verts
+[scene]   far           138492 verts
+[scene]   glass              0 verts
+[scene]   terrain      1361934 verts
+[scene]   roads          29730 verts
+[scene]   water           1617 verts
+[scene]   parks           4563 verts
+[scene]   bridges         1320 verts
+[scene]   landmark_hero       345 verts
+[fire] 3596 candidate road points
+[fire] 5 large, 14 medium, 46 small fires
+[ctx] ready in 6.9s  (1080x1920)
+[frame] scenes/ensayo-florencia/previews/frames/viewport_f0075.png  0.20s
+[frame] scenes/ensayo-florencia/previews/frames/viewport_f0258.png  0.13s
+[frame] scenes/ensayo-florencia/previews/frames/viewport_f0372.png  0.16s
+[frame] scenes/ensayo-florencia/previews/frames/viewport_f0000.png  0.08s
+[frame] scenes/ensayo-florencia/previews/frames/viewport_f0225.png  0.07s
+
+[exit 0, 8.2 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli run ensayo-florencia --until evaluate --frames 75,258,372,0,225
+[scene] building city ...
+[scene] building city ...
+[city] built 5482 detailed buildings, 82 burning
+[scene] building ground / roads / water ...
+[city] built 5482 detailed buildings, 82 burning
+[scene] building ground / roads / water ...
+[ground] coarse 601962 verts, dense 559872 verts (2.5 m over 540x1080 m)
+[ground] coarse 601962 verts, dense 559872 verts (2.5 m over 540x1080 m)
+[scene] building landmarks ...
+[scene]   buildings     334830 verts
+[scene]   chimneys           0 verts
+[scene]   far           128895 verts
+[scene]   glass              0 verts
+[scene]   terrain      1161834 verts
+[scene]   roads          30204 verts
+[scene]   water           1617 verts
+[scene]   parks           4635 verts
+[scene]   bridges         1320 verts
+[scene]   landmark_hero       345 verts
+[scene] building landmarks ...
+[scene]   buildings     334830 verts
+[scene]   chimneys           0 verts
+[scene]   far           128895 verts
+[scene]   glass              0 verts
+[scene]   terrain      1161834 verts
+[scene]   roads          30204 verts
+[scene]   water           1617 verts
+[scene]   parks           4635 verts
+[scene]   bridges         1320 verts
+[scene]   landmark_hero       345 verts
+[fire] 3221 candidate road points
+[fire] 5 large, 14 medium, 46 small fires
+[fire] 3221 candidate road points
+[fire] 5 large, 14 medium, 46 small fires
+[ctx] ready in 6.6s  (1080x1920)
+[ctx] ready in 6.6s  (1080x1920)
+[playblast] 450 frames: render 44.4s, encode 1.7s -> scenes/ensayo-florencia/previews/playblast.mp4
+[fire] 3221 candidate road points
+[fire] 5 large, 14 medium, 46 small fires
+[fire] 3221 candidate road points
+[fire] 5 large, 14 medium, 46 small fires
+[fire] 3221 candidate road points
+[fire] 5 large, 14 medium, 46 small fires
+[fire] 3221 candidate road points
+[fire] 5 large, 14 medium, 46 small fires
+[ctx] ready in 1.5s  (1080x1920)
+[ctx] ready in 1.5s  (1080x1920)
+[ctx] ready in 1.5s  (1080x1920)
+[ctx] ready in 1.6s  (1080x1920)
+[render] frame  225 done in 0.66s
+[render] frame   75 done in 0.62s
+[render] frame  258 done in 0.68s
+[render] frame    0 done in 0.84s
+[render] frame  372 done in 0.48s
+[render] 5 rendered, 0 cached, 27.0s -> ~/projects/pac-p-p1/scenes/ensayo-florencia/renders/aov/5fa387eee5e88187
+[post] 5/5
+[post] 5 composited, 0 cached, 3.7s -> ~/projects/pac-p-p1/scenes/ensayo-florencia/renders/post/13c9607487c09926
+{"stage": "validate", "status": "done", "seconds": 0.24, "detail": "[scene] ensayo-florencia: OK"}
+{"stage": "fetch", "status": "cached", "seconds": 0.16, "detail": "osm cached, dem cached"}
+{"stage": "fit", "status": "done", "seconds": 35.29, "detail": "key-fit: mean IoU 0.642 -> 0.796 in 197 evaluations; applied; stages to redo: render,post,loops,audio,encode"}
+{"stage": "playblast", "status": "done", "seconds": 64.85, "detail": "evaluations/playblast_195cec2586.json", "findings": 0, "blocking": 0}
+{"stage": "render", "status": "done", "seconds": 27.06, "detail": "5 frames"}
+{"stage": "post", "status": "done", "seconds": 3.71, "detail": "5 frames"}
+{"stage": "evaluate", "status": "failed", "seconds": 7.28, "detail": "9 blocking finding(s) (alta): keys: k1: la silueta no se lee en su frame (IoU 0.50 < 0.6) -> render:75 post loops encode; keys: k1: la forma no se sostiene en +-0.3 s (IoU minimo 0.50 < 0.5) -> render:75 post loops encode; keys: k1: el texto tapa la silueta (99.3 % > 5 %) -> render:75 post loops encode; keys: k2: la silueta no se lee en su frame (IoU 0.45 < 0.6) -> render:258 post loops encode", "findings": 9, "blocking": 9}
+{"run": "ensayo-florencia", "until": "evaluate", "ok": false, "stopped_at": "evaluate", "seconds": 138.59}
+[run] stopped at evaluate: 9 blocking finding(s) (alta): keys: k1: la silueta no se lee en su frame (IoU 0.50 < 0.6) -> render:75 post loops encode; keys: k1: la forma no se sostiene en +-0.3 s (IoU minimo 0.50 < 0.5) -> render:75 post loops encode; keys: k1: el texto tapa la silueta (99.3 % > 5 %) -> render:75 post loops encode; keys: k2: la silueta no se lee en su frame (IoU 0.45 < 0.6) -> render:258 post loops encode
+[run] suggested plan-change: {"text": {"block_top": 690}}
+[run] plan: redo loops,encode: 1350 frames, ~262 s
+
+[stderr]
+[fire] 3596 candidate road points
+[fire] 5 large, 14 medium, 46 small fires
+[ctx] ready in 0.9s  (270x480)
+
+[exit 1, 139.0 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli frame ensayo-florencia --stage blocking --frames 75,258,372,0,225 --no-text
+[fire] 3221 candidate road points
+[fire] 5 large, 14 medium, 46 small fires
+[ctx] ready in 1.2s  (1080x1920)
+[frame] scenes/ensayo-florencia/previews/frames/blocking_f0075.png  0.55s
+[frame] scenes/ensayo-florencia/previews/frames/blocking_f0258.png  0.36s
+[frame] scenes/ensayo-florencia/previews/frames/blocking_f0372.png  0.42s
+[frame] scenes/ensayo-florencia/previews/frames/blocking_f0000.png  0.32s
+[frame] scenes/ensayo-florencia/previews/frames/blocking_f0225.png  0.33s
+
+[exit 0, 3.7 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli render ensayo-florencia --frames 75,258,372,0,225
+[render] 0 rendered, 5 cached, 0.1s -> ~/projects/pac-p-p1/scenes/ensayo-florencia/renders/aov/5fa387eee5e88187
+
+[exit 0, 0.4 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli post ensayo-florencia --frames 75,258,372,0,225
+[post] 0 composited, 5 cached, 0.0s -> ~/projects/pac-p-p1/scenes/ensayo-florencia/renders/post/13c9607487c09926
+
+[exit 0, 0.2 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli evaluate ensayo-florencia --json
+
+[stderr]
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "~/projects/pac-p-p1/src/cli.py", line 119, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "~/projects/pac-p-p1/src/cli.py", line 76, in main
+    return mod.run(a)
+           ^^^^^^^^^^
+  File "~/projects/pac-p-p1/src/agent/commands/evaluate.py", line 46, in run
+    print(json.dumps({k: res[k] for k in ("path", "summary", "findings", "sheets")}, ensure_ascii=False)
+                         ~~~^^^
+KeyError: 'sheets'
+
+[exit 1, 1.8 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli frame ensayo-florencia --stage final --frames 75,258,372,0,225
+[fire] 3221 candidate road points
+[fire] 5 large, 14 medium, 46 small fires
+[ctx] ready in 1.3s  (1080x1920)
+[frame] scenes/ensayo-florencia/previews/frames/final_f0075.png  1.61s
+[frame] scenes/ensayo-florencia/previews/frames/final_f0258.png  1.49s
+[frame] scenes/ensayo-florencia/previews/frames/final_f0372.png  1.43s
+[frame] scenes/ensayo-florencia/previews/frames/final_f0000.png  1.52s
+[frame] scenes/ensayo-florencia/previews/frames/final_f0225.png  1.40s
+
+[exit 0, 9.4 s]
+
+$ ~/projects/paris-after-collapse/.venv/bin/python -m src.cli run ensayo-florencia --until deliver
+{"stage": "validate", "status": "done", "seconds": 0.28, "detail": "[scene] ensayo-florencia: OK"}
+{"stage": "fetch", "status": "cached", "seconds": 0.2, "detail": "osm cached, dem cached"}
+{"stage": "fit", "status": "cached", "seconds": 0.0, "detail": "key: inputs unchanged since the last fit"}
+{"stage": "playblast", "status": "cached", "seconds": 0.04, "detail": "evaluations/playblast_195cec2586.json", "findings": 0, "blocking": 0}
+{"stage": "render", "status": "refused", "seconds": 0.02, "detail": "render needs 445 frames; more than 30 is a full render and the rule is up to 30 frames in coordination. Pass --frames (at most 30) or --allow-full if the user approved it", "frames": 445}
+{"run": "ensayo-florencia", "until": "deliver", "ok": false, "stopped_at": "render", "seconds": 0.54}
+[run] stopped at render: render needs 445 frames; more than 30 is a full render and the rule is up to 30 frames in coordination. Pass --frames (at most 30) or --allow-full if the user approved it
+
+[exit 2, 0.8 s]

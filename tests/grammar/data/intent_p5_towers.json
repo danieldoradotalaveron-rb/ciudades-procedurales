@@ -1,0 +1,30 @@
+{
+ "prompt": "Rascacielos con el tercio superior derrumbado, polvo ámbar, un puente cortado y pájaros que despegan.",
+ "seed": 15,
+ "adjectives": [
+  "polvoriento",
+  "cálido",
+  "atardecer"
+ ],
+ "world": {
+  "landmark": {
+   "family": "spire_cluster",
+   "traits": [
+    "supertall"
+   ]
+  },
+  "damage": 0.7
+ },
+ "events": [
+  {
+   "recipe": "birds_takeoff"
+  }
+ ],
+ "axes": {
+  "structural": "city",
+  "narrative": "transformation"
+ },
+ "must_have": [
+  "puente cortado"
+ ]
+}

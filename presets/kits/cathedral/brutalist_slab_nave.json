@@ -1,0 +1,23 @@
+{
+ "_description": "Bare concrete nave with fins instead of buttresses, flat slab roofs and stub towers; no rose window.",
+ "_tags": [
+  "brutalist",
+  "concrete",
+  "interior"
+ ],
+ "params": {
+  "style": "brutalist",
+  "nave_length_m": 56,
+  "nave_width_m": 18,
+  "wall_height_m": 20,
+  "wall_thick_m": 2.2,
+  "aisle_width_m": 0,
+  "transept_span_m": 0,
+  "towers": 2,
+  "tower_size_m": 8,
+  "tower_height_m": 38,
+  "spire_height_m": 6,
+  "buttresses": 7,
+  "rose_window": false
+ }
+}

@@ -1,0 +1,169 @@
+{
+  "$schema": "region.schema.json",
+  "schema_version": 1,
+  "id": "madrid",
+  "label": "Madrid",
+  "locale": "es-ES",
+  "_sources": ["madrid_pgoum_2025", "production_convention"],
+  "architecture": {
+    "_sources": ["madrid_pgoum_2025", "production_convention"],
+    "block_styles": ["closed_perimeter", "courtyard", "open_block"],
+    "preferred_block_style": "closed_perimeter",
+    "roof_styles": ["pitched_tile", "flat_terrace"],
+    "preferred_roof_style": "pitched_tile",
+    "roof_pitch_deg": 30.0,
+    "facade_materials": ["warm_stone", "buff_stucco", "red_brick"],
+    "floor_height_m": 3.2,
+    "grammar": {"floors": [4, 7], "storey_height_m": 3.15, "upper_setback_m": 1.0, "upper_setback_floors": 1, "roof_types": ["hip", "hip", "flat"], "roof_pitch_deg": 28.0, "material": "madrid_warm_masonry"}
+  },
+  "building_heights": {
+    "_sources": ["madrid_pgoum_2025", "production_convention"],
+    "description": "Fallback priors only; measured Catastro, Overture or OSM values take precedence.",
+    "typical_height_m_by_osm_use": {
+      "_sources": ["production_convention"],
+      "apartments": 18.0,
+      "residential": 18.0,
+      "house": 7.5,
+      "commercial": 14.0,
+      "retail": 6.0,
+      "office": 20.0,
+      "civic": 16.0,
+      "school": 12.0,
+      "industrial": 9.0,
+      "default": 15.0
+    }
+  },
+  "streets": {
+    "_sources": ["madrid_necou_2026", "osm_highway", "production_convention"],
+    "description": "Whole-corridor fallback widths for procedural geometry, not legal lane-width claims.",
+    "width_m_by_highway_class": {
+      "_sources": ["production_convention"],
+      "motorway": 25.0,
+      "trunk": 20.0,
+      "primary": 14.0,
+      "secondary": 12.0,
+      "tertiary": 10.0,
+      "residential": 8.0,
+      "living_street": 6.0,
+      "service": 4.0,
+      "cycleway": 3.0,
+      "footway": 2.5
+    }
+  },
+  "vegetation": {
+    "_sources": ["madrid_tree_inventory_2026", "madrid_tree_management_2026", "production_convention"],
+    "street_tree_species": [
+      "Platanus x hispanica",
+      "Styphnolobium japonicum",
+      "Ulmus pumila",
+      "Acer negundo"
+    ],
+    "tree_frame": {
+      "_sources": ["madrid_necou_2026", "production_convention"],
+      "shape": "square",
+      "outer_size_m": [1.2, 1.2],
+      "opening_size_m": [0.8, 0.8],
+      "material": "cast_iron"
+    }
+  },
+  "furniture": {
+    "_sources": ["madrid_necou_2026", "madrid_landscape_units_2025"],
+    "landscape_units": ["casco_antiguo", "ensanche_historico", "eje_representativo"],
+    "preferred_unit": "eje_representativo",
+    "elements": [
+      "bench",
+      "bollard",
+      "litter_bin",
+      "bicycle_rack",
+      "bus_shelter",
+      "drinking_fountain"
+    ],
+    "finish": "dark_cast_metal"
+  },
+  "signage": {
+    "_sources": ["leer_madrid_2024", "madrid_identity_2026"],
+    "language": "es",
+    "locale": "es-ES",
+    "wayfinding_system": "Leer Madrid",
+    "primary_typeface": "Multi Text",
+    "display_typeface": "Multi Display",
+    "zone_typeface": "Radar",
+    "fallback_typeface": "DM Sans",
+    "typeface_license_note": "Multi and Radar require their appropriate commercial licences; DM Sans is the engine fallback."
+  },
+  "lighting": {
+    "_sources": ["madrid_led_protocol_2014", "production_convention"],
+    "technology": "LED",
+    "colour_temperature_k": 2700,
+    "allowed_colour_temperature_k": [2100, 3000],
+    "exceptional_max_colour_temperature_k": 4000,
+    "minimum_cri_ra": 70,
+    "light_colour": "warm_white"
+  },
+  "source_catalog": {
+    "madrid_pgoum_2025": {
+      "title": "Compendio 2025 de las Normas Urbanísticas del PGOUM 1997",
+      "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/Vivienda-urbanismo-y-obras/Normativa/Compendio-2024-de-las-Normas-Urbanisticas-del-Plan-General-de-Ordenacion-Urbana-de-Madrid-de-1997-actualizado-a-24-10-2024-/",
+      "publisher": "Ayuntamiento de Madrid",
+      "retrieved": "2026-10-25",
+      "note": "Urban form and the 2.8 m minimum storey-height basis; not a source for each imputed use height."
+    },
+    "madrid_necou_2026": {
+      "title": "Normalización de Elementos Constructivos para Obras de Urbanización (NECOU), 2026",
+      "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/El-Ayuntamiento/Publicaciones/Listado-de-Publicaciones/Compendio-de-la-Normalizacion-de-Elementos-Constructivos-para-Obras-de-Urbanizacion-NECOU-actualizado-ano-2026/",
+      "publisher": "Ayuntamiento de Madrid",
+      "retrieved": "2026-10-25"
+    },
+    "madrid_tree_inventory_2026": {
+      "title": "Arbolado en parques y zonas verdes de Madrid (detalle)",
+      "url": "https://datos.madrid.es/dataset/300761-0-arbolado-especies/information",
+      "publisher": "Ayuntamiento de Madrid",
+      "license": "CC BY 4.0",
+      "retrieved": "2026-10-25"
+    },
+    "madrid_tree_management_2026": {
+      "title": "Planes de gestión del arbolado de zonas verdes y del viario",
+      "url": "https://datos.madrid.es/dataset/300142-0-poda-arbolado/information",
+      "publisher": "Ayuntamiento de Madrid",
+      "license": "CC BY 4.0",
+      "retrieved": "2026-10-25"
+    },
+    "madrid_landscape_units_2025": {
+      "title": "BOAM 9937/3075: unidades de paisaje para mobiliario urbano y señalética",
+      "url": "https://sede.madrid.es/portal/site/tramites/menuitem.b4c91589e7f6a5d829da39e5a8a409a0/?vgnextoid=76d249f876e78910VgnVCM200000f921e388RCRD",
+      "publisher": "Ayuntamiento de Madrid",
+      "retrieved": "2026-10-25"
+    },
+    "leer_madrid_2024": {
+      "title": "Leer Madrid, guía de planificación y diseño v1.1",
+      "url": "https://www.madrid.es/UnidadesDescentralizadas/ObrasyEspacios/NEC-actualizacion_2025/archivos%20auxiliares/LM%20Guia%20de%20planificacion%20y%20dise%C3%B1o%20ESP%20v1.1%20October%202024.pdf",
+      "publisher": "Ayuntamiento de Madrid",
+      "retrieved": "2026-10-25"
+    },
+    "madrid_identity_2026": {
+      "title": "Identidad institucional: tipografías",
+      "url": "https://identidad.madrid.es/tipografias/",
+      "publisher": "Ayuntamiento de Madrid",
+      "retrieved": "2026-10-25"
+    },
+    "madrid_led_protocol_2014": {
+      "title": "Protocolo de pruebas de luminarias LED de alumbrado exterior",
+      "url": "https://www.madrid.es/UnidadesDescentralizadas/ObrasyEspacios/Varios/ProtoPruebLuminarias-LedAlumExterio14-05-2014.pdf",
+      "publisher": "Ayuntamiento de Madrid",
+      "retrieved": "2026-10-25"
+    },
+    "osm_highway": {
+      "title": "OpenStreetMap highway key",
+      "url": "https://wiki.openstreetmap.org/wiki/Key:highway",
+      "publisher": "OpenStreetMap contributors",
+      "license": "CC BY-SA 2.0",
+      "retrieved": "2026-10-25"
+    },
+    "production_convention": {
+      "title": "PAC regional-profile production convention",
+      "url": null,
+      "publisher": "paris-after-collapse",
+      "note": "Clearly identified procedural defaults, derived from cited constraints and intended only for missing data."
+    }
+  }
+}

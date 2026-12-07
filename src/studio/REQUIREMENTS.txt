@@ -1,0 +1,5 @@
+# Studio backend (not yet in requirements.txt; ask A to move them there)
+fastapi==0.115.6
+uvicorn==0.34.0
+httpx==0.28.1   # tests only (starlette TestClient)
+playwright==1.49.1   # browser smoke test (tests/studio/test_studio_browser.py); needs a Chromium (PAC_CHROMIUM)

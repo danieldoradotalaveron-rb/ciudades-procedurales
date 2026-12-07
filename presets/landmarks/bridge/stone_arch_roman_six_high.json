@@ -1,0 +1,19 @@
+{
+ "_sources": [
+  "https://en.wikipedia.org/wiki/Alc%C3%A1ntara_Bridge (consulted 2026-10-25)"
+ ],
+ "_notes": "Data: length 181.7 m, width 8.6 m, 6 arches, height about 45 m (48 m in another source) over the river, longest span 28.8 m. Convention: equal spans, 6 m piers, rise limited to half a span (12 m); the triumphal arch is omitted.",
+ "_expected": {
+  "width_m": 181.7,
+  "height_m": 45.0
+ },
+ "bridge_type": "arch",
+ "length_m": 181.7,
+ "deck_width_m": 8.6,
+ "deck_height_m": 45.0,
+ "deck_thickness_m": 1.5,
+ "arch_count": 6,
+ "arch_rise_m": 12.0,
+ "pier_thickness_m": 6.0,
+ "material": "bridge_stone"
+}

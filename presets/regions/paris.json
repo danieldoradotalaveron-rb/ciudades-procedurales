@@ -1,0 +1,147 @@
+{
+  "$schema": "region.schema.json",
+  "schema_version": 1,
+  "id": "paris",
+  "label": "Paris",
+  "locale": "fr-FR",
+  "_sources": ["engine:src/architecture/city.py", "production_convention"],
+  "architecture": {
+    "_sources": ["engine:src/architecture/city.py", "production_convention"],
+    "block_styles": ["closed_perimeter", "courtyard"],
+    "preferred_block_style": "closed_perimeter",
+    "roof_styles": ["mansard_zinc", "flat_terrace"],
+    "preferred_roof_style": "mansard_zinc",
+    "roof_pitch_deg": 60.0,
+    "facade_materials": ["limestone", "burnt"],
+    "floor_height_m": 3.2,
+    "grammar": {"floors": [5, 7], "storey_height_m": 3.05, "upper_setback_m": 1.2, "upper_setback_floors": 1, "roof_types": ["mansard", "mansard", "hip"], "roof_pitch_deg": 55.0, "material": "paris_limestone_slate"}
+  },
+  "building_heights": {
+    "_sources": ["engine:src/architecture/city.py", "production_convention"],
+    "description": "Fallback priors only; measured OSM or Overture values take precedence. The engine draws unlabelled buildings from 17.5-25 m (mean about 20.5 m) and low houses from 5-10 m.",
+    "typical_height_m_by_osm_use": {
+      "_sources": ["engine:src/architecture/city.py", "production_convention"],
+      "apartments": 20.5,
+      "residential": 20.5,
+      "house": 7.5,
+      "commercial": 20.5,
+      "retail": 8.0,
+      "office": 24.0,
+      "civic": 20.0,
+      "school": 14.0,
+      "industrial": 9.0,
+      "default": 20.5
+    }
+  },
+  "streets": {
+    "_sources": ["engine:src/core/ground.py", "osm_highway", "production_convention"],
+    "description": "Whole-corridor widths used by the engine ground raster, not legal lane-width claims. Classes the engine does not define are production conventions.",
+    "width_m_by_highway_class": {
+      "_sources": ["engine:src/core/ground.py"],
+      "motorway": 22.0,
+      "trunk": 20.0,
+      "primary": 26.0,
+      "secondary": 18.0,
+      "tertiary": 14.0,
+      "residential": 10.0,
+      "unclassified": 9.0,
+      "living_street": 7.0,
+      "pedestrian": 8.0,
+      "service": 6.0,
+      "footway": 4.0,
+      "path": 3.0,
+      "cycleway": 3.0,
+      "track": 4.0
+    }
+  },
+  "vegetation": {
+    "_sources": ["paris_street_trees_2026", "engine:src/architecture/dressing.py", "production_convention"],
+    "street_tree_species": [
+      "Platanus x hispanica",
+      "Aesculus hippocastanum",
+      "Tilia x europaea",
+      "Styphnolobium japonicum",
+      "Acer pseudoplatanus"
+    ],
+    "tree_frame": {
+      "_sources": ["production_convention"],
+      "shape": "square",
+      "outer_size_m": [1.5, 1.5],
+      "opening_size_m": [1.0, 1.0],
+      "material": "cast_iron"
+    }
+  },
+  "furniture": {
+    "_sources": ["engine:src/architecture/dressing.py", "production_convention"],
+    "landscape_units": ["haussmann_boulevard", "quai", "park_allee"],
+    "preferred_unit": "haussmann_boulevard",
+    "elements": ["bench", "litter_bin", "lamp_post", "bollard", "bus_shelter", "drinking_fountain"],
+    "finish": "dark_green_cast_metal"
+  },
+  "signage": {
+    "_sources": ["production_convention"],
+    "language": "fr",
+    "locale": "fr-FR",
+    "wayfinding_system": "street_name_enamel_plates",
+    "primary_typeface": "DM Sans",
+    "display_typeface": "DM Sans",
+    "zone_typeface": "DM Sans",
+    "fallback_typeface": "DM Sans",
+    "typeface_license_note": "No municipal typeface is bundled; DM Sans (open licence) is the engine fallback for every role."
+  },
+  "lighting": {
+    "_sources": ["paris_led_lighting_2026", "production_convention"],
+    "technology": "LED",
+    "colour_temperature_k": 2700,
+    "allowed_colour_temperature_k": [2700, 3000],
+    "exceptional_max_colour_temperature_k": 4000,
+    "minimum_cri_ra": 70,
+    "light_colour": "warm_white"
+  },
+  "source_catalog": {
+    "engine:src/core/ground.py": {
+      "title": "Engine ground raster: ROAD_WIDTH table",
+      "url": null,
+      "publisher": "paris-after-collapse",
+      "note": "Values copied from the ROAD_WIDTH dictionary."
+    },
+    "engine:src/architecture/city.py": {
+      "title": "Engine city builder: building_height and mansard roof",
+      "url": null,
+      "publisher": "paris-after-collapse",
+      "note": "Height priors (17.5-25 m, houses 5-10 m), 3.2 m per level, limestone facade, zinc mansard (about atan(4.5/2.6) = 60 degrees)."
+    },
+    "engine:src/architecture/dressing.py": {
+      "title": "Engine set dressing: trees, lamp posts, benches, bins",
+      "url": null,
+      "publisher": "paris-after-collapse",
+      "note": "Which element types exist; lamp post height 6.5-8 m."
+    },
+    "paris_street_trees_2026": {
+      "title": "Quels arbres peuplent nos rues parisiennes ? (plane, horse chestnut and lime are the most numerous street trees, followed by pagoda tree and maple)",
+      "url": "https://www.pariszigzag.fr/?p=61093",
+      "publisher": "Paris Zigzag",
+      "retrieved": "2026-10-25",
+      "note": "Secondary source; the Ville de Paris page https://www.paris.fr/pages/quels-sont-ces-arbres-qui-bruissent-au-dessus-de-nos-tetes-23843 states the same ranking."
+    },
+    "paris_led_lighting_2026": {
+      "title": "Rue de Rivoli: LED optics at 2700 K (only major Paris artery lit exclusively in warm white); other heritage sectors at 3000 K",
+      "url": "https://ae.schreder.com/en/projects/energy-efficient-led-optics-preserve-heritage-rue-de-rivoli-and-cuts-energy-impressive",
+      "publisher": "Schreder",
+      "retrieved": "2026-10-25"
+    },
+    "osm_highway": {
+      "title": "OpenStreetMap highway key",
+      "url": "https://wiki.openstreetmap.org/wiki/Key:highway",
+      "publisher": "OpenStreetMap contributors",
+      "license": "CC BY-SA 2.0",
+      "retrieved": "2026-10-25"
+    },
+    "production_convention": {
+      "title": "PAC regional-profile production convention",
+      "url": null,
+      "publisher": "paris-after-collapse",
+      "note": "Clearly identified procedural defaults, intended only for missing data."
+    }
+  }
+}

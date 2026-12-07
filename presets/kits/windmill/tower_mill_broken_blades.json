@@ -1,0 +1,9 @@
+{
+ "_description": "A tower mill whose blades have broken and hang.",
+ "_tags": [
+  "mill",
+  "ruin"
+ ],
+ "state": 0.2,
+ "params": {}
+}

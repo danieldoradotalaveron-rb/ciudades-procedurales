@@ -1,0 +1,21 @@
+{
+ "_sources": [
+  "Generic production convention, no single survey; consulted 2026-10-25"
+ ],
+ "_notes": "Low dome directly on a cubic body (no drum, no lantern). Proportions are a production convention; no external source consulted.",
+ "_expected": {
+  "width_m": 18.0,
+  "height_m": 15.5
+ },
+ "base_shape": "square",
+ "base_size_m": 18.0,
+ "base_height_m": 9.0,
+ "drum_radius_m": 8.0,
+ "drum_height_m": 0.0,
+ "dome_profile": "hemisphere",
+ "dome_height_m": 4.5,
+ "lantern_radius_m": 0.0,
+ "lantern_height_m": 0.0,
+ "finial_height_m": 2.0,
+ "material": "dome_plaster"
+}

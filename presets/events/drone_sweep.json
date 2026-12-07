@@ -1,0 +1,86 @@
+{
+  "_description": "A drone passes over the street and its searchlight lifts the haze for a moment.",
+  "_notes": "Today: a soft low flash for the beam. Waits for A14: the moving beam and drone sprite along a path, and the rotor drone sound.",
+  "type": "flash",
+  "params": {
+    "dur_s": [
+      3.0,
+      5.0
+    ]
+  },
+  "envelope": {
+    "attack_s": [
+      0.9,
+      1.4
+    ],
+    "decay_s": [
+      1.0,
+      1.8
+    ],
+    "peak": [
+      0.25,
+      0.5
+    ],
+    "shape": "smooth",
+    "flicker": [
+      0.0,
+      0.05
+    ]
+  },
+  "camera_kick": null,
+  "sound": {
+    "description": "Rising and fading multi-rotor whine with a faint Doppler glide.",
+    "layers": [
+      "rotor_whine"
+    ],
+    "gain_db": [
+      -16.0,
+      -9.0
+    ],
+    "delay_s": [
+      0.0,
+      0.0
+    ]
+  },
+  "footprint": {
+    "radius_m": [
+      20.0,
+      80.0
+    ],
+    "height_m": [
+      30.0,
+      90.0
+    ],
+    "screen": "mid",
+    "light": "cool"
+  },
+  "place": {
+    "band": "mid",
+    "on": "road",
+    "distance_m": [
+      200,
+      900
+    ],
+    "see_height_m": 25.0,
+    "visible": true,
+    "text": false
+  },
+  "events": [
+    {
+      "name": "beam",
+      "type": "flash",
+      "offset_s": 0.0,
+      "fields": {
+        "dur_s": "$dur_s",
+        "amp": [
+          0.04,
+          0.09
+        ]
+      }
+    }
+  ],
+  "pending": [
+    "fx: drone + moving searchlight along a path (needs a registered type)",
+    "sound: rotor pass"
+  ]
+}

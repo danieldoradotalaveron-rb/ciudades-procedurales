@@ -1,0 +1,33 @@
+{
+  "_description": "Grey noon under falling ash: burnt blocks, black windows, crowds and a slow sinking of the camera towards the fires, drones circling.",
+  "_notes": "Pixel style: the halftone style (cell 4, gain 1.1) on this night exposure gave a near-black frame with a dot field (tested on Barcelona, 25 oct); halftone needs a brighter grade or light_dots, left to look-dev. Crowds need an open space or a street fallback (layout says which).",
+  "_suits": [
+    "a tall hero that survives above burnt blocks",
+    "silhouettes with crowd mass and smoke columns"
+  ],
+  "_keys": "hero + crowd mass + two or three smoke columns",
+  "mood": "ash_requiem",
+  "layers": [
+    "fires",
+    "horizon",
+    "weather",
+    "crowds",
+    "drones",
+    {
+      "use": "details"
+    },
+    {
+      "use": "people"
+    },
+    {
+      "use": "dust_motes"
+    }
+  ],
+  "effects": [],
+  "pixel_art": {
+    "style": {
+      "kind": "pixel"
+    }
+  },
+  "sound": "crowd murmur, drones, fire crackle, ash hiss"
+}

@@ -1,0 +1,15 @@
+{
+ "_description": "Where a cathedral stood: its lost volume as mounds and its stone as remnants.",
+ "_tags": [
+  "aftermath",
+  "stone"
+ ],
+ "state": 0.3,
+ "params": {
+  "source": {
+   "kit": "cathedral",
+   "preset": "gothic_twin_spire",
+   "state": 0.85
+  }
+ }
+}

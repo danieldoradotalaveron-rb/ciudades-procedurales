@@ -1,0 +1,143 @@
+{
+  "_description": "A building face lets go: a hard warm flash, a long light tail and a dust glow that lingers over the roofs.",
+  "_notes": "Today: an explosion plus a dust-lit sky flash and the camera kick. Waits for A14: the falling-facade geometry, the dust cloud billboard and the rumble/crash sound.",
+  "type": "explosion",
+  "params": {
+    "dur_s": [
+      3.0,
+      5.0
+    ]
+  },
+  "envelope": {
+    "attack_s": [
+      0.04,
+      0.12
+    ],
+    "decay_s": [
+      1.4,
+      2.4
+    ],
+    "peak": [
+      0.55,
+      0.85
+    ],
+    "shape": "exp",
+    "flicker": [
+      0.0,
+      0.1
+    ]
+  },
+  "camera_kick": {
+    "pos_m": [
+      0.8,
+      1.4
+    ],
+    "ang_deg": [
+      0.5,
+      0.9
+    ],
+    "decay_s": [
+      0.9,
+      1.4
+    ],
+    "hz": [
+      3.5,
+      5.5
+    ]
+  },
+  "sound": {
+    "description": "Deep structural crack, a sliding roar of masonry, then a long low rumble and glass tinkle; reverb tail of a street canyon.",
+    "layers": [
+      "boom",
+      "masonry_slide",
+      "rumble",
+      "glass_tinkle"
+    ],
+    "gain_db": [
+      -6.0,
+      -2.0
+    ],
+    "delay_s": [
+      0.0,
+      0.0
+    ]
+  },
+  "footprint": {
+    "radius_m": [
+      25.0,
+      60.0
+    ],
+    "height_m": [
+      30.0,
+      90.0
+    ],
+    "screen": "mid",
+    "light": "warm"
+  },
+  "place": {
+    "band": "mid",
+    "on": "any",
+    "distance_m": [
+      250,
+      900
+    ],
+    "see_height_m": 30.0,
+    "visible": true,
+    "text": false
+  },
+  "events": [
+    {
+      "name": "blast",
+      "type": "explosion",
+      "offset_s": 0.0,
+      "fields": {
+        "at": {
+          "near_xy": [
+            0.0,
+            20.0
+          ]
+        },
+        "flash": {
+          "dur_s": [
+            0.35,
+            0.6
+          ],
+          "amp": "$peak"
+        },
+        "light": {
+          "decay_s": [
+            0.25,
+            0.5
+          ],
+          "end_after_s": [
+            1.0,
+            1.8
+          ]
+        }
+      }
+    },
+    {
+      "name": "dust",
+      "type": "flash",
+      "offset_s": [
+        0.4,
+        0.9
+      ],
+      "fields": {
+        "dur_s": [
+          1.2,
+          2.0
+        ],
+        "amp": [
+          0.08,
+          0.16
+        ]
+      }
+    }
+  ],
+  "pending": [
+    "geometry: facade fragments falling (needs a registered type)",
+    "fx: dust cloud billboard",
+    "sound: collapse/rumble"
+  ]
+}

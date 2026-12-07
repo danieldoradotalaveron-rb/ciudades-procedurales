@@ -1,0 +1,17 @@
+{
+ "_description": "A squat, wide block, five floors, fourteen bays, blind and windowless.",
+ "_tags": [
+  "squat",
+  "blind"
+ ],
+ "params": {
+  "floors": 5,
+  "bays": 14,
+  "depth_m": 24,
+  "pilotis": false,
+  "fin_every": 0,
+  "cantilever_m": 0,
+  "window_bands": false,
+  "cores": 1
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "_sources": [
+  "Authored convention for a muted, melancholic tone; counts, spacings and amplitudes are plausible ranges, not measurements of any place."
+ ],
+ "_notes": "Family-sized clusters with children and an elder. Ranges are resolved with the seed; every place-specific value comes from the region passed to build().",
+ "seed": 102,
+ "params": {
+  "groups": {
+   "range": [
+    2,
+    3
+   ],
+   "int": true
+  },
+  "group_size": [
+   4,
+   6
+  ],
+  "radius_m": {
+   "range": [
+    1.6,
+    2.4
+   ]
+  },
+  "palette": "dust",
+  "ages": {
+   "adult": 3,
+   "child": 2,
+   "elder": 1
+  },
+  "accessories": {
+   "suitcase": 0.2,
+   "backpack": 0.4,
+   "blanket": 0.3,
+   "bundle": 0.2
+  }
+ }
+}

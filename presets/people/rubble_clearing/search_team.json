@@ -1,0 +1,42 @@
+{
+ "_sources": [
+  "Authored convention for a muted, melancholic tone; counts, spacings and amplitudes are plausible ranges, not measurements of any place."
+ ],
+ "_notes": "Small attentive team kneeling and listening at the heap. Ranges are resolved with the seed; every place-specific value comes from the region passed to build().",
+ "seed": 102,
+ "params": {
+  "groups": {
+   "range": [
+    1,
+    2
+   ],
+   "int": true
+  },
+  "group_size": [
+   3,
+   5
+  ],
+  "radius_m": {
+   "range": [
+    1.8,
+    2.6
+   ]
+  },
+  "behaviour_mix": {
+   "wait": 3,
+   "dig": 2
+  },
+  "poses": {
+   "kneel": 3,
+   "crouch": 2,
+   "bent_dig": 2,
+   "stand": 1
+  },
+  "palette": "olive_worn",
+  "accessories": {
+   "helmet": 0.6,
+   "vest": 0.6,
+   "torch": 0.5
+  }
+ }
+}

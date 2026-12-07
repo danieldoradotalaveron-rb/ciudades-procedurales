@@ -1,0 +1,78 @@
+{
+  "_description": "Stands of dead and charred trees on the far slopes, grey against a pale haze.",
+  "_plane": "bg",
+  "_notes": "Trees scaled 4-9 read as a bare grove at 1-3 km. Works with any city: no building is needed in the plane.",
+  "details": [
+    {
+      "generator": "dead_tree",
+      "preset": {
+        "choice": [
+          "bare_broken_tree",
+          "charred_trunk"
+        ]
+      },
+      "count": [
+        40,
+        120
+      ],
+      "on": "lawn",
+      "scale": [
+        3.5,
+        9.0
+      ],
+      "spacing_m": {
+        "range": [
+          18,
+          40
+        ]
+      }
+    },
+    {
+      "generator": "dead_tree",
+      "preset": "burnt_stump",
+      "count": [
+        20,
+        60
+      ],
+      "on": "any",
+      "scale": [
+        3.0,
+        6.0
+      ],
+      "spacing_m": {
+        "range": [
+          20,
+          40
+        ]
+      },
+      "chance": 0.6
+    },
+    {
+      "generator": "stain_puddle",
+      "preset": "ash_drift",
+      "count": [
+        10,
+        30
+      ],
+      "on": "open",
+      "scale": [
+        20.0,
+        40.0
+      ],
+      "chance": 0.5
+    }
+  ],
+  "pair_atmosphere": {
+    "choice": [
+      "salt_mist",
+      "cold_fog",
+      "dirty_snow"
+    ]
+  },
+  "pair_look": {
+    "choice": [
+      "mist",
+      "overcast"
+    ]
+  }
+}

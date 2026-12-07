@@ -1,0 +1,28 @@
+{
+  "_sources": [
+    "convention: a pole toppled across a street, 10 m, with its wires slack"
+  ],
+  "_notes": "Heavy lean (up to 75 degrees): the poles are almost on the ground and the wires pool around them.",
+  "_expected": {
+    "size_m": [
+      24.5,
+      17.7,
+      9.0
+    ]
+  },
+  "seed": 11,
+  "params": {
+    "poles": 2,
+    "span_m": 22,
+    "pole_height_m": 10,
+    "pole_material": "wood",
+    "wires": 4,
+    "wire_spacing_m": 0.4,
+    "wire_radius_m": 0.011,
+    "sag_m": 2.5,
+    "cut_prob": 0.9,
+    "lean_deg": 75,
+    "tangles": 2,
+    "tangle_radius_m": 2.0
+  }
+}

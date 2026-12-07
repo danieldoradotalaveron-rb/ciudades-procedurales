@@ -1,0 +1,4 @@
+# No runtime dependencies: JSON data and JSON Schema only.
+# Optional integration-time validation:
+jsonschema>=4.20
+pytest>=8  # tests only

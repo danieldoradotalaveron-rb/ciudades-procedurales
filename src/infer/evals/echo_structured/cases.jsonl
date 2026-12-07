@@ -1,0 +1,6 @@
+{"name": "echo-0", "input": {"message": "hola"}, "expected": {"message": "hola"}}
+{"name": "echo-1", "input": {"message": "Hello, world", "tags": ["a", "b"]}, "expected": {"message": "Hello, world", "tags": ["a", "b"]}}
+{"name": "echo-2", "input": {"message": "Ça va très bien: ¿qué tal? ñ é ü", "tags": ["fr", "es"]}, "expected": {"message": "Ça va très bien: ¿qué tal? ñ é ü", "tags": ["fr", "es"]}}
+{"name": "echo-3", "input": {"message": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}, "expected": {"message": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}}
+{"name": "echo-4", "input": {"message": "line one\nline two", "tags": []}, "expected": {"message": "line one\nline two", "tags": []}}
+{"name": "echo-5", "input": {"message": "{\"nested\": [1, 2, 3]}", "tags": ["json"]}, "expected": {"message": "{\"nested\": [1, 2, 3]}", "tags": ["json"]}}

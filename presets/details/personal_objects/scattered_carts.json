@@ -1,0 +1,35 @@
+{
+  "_sources": [
+    "convention: shopping cart about 55 x 100 x 100 cm; prams about 55 x 95 x 100 cm"
+  ],
+  "_notes": "Convention. Carts and prams scattered over a wide area, many tipped on their side.",
+  "_expected": {
+    "size_m": [
+      10.7,
+      15.0,
+      0.9
+    ]
+  },
+  "seed": 8,
+  "params": {
+    "layout": "scatter",
+    "kinds": [
+      "cart",
+      "cart",
+      "cart",
+      "pram",
+      "bundle"
+    ],
+    "count": {
+      "range": [
+        8,
+        10
+      ],
+      "int": true
+    },
+    "spread_m": 8.0,
+    "min_dist_m": 2.5,
+    "topple_prob": 0.4,
+    "output": "mesh"
+  }
+}

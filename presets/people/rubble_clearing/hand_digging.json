@@ -1,0 +1,20 @@
+{
+ "_sources": [
+  "Authored convention for a muted, melancholic tone; counts, spacings and amplitudes are plausible ranges, not measurements of any place."
+ ],
+ "_notes": "Crews digging by hand with shovels. Ranges are resolved with the seed; every place-specific value comes from the region passed to build().",
+ "seed": 100,
+ "params": {
+  "groups": {
+   "range": [
+    2,
+    3
+   ],
+   "int": true
+  },
+  "group_size": [
+   4,
+   8
+  ]
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "id": "gothic_cathedral_cologne",
+ "name": "Twin-tower Gothic cathedral (Cologne Cathedral)",
+ "units": "metres; Z up, ground at z = 0, origin near the plan centre; +Y is the long axis",
+ "_sources": [
+  "https://en.wikipedia.org/wiki/Cologne_Cathedral (consulted 2026-10-25)"
+ ],
+ "_notes": "Data: tower heights 157.3 / 157.4 m, external length 144.6 m, west facade width 61.5 m, roof ridge 61.1 m. Convention: tower section 22 m, spire taper, nave and transept volumes (transept span about 86 m is the commonly cited figure, not read on the consulted page), simplified apse. Front (west) is -Y.",
+ "_expected": {
+  "width_m": 144.6,
+  "height_m": 157.2
+ },
+ "silhouette": {
+  "tower_count": 2,
+  "max_height_m": 157.4
+ },
+ "spire_cluster": {
+  "material": "cathedral_stone",
+  "towers": [
+   {
+    "x": -19.0,
+    "y": -60.0,
+    "height": 157.3,
+    "base_radius": 11.0,
+    "tip_radius": 2.2,
+    "section": 4,
+    "shaft_fraction": 0.3,
+    "taper_exponent": 1.0,
+    "finial": {
+     "kind": "spike",
+     "length": 36.0,
+     "radius": 1.6
+    }
+   },
+   {
+    "x": 19.0,
+    "y": -60.0,
+    "height": 157.4,
+    "base_radius": 11.0,
+    "tip_radius": 2.2,
+    "section": 4,
+    "shaft_fraction": 0.3,
+    "taper_exponent": 1.0,
+    "finial": {
+     "kind": "spike",
+     "length": 36.0,
+     "radius": 1.6
+    }
+   }
+  ],
+  "body": [
+   {
+    "kind": "box",
+    "center": [
+     0,
+     0
+    ],
+    "size": [
+     45.0,
+     144.6
+    ],
+    "height": 45.0,
+    "corner_radius": 1.0
+   },
+   {
+    "kind": "box",
+    "center": [
+     0,
+     10.0
+    ],
+    "size": [
+     86.0,
+     40.0
+    ],
+    "height": 45.0,
+    "corner_radius": 1.0
+   }
+  ]
+ }
+}

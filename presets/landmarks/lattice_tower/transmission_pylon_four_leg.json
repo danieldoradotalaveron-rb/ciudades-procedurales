@@ -1,0 +1,24 @@
+{
+ "_sources": [
+  "https://en.wikipedia.org/wiki/Electricity_pylon (consulted 2026-10-25)"
+ ],
+ "_notes": "Data: typical lattice pylon heights 15-55 m (consulted page). Convention: 50 m high, 9 m base, 3 m top, a 0.5 m bar diameter. Cross-arms and conductors are not expressible (gap).",
+ "_expected": {
+  "width_m": 9.5,
+  "height_m": 50.2
+ },
+ "legs": 4,
+ "base_width_m": 9.0,
+ "top_width_m": 3.0,
+ "height_m": 50.0,
+ "curvature": 0.2,
+ "platforms": [],
+ "pattern": "x",
+ "panels": 6,
+ "bar_thickness_m": 0.5,
+ "antenna": {
+  "height_m": 0.0,
+  "radius_m": 0.0
+ },
+ "material": "lattice_steel"
+}

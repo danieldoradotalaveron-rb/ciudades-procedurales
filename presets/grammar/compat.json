@@ -1,0 +1,571 @@
+{
+  "_description": "Compatibility rules of the visual grammar (G2). Data only: extended, never rewritten. `capabilities` say what the library can draw today; `rules` say what combines and what does not. Conditions are evaluated against intent.json (dotted paths; lists match element-wise).",
+  "_ops": "eq, ne, in, gte, lte, has (list contains value), lacks (list does not contain value), set (present and not empty), unset",
+  "axes": {
+    "structural": [
+      "city",
+      "industrial_complex",
+      "monument_field",
+      "waterfront",
+      "district",
+      "ruin_field"
+    ],
+    "aesthetic": [
+      "pixel_noir",
+      "monochrome",
+      "muted_oil",
+      "warm_dusk",
+      "cold_dawn",
+      "sodium_night"
+    ],
+    "narrative": [
+      "calm",
+      "tension",
+      "catastrophe",
+      "transformation",
+      "aftermath",
+      "vigil"
+    ]
+  },
+  "family_tags": {
+    "cathedral": {
+      "interior": true,
+      "style": [
+        "gothic",
+        "brutalist",
+        "romanesque"
+      ],
+      "grounded": true
+    },
+    "brutalist_block": {
+      "interior": true,
+      "style": [
+        "brutalist"
+      ],
+      "grounded": true
+    },
+    "industrial_plant": {
+      "interior": false,
+      "style": [
+        "industrial"
+      ],
+      "grounded": true
+    },
+    "tower": {
+      "interior": false,
+      "style": [
+        "medieval",
+        "industrial",
+        "brutalist"
+      ],
+      "grounded": true
+    },
+    "ruin_field": {
+      "interior": false,
+      "style": [
+        "ruined"
+      ],
+      "grounded": true
+    },
+    "spire_cluster": {
+      "interior": false,
+      "style": [
+        "gothic",
+        "modern"
+      ],
+      "grounded": true
+    },
+    "dome": {
+      "interior": true,
+      "style": [
+        "byzantine",
+        "renaissance"
+      ],
+      "grounded": true
+    },
+    "lattice_tower": {
+      "interior": false,
+      "style": [
+        "industrial",
+        "modern"
+      ],
+      "grounded": true
+    },
+    "bridge": {
+      "interior": false,
+      "style": [
+        "industrial",
+        "stone"
+      ],
+      "grounded": true
+    },
+    "fountain": {
+      "interior": false,
+      "style": [
+        "stone"
+      ],
+      "grounded": true
+    },
+    "eiffel": {
+      "interior": false,
+      "style": [
+        "industrial"
+      ],
+      "grounded": true
+    },
+    "osm_extrude": {
+      "interior": false,
+      "style": [],
+      "grounded": true
+    },
+    "tiered_tower": {
+      "interior": false,
+      "style": [
+        "pagoda",
+        "minaret",
+        "stepped",
+        "stone",
+        "wood",
+        "tiered",
+        "temple"
+      ],
+      "grounded": true
+    },
+    "windmill": {
+      "interior": false,
+      "style": [
+        "tower mill",
+        "turbine",
+        "post mill",
+        "rural",
+        "modern"
+      ],
+      "grounded": true
+    },
+    "ship": {
+      "interior": false,
+      "style": [
+        "maritime",
+        "liner",
+        "barge",
+        "ferry",
+        "rusted"
+      ],
+      "grounded": true
+    },
+    "wheel": {
+      "interior": false,
+      "style": [
+        "observation",
+        "ring",
+        "gasometer",
+        "leisure",
+        "industrial"
+      ],
+      "grounded": true
+    },
+    "bridge_span": {
+      "interior": false,
+      "style": [
+        "stone",
+        "arch",
+        "industrial",
+        "steel",
+        "modern"
+      ],
+      "grounded": true
+    }
+  },
+  "capabilities": {
+    "water_level": {
+      "status": "approximate",
+      "note": "place.relief.water_level_m y el agua de OSM; sin orden «hasta cota X» sobre los edificios (G→A)."
+    },
+    "building_damage": {
+      "status": "available",
+      "owner": "A",
+      "note": "A12: city_style.damage {collapsed_share, lost_floors_share, max_lost_floors, gutted_share}."
+    },
+    "interior_view": {
+      "status": "pending",
+      "owner": "A",
+      "note": "la cámara no entra en interiores; sin rig ni interior de kit."
+    },
+    "rig_descent": {
+      "registry": "rig",
+      "name": "descend",
+      "owner": "A"
+    },
+    "rig_orbit": {
+      "registry": "rig",
+      "name": "orbit_pivot"
+    },
+    "drone_inspect": {
+      "status": "pending",
+      "owner": "A",
+      "note": "los drones siguen una polilínea; sin comportamiento «inspeccionar»."
+    },
+    "render_alt": {
+      "status": "available",
+      "owner": "A",
+      "note": "pixel_art.style: smooth, mono, halftone (A)."
+    },
+    "people_billboard": {
+      "status": "available",
+      "owner": "A",
+      "note": "A15: scene.json::people.groups dibuja las personas de la biblioteca."
+    },
+    "kit_available": {
+      "registry": "kit",
+      "name": "cathedral",
+      "owner": "G",
+      "note": "los kits recursivos viven en src/kits."
+    },
+    "kit_engine_hook": {
+      "status": "available",
+      "owner": "A",
+      "note": "A enruta type «kit» y generator «kit:<n>»; faltan los comportamientos animados."
+    }
+  },
+  "rules": [
+    {
+      "id": "submerged_needs_water",
+      "kind": "requires",
+      "when": [
+        {
+          "path": "world.water",
+          "op": "in",
+          "value": [
+            "partial",
+            "flooded"
+          ]
+        }
+      ],
+      "needs": [
+        "water_level"
+      ],
+      "message": "«Sumergido» pide agua en la escena."
+    },
+    {
+      "id": "damage_representable",
+      "kind": "requires",
+      "when": [
+        {
+          "path": "world.damage",
+          "op": "gte",
+          "value": 0.5
+        }
+      ],
+      "needs": [
+        "building_damage"
+      ],
+      "message": "Un daño alto de la ciudad no es todavía un parámetro del motor."
+    },
+    {
+      "id": "interior_needs_family_with_interior",
+      "kind": "conflict",
+      "when": [
+        {
+          "path": "world.landmark.interior",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "path": "world.landmark.family",
+          "op": "set"
+        },
+        {
+          "path": "world.landmark.family",
+          "op": "has_tag_not",
+          "value": "interior"
+        }
+      ],
+      "message": "Se pide ver un interior, pero la familia de landmark elegida no tiene interior.",
+      "alternatives": [
+        {
+          "path": "world.landmark.family",
+          "value": "cathedral",
+          "why": "tiene nave interior"
+        },
+        {
+          "path": "world.landmark.family",
+          "value": "brutalist_block",
+          "why": "tiene interior"
+        },
+        {
+          "path": "world.landmark.interior",
+          "value": false,
+          "why": "quedarse en el exterior"
+        }
+      ]
+    },
+    {
+      "id": "interior_view_unavailable",
+      "kind": "requires",
+      "when": [
+        {
+          "path": "world.landmark.interior",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "needs": [
+        "interior_view"
+      ],
+      "message": "Entrar en un interior no se puede dibujar todavía."
+    },
+    {
+      "id": "enter_interior_needs_interior",
+      "kind": "conflict",
+      "when": [
+        {
+          "path": "motion.camera_moves",
+          "op": "has",
+          "value": "enter_interior"
+        },
+        {
+          "path": "world.landmark.interior",
+          "op": "ne",
+          "value": true
+        }
+      ],
+      "message": "La cámara debe entrar en un interior, pero el landmark no declara interior.",
+      "alternatives": [
+        {
+          "path": "world.landmark.interior",
+          "value": true,
+          "why": "declarar el interior (hace falta una familia con interior)"
+        },
+        {
+          "path": "motion.camera_moves",
+          "value": [
+            "descend"
+          ],
+          "why": "descender sin entrar"
+        }
+      ]
+    },
+    {
+      "id": "descend_rig",
+      "kind": "requires",
+      "when": [
+        {
+          "path": "motion.camera_moves",
+          "op": "has",
+          "value": "descend"
+        }
+      ],
+      "needs": [
+        "rig_descent"
+      ],
+      "message": "El descenso lento de cámara no tiene rig propio."
+    },
+    {
+      "id": "inspect_needs_drones",
+      "kind": "conflict",
+      "when": [
+        {
+          "path": "motion.behaviours",
+          "op": "has",
+          "value": "inspect"
+        },
+        {
+          "path": "props.id",
+          "op": "lacks",
+          "value": "drones"
+        }
+      ],
+      "message": "Se pide inspección, pero no hay ningún objeto que inspeccione (drones).",
+      "alternatives": [
+        {
+          "path": "props",
+          "value": [
+            {
+              "kind": "layer",
+              "id": "drones"
+            }
+          ],
+          "why": "añadir la capa de drones"
+        }
+      ]
+    },
+    {
+      "id": "inspect_representable",
+      "kind": "requires",
+      "when": [
+        {
+          "path": "motion.behaviours",
+          "op": "has",
+          "value": "inspect"
+        }
+      ],
+      "needs": [
+        "drone_inspect"
+      ],
+      "message": "Los drones no tienen todavía el comportamiento «inspeccionar»."
+    },
+    {
+      "id": "alt_render_representable",
+      "kind": "requires",
+      "when": [
+        {
+          "path": "style.render",
+          "op": "in",
+          "value": [
+            "mono",
+            "halftone",
+            "plain"
+          ]
+        }
+      ],
+      "needs": [
+        "render_alt"
+      ],
+      "message": "Este estilo de render aún no existe."
+    },
+    {
+      "id": "people_representable",
+      "kind": "requires",
+      "when": [
+        {
+          "path": "props.kind",
+          "op": "has",
+          "value": "people"
+        }
+      ],
+      "needs": [
+        "people_billboard"
+      ],
+      "message": "Las personas de la biblioteca no se dibujan todavía con su ropa y pose."
+    },
+    {
+      "id": "still_vs_moves",
+      "kind": "conflict",
+      "when": [
+        {
+          "path": "motion.pace",
+          "op": "eq",
+          "value": "still"
+        },
+        {
+          "path": "motion.camera_moves",
+          "op": "set"
+        }
+      ],
+      "message": "El ritmo es «still» pero se piden movimientos de cámara.",
+      "alternatives": [
+        {
+          "path": "motion.pace",
+          "value": "slow",
+          "why": "movimiento muy lento"
+        },
+        {
+          "path": "motion.camera_moves",
+          "value": [],
+          "why": "cámara fija"
+        }
+      ]
+    },
+    {
+      "id": "calm_vs_catastrophe_events",
+      "kind": "conflict",
+      "when": [
+        {
+          "path": "axes.narrative",
+          "op": "in",
+          "value": [
+            "calm",
+            "vigil"
+          ]
+        },
+        {
+          "path": "events.recipe",
+          "op": "has",
+          "value": "facade_collapse"
+        }
+      ],
+      "message": "La narrativa es de calma o vigilia, pero hay un derrumbe de fachada como evento.",
+      "alternatives": [
+        {
+          "path": "axes.narrative",
+          "value": "transformation",
+          "why": "el derrumbe pasa a ser el giro"
+        },
+        {
+          "path": "events",
+          "value": [],
+          "why": "quitar los eventos violentos"
+        }
+      ]
+    },
+    {
+      "id": "monument_field_vs_city_family",
+      "kind": "conflict",
+      "when": [
+        {
+          "path": "axes.structural",
+          "op": "eq",
+          "value": "monument_field"
+        },
+        {
+          "path": "world.landmark.family",
+          "op": "in",
+          "value": [
+            "osm_extrude"
+          ]
+        }
+      ],
+      "message": "Un campo de monumentos no extruye edificios de OSM como héroe.",
+      "alternatives": [
+        {
+          "path": "world.landmark.family",
+          "value": "ruin_field",
+          "why": "campo de ruinas"
+        }
+      ]
+    },
+    {
+      "id": "kit_prop_needs_engine_hook",
+      "kind": "requires",
+      "when": [
+        {
+          "path": "props.kind",
+          "op": "has",
+          "value": "kit"
+        }
+      ],
+      "needs": [
+        "kit_available",
+        "kit_engine_hook"
+      ],
+      "message": "Un kit como objeto necesita que el instanciador lo enrute."
+    },
+    {
+      "id": "kit_landmark_needs_engine_hook",
+      "kind": "requires",
+      "when": [
+        {
+          "path": "world.landmark.family",
+          "op": "in",
+          "value": [
+            "cathedral",
+            "brutalist_block",
+            "industrial_plant",
+            "tower",
+            "ruin_field",
+            "tiered_tower",
+            "windmill",
+            "ship",
+            "wheel",
+            "bridge_span"
+          ]
+        }
+      ],
+      "needs": [
+        "kit_available",
+        "kit_engine_hook"
+      ],
+      "message": "Un kit como landmark necesita que los landmarks lo enruten."
+    }
+  ]
+}

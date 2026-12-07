@@ -1,0 +1,15 @@
+{
+ "_description": "A blunt two-deck ferry with one funnel.",
+ "_tags": [
+  "ferry"
+ ],
+ "params": {
+  "hull": "ferry",
+  "length_m": 60,
+  "beam_m": 15,
+  "depth_m": 6,
+  "decks": 2,
+  "funnels": 1,
+  "masts": 1
+ }
+}

@@ -1,0 +1,4 @@
+[new] exit=0 0.6s gpu=0.0s peak=820MiB calls=0
+[fetch] exit=1 1359.2s gpu=26.0s peak=7427MiB calls=108
+[layout] exit=1 0.2s gpu=0.0s peak=706MiB calls=0
+[validate] exit=0 0.3s gpu=0.0s peak=706MiB calls=0

@@ -1,0 +1,165 @@
+{
+  "_description": "Suitcases, mattresses and prams dropped on the ground beside a torn flag: the people who left in a hurry.",
+  "_plane": "xfg",
+  "_notes": "Personal objects are the human anchor of the close plane. The torn banner adds a cloth silhouette with some motion in wind.",
+  "details": [
+    {
+      "generator": "personal_objects",
+      "preset": {
+        "choice": [
+          "suitcase_queue",
+          "scattered_carts",
+          "mattress_camp"
+        ]
+      },
+      "count": [
+        3,
+        8
+      ],
+      "on": "open",
+      "scale": [
+        0.9,
+        1.2
+      ],
+      "spacing_m": {
+        "range": [
+          2,
+          4
+        ]
+      }
+    },
+    {
+      "generator": "torn_banner",
+      "preset": {
+        "choice": [
+          "tattered_flag",
+          "street_banner"
+        ]
+      },
+      "count": [
+        1,
+        2
+      ],
+      "on": "any",
+      "scale": [
+        0.8,
+        1.1
+      ],
+      "spacing_m": {
+        "range": [
+          12,
+          20
+        ]
+      },
+      "chance": 0.6
+    },
+    {
+      "generator": "stain_puddle",
+      "preset": "rain_puddle",
+      "count": [
+        2,
+        5
+      ],
+      "on": "road",
+      "scale": [
+        0.8,
+        1.6
+      ],
+      "chance": 0.6
+    }
+  ],
+  "people": [
+    {
+      "kind": "individual",
+      "preset": "scavengers",
+      "patches": [
+        1,
+        1
+      ],
+      "on": "open",
+      "count": [
+        1,
+        2
+      ],
+      "depth_m": [
+        18,
+        40
+      ],
+      "chance": 0.4
+    }
+  ],
+  "pair_atmosphere": "cold_fog",
+  "pair_look": {
+    "choice": [
+      "overcast",
+      "mist"
+    ]
+  },
+  "layers": {
+    "dust_motes": {
+      "count": {
+        "range": [
+          250,
+          500
+        ]
+      },
+      "intensity": {
+        "range": [
+          0.2,
+          0.4
+        ]
+      }
+    },
+    "paper_drift": {
+      "count": {
+        "range": [
+          40,
+          90
+        ],
+        "int": true
+      },
+      "wind_deg": {
+        "range": [
+          -20,
+          40
+        ]
+      },
+      "wind_mps": {
+        "range": [
+          1.5,
+          3.5
+        ]
+      },
+      "bands": [
+        {
+          "depth_m": [
+            4,
+            20
+          ],
+          "share": 3
+        },
+        {
+          "depth_m": [
+            20,
+            60
+          ],
+          "share": 1
+        }
+      ],
+      "height_m": [
+        0.3,
+        6
+      ],
+      "size_m": [
+        0.2,
+        0.35
+      ],
+      "intensity": {
+        "range": [
+          0.3,
+          0.5
+        ]
+      }
+    }
+  }
+}

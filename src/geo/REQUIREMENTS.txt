@@ -1,0 +1,11 @@
+# C3 requirements (not added to the repository-wide requirements.txt)
+osmnx>=2.1,<3
+pyrosm>=0.22,<1
+
+# OSMnx installs NetworkX, GeoPandas and Shapely, which are used for GraphML
+# and GeoJSON graph interoperability. pyrosm 0.22+ provides the direct
+# OSMnx-compatible get_graph path; the implementation also supports its older
+# two-step export.
+
+# The pure select_streets and route operations require no import beyond
+# Python's standard library when given an existing NetworkX-compatible graph.

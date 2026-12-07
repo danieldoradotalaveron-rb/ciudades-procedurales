@@ -1,0 +1,26 @@
+{
+  "_description": "Steady rain on wet wreckage between the facades: grey light, long reflections, a queue waiting in the wet.",
+  "_notes": "Crawl runs at 20-23 m between the facades: needs foreground detail; check frames 0, 225 and 449 for occlusion. A mood binds one choice of look, atmosphere, damage, camera, plane recipes and events; `cli mood <slug> rain_wake` writes it into a scene as one merge patch.",
+  "_palette": "Near monochrome, hard contrast, wet blacks. A survivor's eye level.",
+  "look": "noir-day",
+  "atmosphere": "rain_over_smoke",
+  "damage": "shelled",
+  "camera": "near_ground_crawl",
+  "planes": {
+    "extreme_foreground": "xfg_wet_street_wreckage",
+    "foreground": "fg_street_after",
+    "midground": "mid_relief_queue",
+    "background": "bg_broken_skyline",
+    "far": "far_blackout_horizon"
+  },
+  "events": [
+    {
+      "recipe": "distant_siren",
+      "t_frac": 0.28
+    },
+    {
+      "recipe": "cable_spark",
+      "t_frac": 0.6
+    }
+  ]
+}

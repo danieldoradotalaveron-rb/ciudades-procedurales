@@ -1,0 +1,18 @@
+{
+ "_description": "Where a plant stood: rusted metal and concrete spread over the plot.",
+ "_tags": [
+  "aftermath",
+  "rust"
+ ],
+ "state": 0.3,
+ "params": {
+  "source": {
+   "kit": "industrial_plant",
+   "preset": "refinery_stacks",
+   "state": 0.8
+  },
+  "columns": 2,
+  "arches": 0,
+  "monuments": 0
+ }
+}

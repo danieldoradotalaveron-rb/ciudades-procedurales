@@ -1,0 +1,44 @@
+{
+  "_description": "Pale salt mist over a levelled plain: no fires, dead trees, birds, a slow orbit round the one thing still standing.",
+  "_notes": "The only recipe without fires: the mist and the mono grading do the work. With the default mono thresholds (black 0.015, white 0.30) the salt mist pushed almost every pixel to paper and the frame went blank (25 oct, both cities): the thresholds here are widened (black 0.004, white 0.65). The orbit may leave the OSM wedge on a narrow extract; widen geo.half_angle_deg if the far side goes empty.",
+  "_suits": [
+    "a lighthouse, a tower, a single dome on a flattened district",
+    "silhouettes with one vertical hero and almost nothing else"
+  ],
+  "_keys": "one vertical hero, low flat mass, lots of sky",
+  "mood": "salt_silence",
+  "layers": [
+    "horizon",
+    "weather",
+    {
+      "use": "details"
+    },
+    {
+      "use": "people"
+    },
+    {
+      "use": "bird_flock"
+    }
+  ],
+  "effects": [],
+  "pixel_art": {
+    "style": {
+      "kind": "mono",
+      "levels": 6,
+      "black": 0.004,
+      "white": 0.65,
+      "gamma": 0.9,
+      "ink": [
+        0.06,
+        0.07,
+        0.09
+      ],
+      "paper": [
+        0.8,
+        0.81,
+        0.8
+      ]
+    }
+  },
+  "sound": "sea wind, gulls, a foghorn-like low tone from the horizon layer; no pulse"
+}

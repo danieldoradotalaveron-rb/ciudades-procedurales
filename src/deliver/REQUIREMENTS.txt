@@ -1,0 +1,6 @@
+# Runtime
+# ffprobe executable (from FFmpeg; system dependency)
+Pillow>=10.0  # only needed to regenerate interface-mask PNGs
+
+# Tests
+pytest>=8

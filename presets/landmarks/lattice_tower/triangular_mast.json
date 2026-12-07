@@ -1,0 +1,24 @@
+{
+ "_sources": [
+  "Generic production convention, no single survey; consulted 2026-10-25"
+ ],
+ "_notes": "No external source: production convention for a slender three-legged mast with straight legs and K bracing, no platforms and no antenna. Width is the circumscribed diameter of the triangle through the leg centrelines. bar_thickness_m is the bar diameter.",
+ "_expected": {
+  "width_m": 13.1,
+  "height_m": 70.5
+ },
+ "legs": 3,
+ "base_width_m": 14.0,
+ "top_width_m": 14.0,
+ "height_m": 70.0,
+ "curvature": 0.0,
+ "platforms": [],
+ "pattern": "k",
+ "panels": 7,
+ "bar_thickness_m": 1.0,
+ "antenna": {
+  "height_m": 0.0,
+  "radius_m": 0.0
+ },
+ "material": "lattice_steel"
+}

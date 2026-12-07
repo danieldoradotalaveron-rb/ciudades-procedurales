@@ -1,0 +1,73 @@
+{
+  "capability": "echo_structured",
+  "models": [
+    {
+      "model": "qwen3.5:4b",
+      "backend": "ollama",
+      "cases": 6,
+      "valid": 6,
+      "valid_rate": 1.0,
+      "exact": 6,
+      "exact_rate": 1.0,
+      "paths": 6,
+      "paths_rate": 1.0,
+      "attempts_per_valid": 1.0,
+      "vram_peak_mb": 5081.0,
+      "latency_p50_ms": 268.165,
+      "latency_p95_ms": 3342.746,
+      "tokens": 418,
+      "cost_eur": 0.0,
+      "failures": []
+    },
+    {
+      "model": "qwen3.5:9b",
+      "backend": "ollama",
+      "cases": 6,
+      "valid": 6,
+      "valid_rate": 1.0,
+      "exact": 6,
+      "exact_rate": 1.0,
+      "paths": 6,
+      "paths_rate": 1.0,
+      "attempts_per_valid": 1.0,
+      "vram_peak_mb": 7701.0,
+      "latency_p50_ms": 342.198,
+      "latency_p95_ms": 4178.626,
+      "tokens": 418,
+      "cost_eur": 0.0,
+      "failures": []
+    },
+    {
+      "model": "gpt-oss:20b",
+      "backend": "ollama",
+      "cases": 6,
+      "valid": 3,
+      "valid_rate": 0.5,
+      "exact": 3,
+      "exact_rate": 0.5,
+      "paths": 3,
+      "paths_rate": 0.5,
+      "attempts_per_valid": 1.0,
+      "vram_peak_mb": 13603.0,
+      "latency_p50_ms": 383.359,
+      "latency_p95_ms": 7568.461,
+      "tokens": 470,
+      "cost_eur": 0.0,
+      "failures": [
+        {
+          "case": "echo-0",
+          "error": "echo_structured failed after 2 attempt(s): ollama request failed: timed out; seconds budget exhausted"
+        },
+        {
+          "case": "echo-1",
+          "error": "echo_structured failed after 2 attempt(s): ollama request failed: timed out; seconds budget exhausted"
+        },
+        {
+          "case": "echo-2",
+          "error": "echo_structured failed after 2 attempt(s): ollama request failed: timed out; seconds budget exhausted"
+        }
+      ]
+    }
+  ],
+  "reasoning_effort": "per-candidate default"
+}

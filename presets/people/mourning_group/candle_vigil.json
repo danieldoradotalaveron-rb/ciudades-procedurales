@@ -1,0 +1,26 @@
+{
+ "_sources": [
+  "Authored convention for a muted, melancholic tone; counts, spacings and amplitudes are plausible ranges, not measurements of any place."
+ ],
+ "_notes": "Two smaller rings with lanterns and low heads. Ranges are resolved with the seed; every place-specific value comes from the region passed to build().",
+ "seed": 101,
+ "params": {
+  "groups": 2,
+  "group_size": [
+   5,
+   8
+  ],
+  "radius_m": {
+   "range": [
+    1.6,
+    2.2
+   ]
+  },
+  "palette": "lantern_warm",
+  "accessories": {
+   "lantern": 0.7,
+   "flower": 0.2,
+   "scarf": 0.3
+  }
+ }
+}

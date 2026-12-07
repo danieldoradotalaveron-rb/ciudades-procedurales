@@ -1,0 +1,15 @@
+{
+  "name": "instagram_reels_ui",
+  "canvas_px": [1080, 1920],
+  "coordinate_space": "normalized_top_left",
+  "meaning": "White pixels and rectangles may be covered by interface chrome.",
+  "rectangles": [
+    {"id": "top_chrome", "x": 0.0, "y": 0.0, "width": 1.0, "height": 0.115},
+    {"id": "right_actions", "x": 0.872, "y": 0.36, "width": 0.128, "height": 0.47},
+    {"id": "caption_audio", "x": 0.0, "y": 0.79, "width": 0.872, "height": 0.21},
+    {"id": "bottom_nav", "x": 0.872, "y": 0.83, "width": 0.128, "height": 0.17}
+  ],
+  "source": "https://www.facebook.com/business/ads/facebook-instagram-reels-ads",
+  "note": "Conservative production template; UI placement varies by client and locale.",
+  "reviewed": "2026-10-25"
+}

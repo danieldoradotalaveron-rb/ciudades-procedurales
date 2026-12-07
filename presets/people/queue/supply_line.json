@@ -1,0 +1,28 @@
+{
+ "_sources": [
+  "Authored convention for a muted, melancholic tone; counts, spacings and amplitudes are plausible ranges, not measurements of any place."
+ ],
+ "_notes": "A long patient line, shuffling forward. Ranges are resolved with the seed; every place-specific value comes from the region passed to build().",
+ "seed": 100,
+ "params": {
+  "count": {
+   "range": [
+    14,
+    24
+   ],
+   "int": true
+  },
+  "spacing_m": {
+   "range": [
+    0.7,
+    0.9
+   ]
+  },
+  "palette": "ash",
+  "accessories": {
+   "bag": 0.5,
+   "backpack": 0.2,
+   "scarf": 0.3
+  }
+ }
+}

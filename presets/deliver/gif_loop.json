@@ -1,0 +1,9 @@
+{
+  "name": "gif_loop",
+  "description": "Palette GIF loop without audio",
+  "format": {"allowed_names": ["gif"]},
+  "video": {"codec_name": "gif", "pix_fmt": "bgra"},
+  "audio": null,
+  "sources": [],
+  "reviewed": "2026-10-25"
+}

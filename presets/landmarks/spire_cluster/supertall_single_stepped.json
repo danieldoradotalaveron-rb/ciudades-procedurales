@@ -1,0 +1,37 @@
+{
+ "id": "supertall_single_stepped",
+ "name": "Single stepped supertall with a long spire (Burj Khalifa)",
+ "units": "metres; Z up, ground at z = 0, origin near the plan centre; +Y is the long axis",
+ "_sources": [
+  "https://en.wikipedia.org/wiki/Burj_Khalifa (consulted 2026-10-25)"
+ ],
+ "_notes": "Data: architectural height 828 m, spire about 242.5 m, 27 setbacks. Convention: the Y-shaped plan is replaced by a hexagonal tapering shaft (apothem 34 m at the foot, 5 m at the spire base); the setbacks are a smooth taper; spire is a 1.5 m radius spike (marching cubes loses up to two grid steps at the tip).",
+ "_expected": {
+  "width_m": 77.4,
+  "height_m": 826.3
+ },
+ "silhouette": {
+  "tower_count": 1,
+  "max_height_m": 828.0
+ },
+ "spire_cluster": {
+  "material": "glass",
+  "towers": [
+   {
+    "x": 0.0,
+    "y": 0.0,
+    "height": 828.0,
+    "base_radius": 34.0,
+    "tip_radius": 5.0,
+    "section": 6,
+    "shaft_fraction": 0.04,
+    "taper_exponent": 0.8,
+    "finial": {
+     "kind": "spike",
+     "length": 242.5,
+     "radius": 1.5
+    }
+   }
+  ]
+ }
+}

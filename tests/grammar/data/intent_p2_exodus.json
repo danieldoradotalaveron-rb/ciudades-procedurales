@@ -1,0 +1,34 @@
+{
+ "prompt": "Una columna de gente huye por una avenida cubierta de ceniza al amanecer; humo en el horizonte, una farola doblada en primer plano, la cámara sube lenta.",
+ "seed": 12,
+ "adjectives": [
+  "cenizo",
+  "amanecer",
+  "humeante",
+  "lenta"
+ ],
+ "axes": {
+  "narrative": "aftermath"
+ },
+ "props": [
+  {
+   "kind": "people",
+   "id": "exodus",
+   "preset": "road_flight"
+  },
+  {
+   "kind": "detail",
+   "id": "street_furniture_down",
+   "preset": "lamp_post_bent"
+  }
+ ],
+ "motion": {
+  "camera_moves": [
+   "rise"
+  ],
+  "pace": "slow"
+ },
+ "must_have": [
+  "farola"
+ ]
+}

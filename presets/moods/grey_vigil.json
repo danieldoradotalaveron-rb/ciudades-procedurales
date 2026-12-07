@@ -1,0 +1,26 @@
+{
+  "_description": "A grey dawn vigil in cold fog: the city almost intact, people gathered in a square, a siren far away.",
+  "_notes": "Camera nearly still so the silhouettes read; best for precise keys. A mood binds one choice of look, atmosphere, damage, camera, plane recipes and events; `cli mood <slug> grey_vigil` writes it into a scene as one merge patch.",
+  "_palette": "Blue-grey, low saturation, soft whites. The least destroyed mood: sadness comes from people and light.",
+  "look": "grey-dawn",
+  "atmosphere": "cold_fog",
+  "damage": "scuffed",
+  "camera": "held_breath",
+  "planes": {
+    "extreme_foreground": "xfg_scattered_belongings",
+    "foreground": "fg_exodus_road",
+    "midground": "mid_vigil_square",
+    "background": "bg_dead_grove",
+    "far": "far_birds_and_siren"
+  },
+  "events": [
+    {
+      "recipe": "distant_siren",
+      "t_frac": 0.3
+    },
+    {
+      "recipe": "birds_takeoff",
+      "t_frac": 0.62
+    }
+  ]
+}

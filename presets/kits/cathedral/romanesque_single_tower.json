@@ -1,0 +1,23 @@
+{
+ "_description": "Low, thick romanesque church with a single squat west tower and short buttresses.",
+ "_tags": [
+  "romanesque",
+  "stone",
+  "interior"
+ ],
+ "params": {
+  "style": "romanesque",
+  "nave_length_m": 48,
+  "nave_width_m": 12,
+  "wall_height_m": 15,
+  "roof_rise_m": 6,
+  "aisle_height_m": 8,
+  "transept_span_m": 28,
+  "towers": 1,
+  "tower_size_m": 8,
+  "tower_height_m": 30,
+  "spire_height_m": 10,
+  "buttresses": 5,
+  "buttress_depth_m": 2.6
+ }
+}

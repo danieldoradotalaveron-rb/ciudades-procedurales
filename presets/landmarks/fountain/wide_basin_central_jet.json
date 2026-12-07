@@ -1,0 +1,102 @@
+{
+ "_sources": [
+  "https://en.wikipedia.org/wiki/Fountains_in_the_United_Kingdom (consulted 2026-10-25)"
+ ],
+ "_notes": "Data: a restored pump sends a jet about 24 m (80 ft) high; the fountains were remodelled in 1939. Convention: basin 24 m, rim, central jet as a 0.6 m capsule (the water itself is a stone-coloured solid here), six low jets and a central ring, all production choices.",
+ "_expected": {
+  "width_m": 23.9,
+  "height_m": 23.9
+ },
+ "material": "fountain_granite",
+ "reference_size_m": [
+  1,
+  1,
+  1
+ ],
+ "sculpture_size_m": [
+  1,
+  1,
+  1
+ ],
+ "basin": {
+  "diameter_m": 24.0,
+  "height_m": 1.0,
+  "rim_m": 0.6,
+  "floor_thickness_m": 0.25,
+  "pedestal_diameter_m": 0.0
+ },
+ "bodies": [
+  {
+   "shape": "cylinder_z",
+   "size": [
+    2.0,
+    0.6
+   ],
+   "position": [
+    0,
+    0,
+    0.9
+   ]
+  },
+  {
+   "shape": "capsule",
+   "size": [
+    0.6
+   ],
+   "start": [
+    0,
+    0,
+    0.6
+   ],
+   "end": [
+    0,
+    0,
+    23.4
+   ]
+  },
+  {
+   "shape": "capsule",
+   "size": [
+    0.5
+   ],
+   "start": [
+    4.0,
+    4.0,
+    0.6
+   ],
+   "end": [
+    4.0,
+    4.0,
+    5.0
+   ],
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "mirror_x": true
+  },
+  {
+   "shape": "capsule",
+   "size": [
+    0.5
+   ],
+   "start": [
+    4.0,
+    -4.0,
+    0.6
+   ],
+   "end": [
+    4.0,
+    -4.0,
+    5.0
+   ],
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "mirror_x": true
+  }
+ ]
+}

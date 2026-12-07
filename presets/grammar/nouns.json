@@ -1,0 +1,1183 @@
+{
+ "_description": "Nouns and phrases of the prompt parser (G5): words that name THINGS (a structure, an object, an event, a behaviour) and the intent field each one fills. The lexicon (lexicon.json) holds the adjectives and moods. Data only; extended, never rewritten.",
+ "entries": [
+  {
+   "id": "cathedral",
+   "role": "landmark",
+   "es": [
+    "catedral",
+    "catedrales",
+    "basílica",
+    "iglesia",
+    "templo",
+    "ermita"
+   ],
+   "en": [
+    "cathedral",
+    "church",
+    "basilica",
+    "temple"
+   ],
+   "family": "cathedral"
+  },
+  {
+   "id": "chapel",
+   "role": "landmark",
+   "es": [
+    "capilla"
+   ],
+   "en": [
+    "chapel"
+   ],
+   "family": "cathedral",
+   "traits": [
+    "small"
+   ]
+  },
+  {
+   "id": "romanesque",
+   "role": "trait",
+   "es": [
+    "románico",
+    "románica",
+    "románicos"
+   ],
+   "en": [
+    "romanesque"
+   ],
+   "traits": [
+    "romanesque"
+   ]
+  },
+  {
+   "id": "small",
+   "role": "trait",
+   "es": [
+    "pequeña",
+    "pequeño",
+    "diminuta"
+   ],
+   "en": [
+    "small",
+    "tiny"
+   ],
+   "traits": [
+    "small"
+   ],
+   "only_with": [
+    "cathedral",
+    "chapel"
+   ]
+  },
+  {
+   "id": "brutalist_block",
+   "role": "landmark",
+   "es": [
+    "bloque",
+    "megabloque",
+    "bloque de viviendas",
+    "edificio de hormigón",
+    "edificio brutalista",
+    "polígono"
+   ],
+   "en": [
+    "block",
+    "housing block",
+    "concrete block",
+    "concrete building"
+   ],
+   "family": "brutalist_block"
+  },
+  {
+   "id": "industrial_plant",
+   "role": "kit",
+   "es": [
+    "fábrica",
+    "fabrica",
+    "refinería",
+    "refineria",
+    "planta industrial",
+    "complejo industrial",
+    "estructuras industriales",
+    "instalaciones industriales",
+    "acería",
+    "fundición"
+   ],
+   "en": [
+    "factory",
+    "refinery",
+    "industrial plant",
+    "industrial structures",
+    "foundry"
+   ],
+   "family": "industrial_plant"
+  },
+  {
+   "id": "cranes",
+   "role": "kit",
+   "es": [
+    "grúa",
+    "grúas",
+    "gruas",
+    "muelle de grúas"
+   ],
+   "en": [
+    "crane",
+    "cranes"
+   ],
+   "family": "industrial_plant",
+   "traits": [
+    "cranes",
+    "quay"
+   ]
+  },
+  {
+   "id": "tanks",
+   "role": "kit",
+   "es": [
+    "depósito",
+    "depósitos",
+    "tanques",
+    "cisterna",
+    "cisternas"
+   ],
+   "en": [
+    "tanks",
+    "storage tanks"
+   ],
+   "family": "industrial_plant",
+   "traits": [
+    "tanks"
+   ]
+  },
+  {
+   "id": "chimneys",
+   "role": "kit",
+   "es": [
+    "chimenea",
+    "chimeneas",
+    "altos hornos"
+   ],
+   "en": [
+    "chimney",
+    "chimneys",
+    "smokestacks"
+   ],
+   "family": "industrial_plant",
+   "traits": [
+    "chimneys"
+   ]
+  },
+  {
+   "id": "sheds",
+   "role": "kit",
+   "es": [
+    "nave industrial",
+    "naves industriales",
+    "talleres",
+    "cobertizos"
+   ],
+   "en": [
+    "sheds",
+    "workshops",
+    "warehouses"
+   ],
+   "family": "industrial_plant",
+   "traits": [
+    "sheds"
+   ]
+  },
+  {
+   "id": "tower",
+   "role": "landmark",
+   "es": [
+    "torre",
+    "torre medieval",
+    "torre de agua",
+    "torreón",
+    "atalaya",
+    "castillo"
+   ],
+   "en": [
+    "tower",
+    "keep",
+    "castle",
+    "water tower",
+    "watchtower"
+   ],
+   "family": "tower"
+  },
+  {
+   "id": "lattice_tower",
+   "role": "landmark",
+   "es": [
+    "antena",
+    "antena de telecomunicaciones",
+    "torre de telecomunicaciones",
+    "torre metálica",
+    "torre de radio",
+    "mástil"
+   ],
+   "en": [
+    "antenna",
+    "radio tower",
+    "lattice tower",
+    "mast",
+    "pylon"
+   ],
+   "family": "lattice_tower"
+  },
+  {
+   "id": "skyscrapers",
+   "role": "landmark",
+   "es": [
+    "rascacielos",
+    "torres de oficinas",
+    "skyline"
+   ],
+   "en": [
+    "skyscraper",
+    "skyscrapers",
+    "high-rises"
+   ],
+   "family": "spire_cluster",
+   "traits": [
+    "supertall"
+   ]
+  },
+  {
+   "id": "dome",
+   "role": "landmark",
+   "es": [
+    "cúpula",
+    "cupula",
+    "domo",
+    "mausoleo"
+   ],
+   "en": [
+    "dome",
+    "mausoleum"
+   ],
+   "family": "dome"
+  },
+  {
+   "id": "bridge",
+   "role": "landmark",
+   "es": [
+    "puente",
+    "viaducto",
+    "puente colgante"
+   ],
+   "en": [
+    "bridge",
+    "viaduct",
+    "suspension bridge"
+   ],
+   "family": "bridge"
+  },
+  {
+   "id": "fountain",
+   "role": "landmark",
+   "es": [
+    "fuente",
+    "fuente seca"
+   ],
+   "en": [
+    "fountain"
+   ],
+   "family": "fountain"
+  },
+  {
+   "id": "ruin_field",
+   "role": "landmark",
+   "es": [
+    "campo de ruinas",
+    "campo de estatuas",
+    "campo de monumentos",
+    "campo de escombros",
+    "cementerio de monumentos",
+    "campo * de ruinas",
+    "campo * de estatuas",
+    "campo * de monumentos",
+    "llanura de ruinas",
+    "páramo de ruinas"
+   ],
+   "en": [
+    "ruin field",
+    "field of ruins",
+    "field of statues",
+    "field of monuments",
+    "open field of ruins",
+    "field of * ruins"
+   ],
+   "family": "ruin_field",
+   "axis": {
+    "structural": "monument_field"
+   }
+  },
+  {
+   "id": "statues",
+   "role": "note",
+   "es": [
+    "estatua",
+    "estatuas",
+    "arcos caídos",
+    "monumentos caídos",
+    "monumentos",
+    "arcos"
+   ],
+   "en": [
+    "statues",
+    "fallen arches",
+    "toppled monuments"
+   ],
+   "satisfied_by": [
+    "ruin_field"
+   ],
+   "traits": [
+    "monuments",
+    "arches"
+   ]
+  },
+  {
+   "id": "port",
+   "role": "axis",
+   "es": [
+    "puerto",
+    "muelle",
+    "astillero",
+    "dársena"
+   ],
+   "en": [
+    "harbour",
+    "harbor",
+    "port",
+    "docks",
+    "quay"
+   ],
+   "axis": {
+    "structural": "waterfront"
+   }
+  },
+  {
+   "id": "drones",
+   "role": "prop",
+   "es": [
+    "dron",
+    "drones",
+    "drone"
+   ],
+   "en": [
+    "drone",
+    "drones"
+   ],
+   "prop": {
+    "kind": "layer",
+    "id": "drones"
+   }
+  },
+  {
+   "id": "lone_person",
+   "role": "prop",
+   "es": [
+    "una sola persona",
+    "una persona sola",
+    "persona sola",
+    "una persona",
+    "una figura"
+   ],
+   "en": [
+    "a single person",
+    "one person",
+    "a lone person"
+   ],
+   "prop": {
+    "kind": "people",
+    "id": "individual",
+    "preset": "night_walkers"
+   }
+  },
+  {
+   "id": "lone_figure",
+   "role": "prop",
+   "es": [
+    "figura solitaria",
+    "caminante solitario",
+    "caminante solitaria"
+   ],
+   "en": [
+    "lone figure",
+    "solitary figure",
+    "lone walker",
+    "a lone figure"
+   ],
+   "prop": {
+    "kind": "people",
+    "id": "individual",
+    "preset": "night_walkers"
+   },
+   "implies_terms": [
+    "lonely"
+   ]
+  },
+  {
+   "id": "crowd",
+   "role": "prop",
+   "es": [
+    "multitud",
+    "muchedumbre",
+    "masa de gente",
+    "miles de personas"
+   ],
+   "en": [
+    "crowd",
+    "throng",
+    "mass of people"
+   ],
+   "prop": {
+    "kind": "people",
+    "id": "dense_mass",
+    "preset": "restless_crowd"
+   }
+  },
+  {
+   "id": "exodus",
+   "role": "prop",
+   "es": [
+    "éxodo",
+    "exodo",
+    "huyendo",
+    "huye",
+    "huyen",
+    "evacuación",
+    "huida",
+    "refugiados"
+   ],
+   "en": [
+    "exodus",
+    "fleeing",
+    "evacuation",
+    "refugees"
+   ],
+   "prop": {
+    "kind": "people",
+    "id": "exodus",
+    "preset": "road_flight"
+   }
+  },
+  {
+   "id": "candles",
+   "role": "prop",
+   "es": [
+    "velas",
+    "vela",
+    "linternas",
+    "antorchas",
+    "procesión",
+    "cirios"
+   ],
+   "en": [
+    "candles",
+    "lanterns",
+    "torches",
+    "procession"
+   ],
+   "prop": {
+    "kind": "people",
+    "id": "lantern_bearers",
+    "preset": "dense_candlelight"
+   }
+  },
+  {
+   "id": "queue",
+   "role": "prop",
+   "es": [
+    "en fila",
+    "esperando",
+    "cola",
+    "colas",
+    "filas"
+   ],
+   "en": [
+    "queue",
+    "waiting in line",
+    "line of people"
+   ],
+   "prop": {
+    "kind": "people",
+    "id": "queue",
+    "preset": "supply_line"
+   }
+  },
+  {
+   "id": "seated",
+   "role": "prop",
+   "es": [
+    "sentados",
+    "sentadas",
+    "sentada",
+    "sentado",
+    "acampados"
+   ],
+   "en": [
+    "seated",
+    "sitting",
+    "camp"
+   ],
+   "prop": {
+    "kind": "people",
+    "id": "seated",
+    "preset": "camp_circle"
+   }
+  },
+  {
+   "id": "patrol",
+   "role": "prop",
+   "es": [
+    "patrulla",
+    "soldados",
+    "control militar",
+    "retén"
+   ],
+   "en": [
+    "patrol",
+    "soldiers",
+    "checkpoint"
+   ],
+   "prop": {
+    "kind": "people",
+    "id": "patrol",
+    "preset": "checkpoint"
+   }
+  },
+  {
+   "id": "children",
+   "role": "prop",
+   "es": [
+    "niños",
+    "niñas",
+    "huérfanos"
+   ],
+   "en": [
+    "children",
+    "kids",
+    "orphans"
+   ],
+   "prop": {
+    "kind": "people",
+    "id": "children",
+    "preset": "orphans_huddle"
+   }
+  },
+  {
+   "id": "elderly",
+   "role": "prop",
+   "es": [
+    "ancianos",
+    "ancianas",
+    "abuelos"
+   ],
+   "en": [
+    "elderly",
+    "old people"
+   ],
+   "prop": {
+    "kind": "people",
+    "id": "elderly",
+    "preset": "blanket_elders"
+   }
+  },
+  {
+   "id": "mourners",
+   "role": "prop",
+   "es": [
+    "dolientes",
+    "funeral",
+    "cementerio"
+   ],
+   "en": [
+    "mourners",
+    "funeral",
+    "graveyard"
+   ],
+   "prop": {
+    "kind": "people",
+    "id": "mourning_group",
+    "preset": "graveside"
+   }
+  },
+  {
+   "id": "rubble",
+   "role": "prop",
+   "es": [
+    "escombros",
+    "escombro",
+    "cascotes",
+    "montones de piedra"
+   ],
+   "en": [
+    "rubble",
+    "debris"
+   ],
+   "prop": {
+    "kind": "detail",
+    "id": "rubble_heap",
+    "preset": "collapsed_masonry_mound"
+   }
+  },
+  {
+   "id": "barricade",
+   "role": "prop",
+   "es": [
+    "barricada",
+    "barricadas"
+   ],
+   "en": [
+    "barricade",
+    "barricades"
+   ],
+   "prop": {
+    "kind": "detail",
+    "id": "barricade",
+    "preset": "junk_heap"
+   }
+  },
+  {
+   "id": "wrecks",
+   "role": "prop",
+   "es": [
+    "coches quemados",
+    "coche quemado",
+    "coches",
+    "autobús",
+    "autobus",
+    "furgoneta",
+    "vehículos",
+    "vehiculos",
+    "carcasas de coches"
+   ],
+   "en": [
+    "burnt cars",
+    "cars",
+    "bus",
+    "van",
+    "vehicles",
+    "wrecked cars"
+   ],
+   "prop": {
+    "kind": "detail",
+    "id": "wrecked_vehicle",
+    "preset": "bus_overturned"
+   }
+  },
+  {
+   "id": "cables",
+   "role": "prop",
+   "es": [
+    "cables caídos",
+    "cables",
+    "tendido eléctrico",
+    "catenaria"
+   ],
+   "en": [
+    "fallen cables",
+    "cables",
+    "power lines"
+   ],
+   "prop": {
+    "kind": "detail",
+    "id": "fallen_cables",
+    "preset": "downed_power_line"
+   }
+  },
+  {
+   "id": "lamps",
+   "role": "prop",
+   "es": [
+    "farola",
+    "farolas",
+    "farolas dobladas",
+    "una farola doblada",
+    "bolardos",
+    "banco volcado"
+   ],
+   "en": [
+    "lamp post",
+    "lamp posts",
+    "street lamps",
+    "bollards"
+   ],
+   "prop": {
+    "kind": "detail",
+    "id": "street_furniture_down",
+    "preset": "lamp_post_bent"
+   }
+  },
+  {
+   "id": "puddles",
+   "role": "prop",
+   "es": [
+    "charco",
+    "charcos"
+   ],
+   "en": [
+    "puddle",
+    "puddles"
+   ],
+   "prop": {
+    "kind": "detail",
+    "id": "stain_puddle",
+    "preset": "rain_puddle"
+   }
+  },
+  {
+   "id": "luggage",
+   "role": "prop",
+   "es": [
+    "maletas",
+    "equipaje",
+    "colchones",
+    "carros de mano",
+    "bultos"
+   ],
+   "en": [
+    "suitcases",
+    "luggage",
+    "mattresses"
+   ],
+   "prop": {
+    "kind": "detail",
+    "id": "personal_objects",
+    "preset": "luggage_instances"
+   }
+  },
+  {
+   "id": "dead_trees",
+   "role": "prop",
+   "es": [
+    "árbol seco",
+    "árboles secos",
+    "árboles muertos",
+    "troncos",
+    "arbol seco",
+    "árbol quemado"
+   ],
+   "en": [
+    "dead tree",
+    "dead trees",
+    "charred trunks"
+   ],
+   "prop": {
+    "kind": "detail",
+    "id": "dead_tree",
+    "preset": "charred_trunk"
+   }
+  },
+  {
+   "id": "banners",
+   "role": "prop",
+   "es": [
+    "pancartas",
+    "carteles",
+    "banderas rotas",
+    "banderas"
+   ],
+   "en": [
+    "banners",
+    "posters",
+    "torn flags",
+    "flags"
+   ],
+   "prop": {
+    "kind": "detail",
+    "id": "torn_banner",
+    "preset": "tattered_flag"
+   }
+  },
+  {
+   "id": "facade_pieces",
+   "role": "prop",
+   "es": [
+    "fragmentos de fachada",
+    "losas de fachada",
+    "trozos de fachada"
+   ],
+   "en": [
+    "facade fragments",
+    "facade slabs"
+   ],
+   "prop": {
+    "kind": "detail",
+    "id": "facade_fragment",
+    "preset": "scattered_pieces"
+   }
+  },
+  {
+   "id": "ev_siren",
+   "role": "event",
+   "es": [
+    "sirena",
+    "sirenas"
+   ],
+   "en": [
+    "siren",
+    "sirens"
+   ],
+   "recipe": "distant_siren"
+  },
+  {
+   "id": "ev_birds",
+   "role": "event",
+   "es": [
+    "pájaros",
+    "pajaros",
+    "aves",
+    "bandada",
+    "cuervos",
+    "palomas",
+    "bandadas"
+   ],
+   "en": [
+    "birds",
+    "flock",
+    "crows",
+    "pigeons"
+   ],
+   "recipe": "birds_takeoff"
+  },
+  {
+   "id": "ev_blackout",
+   "role": "event",
+   "es": [
+    "apagón",
+    "apagon",
+    "se apagan las luces",
+    "corte de luz",
+    "apagada",
+    "apagado"
+   ],
+   "en": [
+    "blackout",
+    "power cut",
+    "lights go out"
+   ],
+   "recipe": "partial_blackout"
+  },
+  {
+   "id": "ev_sparks",
+   "role": "event",
+   "es": [
+    "chispas",
+    "cortocircuito"
+   ],
+   "en": [
+    "sparks",
+    "short circuit"
+   ],
+   "recipe": "cable_spark"
+  },
+  {
+   "id": "ev_flare",
+   "role": "event",
+   "es": [
+    "bengala",
+    "bengalas"
+   ],
+   "en": [
+    "flare",
+    "flares"
+   ],
+   "recipe": "green_flare"
+  },
+  {
+   "id": "ev_dust",
+   "role": "event",
+   "es": [
+    "ola de polvo",
+    "nube de polvo",
+    "onda de polvo"
+   ],
+   "en": [
+    "dust wave",
+    "dust cloud"
+   ],
+   "recipe": "dust_wave"
+  },
+  {
+   "id": "ev_aftershock",
+   "role": "event",
+   "es": [
+    "réplica",
+    "replica sísmica",
+    "temblor"
+   ],
+   "en": [
+    "aftershock",
+    "tremor"
+   ],
+   "recipe": "aftershock"
+  },
+  {
+   "id": "ev_smoke",
+   "role": "event",
+   "es": [
+    "columna de humo",
+    "columnas de humo",
+    "humo que nace"
+   ],
+   "en": [
+    "smoke column",
+    "plume of smoke"
+   ],
+   "recipe": "smoke_column_born"
+  },
+  {
+   "id": "ev_carfire",
+   "role": "event",
+   "es": [
+    "explota un coche",
+    "coche en llamas que explota",
+    "estalla un coche"
+   ],
+   "en": [
+    "car explodes",
+    "car fire"
+   ],
+   "recipe": "car_fire_burst"
+  },
+  {
+   "id": "ev_drone_sweep",
+   "role": "event",
+   "es": [
+    "barrido de drones",
+    "el foco del dron barre"
+   ],
+   "en": [
+    "drone sweep",
+    "searchlight sweep"
+   ],
+   "recipe": "drone_sweep"
+  },
+  {
+   "id": "ev_facade",
+   "role": "event",
+   "es": [
+    "la fachada cae",
+    "se derrumba la fachada",
+    "derrumbe de fachada",
+    "cae la fachada",
+    "fachada se derrumba"
+   ],
+   "en": [
+    "facade collapses",
+    "the facade falls"
+   ],
+   "recipe": "facade_collapse"
+  },
+  {
+   "id": "bh_rotate",
+   "role": "behaviour",
+   "es": [
+    "gira",
+    "girando",
+    "que gira",
+    "giratoria",
+    "rotando"
+   ],
+   "en": [
+    "rotating",
+    "spinning",
+    "turns slowly",
+    "rotates"
+   ],
+   "behaviour": "rotate"
+  },
+  {
+   "id": "water",
+   "role": "water",
+   "es": [
+    "agua",
+    "mar",
+    "río",
+    "lago",
+    "orilla"
+   ],
+   "en": [
+    "water",
+    "sea",
+    "river",
+    "lake",
+    "shore"
+   ],
+   "water": "shore"
+  },
+  {
+   "id": "pagoda",
+   "role": "kit",
+   "es": [
+    "pagoda",
+    "pagodas",
+    "templo escalonado",
+    "torre de pisos"
+   ],
+   "en": [
+    "pagoda",
+    "tiered tower",
+    "stepped temple"
+   ],
+   "family": "tiered_tower",
+   "traits": [
+    "pagoda"
+   ]
+  },
+  {
+   "id": "minaret",
+   "role": "kit",
+   "es": [
+    "minarete",
+    "minaretes",
+    "alminar"
+   ],
+   "en": [
+    "minaret",
+    "minarets"
+   ],
+   "family": "tiered_tower",
+   "traits": [
+    "minaret"
+   ]
+  },
+  {
+   "id": "windmill",
+   "role": "kit",
+   "es": [
+    "molino",
+    "molinos",
+    "molino de viento",
+    "aerogenerador",
+    "aerogeneradores",
+    "turbina eólica"
+   ],
+   "en": [
+    "windmill",
+    "windmills",
+    "wind turbine",
+    "turbine"
+   ],
+   "family": "windmill",
+   "traits": [
+    "mill"
+   ]
+  },
+  {
+   "id": "ship",
+   "role": "kit",
+   "es": [
+    "barco",
+    "barcos",
+    "buque",
+    "buques",
+    "transatlántico",
+    "ferry",
+    "barcaza",
+    "navío"
+   ],
+   "en": [
+    "ship",
+    "ships",
+    "vessel",
+    "liner",
+    "ferry",
+    "barge"
+   ],
+   "family": "ship",
+   "traits": [
+    "liner"
+   ]
+  },
+  {
+   "id": "wheel",
+   "role": "kit",
+   "es": [
+    "noria",
+    "norias",
+    "rueda gigante",
+    "gasómetro",
+    "gasometro"
+   ],
+   "en": [
+    "ferris wheel",
+    "observation wheel",
+    "gasometer",
+    "gas holder"
+   ],
+   "family": "wheel",
+   "traits": [
+    "wheel"
+   ]
+  },
+  {
+   "id": "fallen_bridge",
+   "role": "kit",
+   "es": [
+    "puente cortado",
+    "puente caído",
+    "puente derrumbado",
+    "puente destruido",
+    "puente partido"
+   ],
+   "en": [
+    "broken bridge",
+    "fallen bridge",
+    "collapsed bridge"
+   ],
+   "family": "bridge_span",
+   "traits": [
+    "fallen",
+    "arch"
+   ]
+  }
+ ],
+ "negation": {
+  "words": [
+   "sin",
+   "ni",
+   "ningún",
+   "ninguna",
+   "ninguno",
+   "without",
+   "no"
+  ],
+  "skip": [
+   "apenas",
+   "mucho",
+   "mucha",
+   "más",
+   "casi",
+   "nada"
+  ]
+ },
+ "water_modifiers": {
+  "flooded": [
+   "hasta los tejados",
+   "completamente",
+   "totalmente",
+   "por completo",
+   "bajo el agua",
+   "fully",
+   "completely",
+   "up to the roofs"
+  ]
+ },
+ "place_prepositions": [
+  "en",
+  "de",
+  "sobre",
+  "junto a",
+  "cerca de",
+  "in",
+  "over",
+  "near",
+  "at"
+ ]
+}

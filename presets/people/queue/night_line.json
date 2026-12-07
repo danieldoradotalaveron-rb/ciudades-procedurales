@@ -1,0 +1,37 @@
+{
+ "_sources": [
+  "Authored convention for a muted, melancholic tone; counts, spacings and amplitudes are plausible ranges, not measurements of any place."
+ ],
+ "_notes": "A short line of tired people with blankets, almost no motion. Ranges are resolved with the seed; every place-specific value comes from the region passed to build().",
+ "seed": 102,
+ "params": {
+  "count": {
+   "range": [
+    6,
+    10
+   ],
+   "int": true
+  },
+  "spacing_m": {
+   "range": [
+    0.7,
+    0.9
+   ]
+  },
+  "palette": "soot",
+  "behaviour_mix": {
+   "wait": 5,
+   "shuffle": 1
+  },
+  "ages": {
+   "adult": 4,
+   "elder": 1,
+   "child": 1
+  },
+  "accessories": {
+   "blanket": 0.5,
+   "bundle": 0.3,
+   "lantern": 0.1
+  }
+ }
+}

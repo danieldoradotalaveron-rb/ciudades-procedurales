@@ -1,0 +1,2 @@
+[niebla_salada] ensayo-porto: applied=True exit=0 8.5s
+[niebla_salada] ensayo-barcelona: applied=True exit=0 21.1s

@@ -1,0 +1,9 @@
+{
+ "_description": "A stone arch bridge with one span fallen into the gap.",
+ "_tags": [
+  "arch",
+  "fallen"
+ ],
+ "state": 0.5,
+ "params": {}
+}

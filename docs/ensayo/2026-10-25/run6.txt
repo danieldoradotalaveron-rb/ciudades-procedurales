@@ -1,0 +1,8 @@
+[viewport] exit=0 8.2s gpu=0.7s peak=1571MiB calls=0
+[run] exit=1 139.0s gpu=13.2s peak=5863MiB calls=3
+[blocking] exit=0 3.7s gpu=0.1s peak=1578MiB calls=0
+[render_keys] exit=0 0.4s gpu=0.0s peak=1261MiB calls=0
+[post_keys] exit=0 0.2s gpu=0.0s peak=1261MiB calls=0
+[evaluate] exit=1 1.8s gpu=0.0s peak=1266MiB calls=0
+[final_text] exit=0 9.4s gpu=0.7s peak=2128MiB calls=0
+[plan_full] exit=2 0.8s gpu=0.0s peak=1771MiB calls=0

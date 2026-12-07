@@ -1,0 +1,27 @@
+{
+  "downtown_rect": {
+    "_note": "Solid rectangular block, square corners, no courtyard, tall lots.",
+    "block_size_m": [80.0, 200.0],
+    "chamfer_length_m": 0.0,
+    "parcel_frontage_m": [8.0, 12.0],
+    "floors": [6, 20],
+    "ground_floor_height_m": 5.0,
+    "floor_height_m": 3.5,
+    "parapet_m": 1.0,
+    "seed": 11
+  },
+  "closed_court": {
+    "_note": "Closed perimeter block, square corners, partly built courtyard.",
+    "block_size_m": [90.0, 90.0],
+    "chamfer_length_m": 0.0,
+    "buildable_depth_m": 14.0,
+    "courtyard_built_fraction": 0.3,
+    "courtyard_setback_m": 4.0,
+    "parcels_per_side": 5,
+    "floors": [4, 6],
+    "ground_floor_height_m": 4.0,
+    "floor_height_m": 3.0,
+    "parapet_m": 1.0,
+    "seed": 5
+  }
+}

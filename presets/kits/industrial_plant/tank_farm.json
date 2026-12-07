@@ -1,0 +1,18 @@
+{
+ "_description": "A field of storage tanks with a single stack and short racks.",
+ "_tags": [
+  "tanks"
+ ],
+ "params": {
+  "chimneys": 1,
+  "tanks": 12,
+  "racks": 4,
+  "sheds": 1,
+  "cranes": 0,
+  "area_m": [
+   100,
+   80
+  ],
+  "tank_r_m": 7
+ }
+}

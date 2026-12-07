@@ -1,0 +1,99 @@
+{
+  "_description": "Grey dawn: lifted cold shadows, almost no warmth, low saturation, soft bloom; the sky is the brightest thing.",
+  "grading": {
+    "tonemap": "agx",
+    "exposure": 1.0,
+    "breathing_amplitude": 0.035,
+    "bloom_threshold": 1.1,
+    "bloom_amount": 0.06,
+    "bloom_sigma_px": 26.0,
+    "bloom_tint": [
+      0.85,
+      0.82,
+      0.8
+    ],
+    "halation_amount": 0.03,
+    "halation_sigma_px": 6.0,
+    "halation_tint": [
+      0.9,
+      0.8,
+      0.75
+    ],
+    "shadow_lift": 0.022,
+    "shadow_tint": [
+      0.55,
+      0.58,
+      0.7
+    ],
+    "warm_bias": 0.0,
+    "saturation": 0.62,
+    "contrast": 1.1,
+    "s_curve": 0.3,
+    "vignette": 0.28,
+    "chromatic_px": 1,
+    "mobile": {
+      "comment": "Phone readability on the 540x960 art grid, after quantise/matrix and before the x2 upscale and text (src/compositor/mobile_read.py). Luminance-only midtone unsharp, a darker tower silhouette with a 1 px rim, a few percent on saturated green and hi-vis yellow, and a feathered lower-third split (torches up, dark ground down). enabled false restores the previous picture. Does not change exposure or pixel_scale. Text scrim is text.scrim.",
+      "enabled": true,
+      "unsharp_amount": 0.12,
+      "unsharp_sigma": 2.0,
+      "unsharp_deadzone": 3.5,
+      "unsharp_negative": 0.4,
+      "midtone_black": 22.0,
+      "midtone_lo": 40.0,
+      "midtone_hi": 132.0,
+      "midtone_white": 186.0,
+      "tower_interior": 0.12,
+      "tower_rim": 12.0,
+      "tower_t_min": 0.3,
+      "accent": 0.07,
+      "accent_clip": 242.0,
+      "crowd_y0": 0.66,
+      "crowd_feather": 56.0,
+      "crowd_lift": 6.0,
+      "crowd_crush": 7.0,
+      "crowd_bright_q": 85.0,
+      "crowd_dark_q": 18.0,
+      "crowd_soft": 10.0,
+      "crowd_lift_max": 176.0
+    },
+    "matrix": {
+      "enabled": true,
+      "tint_strength": 0.04,
+      "scanline_strength": 0.03,
+      "scanline_period": 2,
+      "green_bloom": 0.38,
+      "grain": 1.1
+    }
+  },
+  "pixel_art": {
+    "cluster_sizes": {
+      "sky": 1,
+      "smoke": 1,
+      "distant": 1,
+      "mid": 1,
+      "near": 1,
+      "water": 1,
+      "fire": 1,
+      "thin": 1
+    },
+    "distant_m": 3200,
+    "mid_m": 1400,
+    "dither_amplitude": {
+      "architecture": 0.004,
+      "smoke": 0.008,
+      "sky": 0.005,
+      "water": 0.008,
+      "fire": 0.015
+    },
+    "palette_size": 44,
+    "edge_preserve": [
+      "tower",
+      "drone",
+      "person",
+      "torch",
+      "antenna"
+    ]
+  },
+  "_notes": "Derived from collapse-noir-pixel (same mobile readability block, 540x960 grid, cluster sizes and edge_preserve); only grading and palette values change. The resolver applies `extends` to scenes, not to presets, so this file is the full blocks; a scene uses it with extends [\"looks/<name>\"]. Atmospheres: dust_dawn, light_shafts_smoke, falling_ash.",
+  "_extends": "collapse-noir-pixel"
+}

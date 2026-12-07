@@ -1,0 +1,28 @@
+{
+  "_sources": [
+    "Typical dimensions: park bench 1.8 m long, 0.85 m high; street lamp 6-9 m; road sign post ~3.2 m; bollard 0.24 m diameter, 0.9 m high"
+  ],
+  "_notes": "Row of bollards, some tilted or torn out.",
+  "_expected": {
+    "size_m": [
+      6.23,
+      0.73,
+      0.95
+    ]
+  },
+  "seed": 1,
+  "params": {
+    "kind": "bollards",
+    "length_m": 0.9,
+    "count": {
+      "range": [
+        5,
+        7
+      ],
+      "int": true
+    },
+    "spacing_m": 1.5,
+    "damage": 0.5,
+    "material": "metal_burnt"
+  }
+}

@@ -1,0 +1,10 @@
+# Runtime platform requirements
+
+- Python 3.11 or newer (`tomllib` is used).
+- POSIX advisory locks (`fcntl`) for the GPU lease; Linux is the production target.
+- An OpenAI-compatible `/v1/chat/completions` server only when actually running a
+  model. Ollama is configured first. Tests use a local simulated HTTP server.
+
+There are no additional Python package dependencies. HTTP, TOML, JSON Schema
+validation, JSONL telemetry, CLI and stdio MCP framing are implemented with the
+standard library. The package does not require or initialise a GPU.
